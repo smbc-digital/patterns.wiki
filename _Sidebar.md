@@ -2,17 +2,17 @@
 ***
 
 **<p>Design</p>**
-[Add/remove person](https://github.com/Jamesnewsham/Patterns/wiki/Add-or-remove-another-person)
+[Add/remove person](https://github.com/smbc-digital/patterns/wiki/Add-or-remove-another-person)
 <br>
-[Address picker](https://github.com/Jamesnewsham/Patterns/wiki/Address-picker)
+[Address picker](https://github.com/smbc-digital/Patterns/wiki/Address-picker)
 <br>
-[Book](https://github.com/Jamesnewsham/Patterns/wiki/Book-Pattern)
+[Book](https://github.com/smbc-digital/Patterns/wiki/Book-Pattern)
 <br>
-[Name](https://github.com/Jamesnewsham/Patterns/wiki/Name)
+[Name](https://github.com/smbc-digital/Patterns/wiki/Name)
 <br>
-[Phane and email](https://github.com/Jamesnewsham/Patterns/wiki/Phone-and-email)
+[Phane and email](https://github.com/smbc-digital/Patterns/wiki/Phone-and-email)
 <br>
-[Report an asset](https://github.com/Jamesnewsham/Patterns/wiki/Report-an-asset)
+[Report an asset](https://github.com/smbc-digital/Patterns/wiki/Report-an-asset)
 <br>
 [Success page and Error messages]
 
