@@ -11,6 +11,7 @@
 [Name](https://github.com/smbc-digital/Patterns/wiki/Name)
 <br>
 [Pay](https://github.com/smbc-digital/Patterns/wiki/Pay)
+<br>
 [Phone and email](https://github.com/smbc-digital/Patterns/wiki/Phone-and-email)
 <br>
 [Report an asset](https://github.com/smbc-digital/Patterns/wiki/Report-an-asset)
