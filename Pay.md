@@ -42,11 +42,11 @@ Prior to the payment users will be able to review the amount before being handed
 
 <br>
 
-### Endpoint payment unsuccessful 
+### Error page payment unsuccessful 
 
 This page is used when there is an unexpected technical error with the service or website. 
 
-#### Endpoint payments unsuccessful due to a technical error, it must include: 
+#### Error page payments unsuccessful due to a technical error, it must include: 
 
 * Inform the user that a problem has accord via a H1.
 * Contact information of the service if possible.
@@ -61,11 +61,11 @@ This page is used when there is an unexpected technical error with the service o
 
 <br>
 
-### Endpoint payment declined  
+### Error page payment declined  
 
 Use this when a user’s payment process has failed.
 
-#### Endpoint payment declined must include:
+#### Error page declined must include:
 
 * The payment was declined - if known why the payment was declined. 
 * Inform the user that no money has been taken, as body text.
