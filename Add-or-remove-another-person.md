@@ -75,8 +75,9 @@ To make it AAA, we need to:
 <br>
 
 ## Research into this pattern
+For the development of this pattern, we looked closely at:
 
-[Link to new wiki]()
+[Ministry of Justice](https://moj-design-system.herokuapp.com/components/add-another)
 
 <br>
 
