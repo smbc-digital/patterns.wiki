@@ -1,0 +1,2 @@
+# What are Patterns?
+They are a set of reusable capabilities that we can use to improve the way in which we work with Services. These capabilities can initially help us to develop our online journeys much more quickly and efficiently.
