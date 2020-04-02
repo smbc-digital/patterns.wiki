@@ -84,7 +84,8 @@ Working progress
 
 ## Error messages
 
-* Check the postcode and try again 
+* We’re sorry, there was a problem with the map
+* Reload the page to try again
 
 <br>
 
