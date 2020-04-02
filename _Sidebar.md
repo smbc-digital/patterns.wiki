@@ -1,4 +1,4 @@
-[Home](https://github.com/Jamesnewsham/Patterns/wiki)
+[Home](https://github.com/smbc-digital/Patterns/wiki)
 ***
 
 **<p>Design</p>**
