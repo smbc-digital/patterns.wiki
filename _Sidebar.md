@@ -8,7 +8,7 @@
 <br>
 [Book](https://github.com/smbc-digital/Patterns/wiki/Book-Pattern)
 <br>
-[Date input](https://design-system.service.gov.uk/patterns/dates/)
+[Date input]()
 <br>
 [Eligibility end-point](https://github.com/smbc-digital/Patterns/wiki/Eligibility-end-point)
 <br>
