@@ -115,8 +115,9 @@ To make it AAA, we need to:
 
 ## Research into this pattern
 
-[Phone - GOV.UK](https://design-system.service.gov.uk/patterns/telephone-numbers/)
-[Email - GOV.UK](https://design-system.service.gov.uk/patterns/email-addresses/)
+[Phone - GOV.UK](https://design-system.service.gov.uk/patterns/telephone-numbers/)<br>
+[Email - GOV.UK](https://design-system.service.gov.uk/patterns/email-addresses/)<br>
+[Smashing magazine - one thing per page](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/)
 
 <br>
 
