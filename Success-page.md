@@ -16,46 +16,27 @@
 
 
 ## User needs
-This pattern was created to make it as easy as possible for a user to enter their name. Use this pattern each time you need to ask for a user’s name as part of the service. You must only ask for people’s names if you need that information to deliver a service. 
+This pattern informs the user of a successful process; it is to reassure users that they have completed a transaction and helps them understand what to expect next.
 
 <br>
 
 ## How it works
 
-Use multiple fields to ask for a user’s name. Multiple name fields can accommodate a broad range of name types and means you can reliably extract parts of a name. The fields must be long enough to accommodate the users’ name, use data about existing users to do this.  
+The content is either generic or could change depending on the logic of the questions the user has answered throughout the form.
 
-### Labelling name fields
+Success page must include:
+ 
+* the panel component which contains a H1
+* H1 stating the success of the action
+* what happens next - with contact information, if it exists and helps meet a user need
+* ‘go to the homepage’ as ether a primary or a link depending on the context
+* breadcrumbs
+* A-Z search
 
-Use: 
+Success pages could include: 
 
-* ‘Title’ 
-* ‘First name’ 
-* ‘Last name’ 
-
-<br>
-
-### When to use ‘Title’
-
-Try and avoid asking for a person’s title, it’s extra work for the user, and you’re asking them to potentially reveal their gender or marital status.  
-For some services, the title is mandatory as the backend system requires it. 
-When using a title, it must be an open text box to allow the user to enter their content. 
-
-<br>
-
-#### Use the autocomplete attribute on name fields
-
-Use the autocomplete attribute when asking for a user’s name. This lets browsers autofill the information on a user’s behalf if they’ve entered it previously. 
-
-If you are asking users to enter their name in multiple fields, set the autocomplete attribute on both fields using:
-
-* For fields labelled ‘First name’
-* For fields labelled ‘Last name’
-
-<br>
-
-#### Do not spellcheck user’s names 
-
-Sometimes, browsers will spellcheck the information a user enters into a text input. To make sure the user’s names will not be spellchecked, set the spellcheck attribute to false. 
+* a leading paragraph in the panel component
+* a reference number in the panel component if the service requires it
 
 <br>
 
@@ -74,13 +55,12 @@ Working progress
 
 ## Error messages
 
-* Check the postcode and try again 
 
 <br>
 
 ## Accessibility statement
 
-This pattern has a rating of: AA
+This pattern has a rating of AA.
 
 Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
 [Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
@@ -111,8 +91,8 @@ To make it AAA, we need to:
 <br>
 
 ## Research into this pattern
-
-[GOV.UK](https://design-system.service.gov.uk/patterns/addresses/#error-messages)
+For the development of this pattern, we looked closely at:
+[GOV.UK](https://design-system.service.gov.uk/patterns/confirmation-pages/)<br>
 
 <br>
 
