@@ -74,8 +74,12 @@ Working progress
 
 ## Error messages
 
-* Check the postcode and try again 
+For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
+Use this message when an invalid postcode has been entered:
 
+* Check the {field name} and try again
+* Check the {field name} and try again
+ 
 <br>
 
 ## Accessibility statement
