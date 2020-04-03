@@ -8,6 +8,10 @@
 <br>
 [Book](https://github.com/smbc-digital/Patterns/wiki/Book-Pattern)
 <br>
+[Eligibility end-point](https://github.com/smbc-digital/Patterns/wiki/Eligibility-end-point)
+<br>
+[Error pages](https://github.com/smbc-digital/Patterns/wiki/Error-pages)
+<br>
 [Name](https://github.com/smbc-digital/Patterns/wiki/Name)
 <br>
 [Pay](https://github.com/smbc-digital/Patterns/wiki/Pay)
@@ -17,10 +21,6 @@
 [Report an asset](https://github.com/smbc-digital/Patterns/wiki/Report-an-asset)
 <br>
 [Success page](https://github.com/smbc-digital/Patterns/wiki/Success-page)
-<br>
-[Error pages](https://github.com/smbc-digital/Patterns/wiki/Error-pages)
-<br>
-[Eligibility end-point](https://github.com/smbc-digital/Patterns/wiki/Eligibility-end-point)
 
 
 
