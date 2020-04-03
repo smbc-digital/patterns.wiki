@@ -112,8 +112,7 @@ To make it AAA, we need to:
 
 ## Research into this pattern
 
-[GOV.UK](https://design-system.service.gov.uk/patterns/names/)
-
+[GOV.UK](https://design-system.service.gov.uk/patterns/names/)<br>
 [Smashing magazine - one thing per page](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/)
 
 <br>
