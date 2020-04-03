@@ -86,9 +86,10 @@ Working progress
 
 For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
 
-Use this message when an invalid postcode has been entered:
-
-* Check the postcode and try again 
+Use this message when an invalid address has been entered:
+* Check the postcode and try again
+* Check the Address Line 1 and try again
+* Check the Town and try again
 
 <br>
 
