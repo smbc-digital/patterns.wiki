@@ -53,11 +53,6 @@ Working progress
 
 <br>
 
-## Error messages
-
-
-<br>
-
 ## Accessibility statement
 
 This pattern has a rating of AA.
