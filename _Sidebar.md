@@ -16,7 +16,11 @@
 <br>
 [Report an asset](https://github.com/smbc-digital/Patterns/wiki/Report-an-asset)
 <br>
-[Success page and Error messages]
+[Success page](https://github.com/smbc-digital/Patterns/wiki/Success-page)
+<br>
+[Error pages](https://github.com/smbc-digital/Patterns/wiki/Error-pages)
+<br>
+[Eligibility end-point](https://github.com/smbc-digital/Patterns/wiki/Eligibility-end-point)
 
 
 
