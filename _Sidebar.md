@@ -8,7 +8,7 @@
 <br>
 [Book](https://github.com/smbc-digital/Patterns/wiki/Book-Pattern)
 <br>
-[Date input]()
+[Date input](https://github.com/smbc-digital/Patterns/wiki/Date-input)
 <br>
 [Eligibility end-point](https://github.com/smbc-digital/Patterns/wiki/Eligibility-end-point)
 <br>
