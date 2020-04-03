@@ -98,10 +98,10 @@ To make it AAA, we need to:
 <br>
 
 ## Research into this pattern
-For the development of this pattern, we looked closely at:
-[GOV.UK](https://design-system.service.gov.uk/patterns/problem-with-the-service-pages/)<br>
-[GOV.UK](https://design-system.service.gov.uk/patterns/service-unavailable-pages/)
-[GOV.UK](https://design-system.service.gov.uk/patterns/page-not-found-pages/)
+For the development of this pattern, we looked closely at:<br>
+[GOV.UK - problem with the service](https://design-system.service.gov.uk/patterns/problem-with-the-service-pages/)<br>
+[GOV.UK - service unavailable](https://design-system.service.gov.uk/patterns/service-unavailable-pages/)<br>
+[GOV.UK - page not found](https://design-system.service.gov.uk/patterns/page-not-found-pages/)
 
 <br>
 
