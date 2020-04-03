@@ -214,6 +214,7 @@ To make it AAA, we need to:
 
 ## Research into this pattern
 
+For the development of this pattern, we looked closely at:
 [GOV.UK](https://design-system.service.gov.uk/patterns/addresses/#error-messages)
 
 <br>
