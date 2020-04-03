@@ -1,0 +1,1 @@
+For the development of this pattern, we looked closely at:
