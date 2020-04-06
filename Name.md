@@ -31,6 +31,7 @@ Use:
 * ‘Title’ 
 * ‘First name’ 
 * ‘Last name’ 
+* ‘Full name’ 
 
 <br>
 
@@ -39,6 +40,12 @@ Use:
 Try and avoid asking for a person’s title, it’s extra work for the user, and you’re asking them to potentially reveal their gender or marital status.  
 For some services, the title is mandatory as the backend system requires it. 
 When using a title, it must be an open text box to allow the user to enter their content. 
+
+<br>
+
+### When to use ‘Full name’
+
+Use ‘Full name’ when referring to names that users may not know the first and last name. An example would be a key worker in Debt Advice when the user may not know the first or last name and can still proceed through the form by just knowing part of their name. 
 
 <br>
 
