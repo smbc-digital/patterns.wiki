@@ -174,12 +174,6 @@ Working progress
 
 <br>
 
-## Error messages
-
-* Check the postcode and try again 
-
-<br>
-
 ## Accessibility statement
 
 This pattern has a rating of AA
