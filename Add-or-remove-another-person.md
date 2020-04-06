@@ -47,7 +47,7 @@ Working progress
 
 ## Error messages
 
-Error messages should be styled like this:
+
 
 <br>
 
