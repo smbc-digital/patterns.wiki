@@ -108,15 +108,7 @@ To make it AAA, we need to:
 ## Code examples/links to GDS
 
  ``` js
-<div class="govuk-form-group govuk-form-group--error">
-  <label class="govuk-label" for="address-postcode">
-    Postcode
-  </label>
-  <span id="address-postcode-error" class="govuk-error-message">
-    <span class="govuk-visually-hidden">Error:</span> Check the postcode and try again
-  </span>
-  <input class="govuk-input govuk-input--width-10 govuk-input--error" id="address-postcode" name="address-postcode" type="text" value="Not a postcode" aria-describedby="address-postcode-error" autocomplete="postal-code">
-</div>
+
  ```
 
 <br>
