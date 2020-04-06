@@ -76,7 +76,7 @@ Working progress
 
 For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
 
-Use this message when an invalid postcode has been entered:
+Use this message when the text field is empty:
 * Check the First name and try again
 * Check the Last name and try again
 
