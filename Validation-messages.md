@@ -7,12 +7,12 @@
 <hr>
 
 ## User needs
-
+To ensure the information that the user gives is valid, a check is performed. This confirms if there’s a validation error and informs the user what has gone wrong and how to fix it.
 
 <br>
 
 ## How it works
-
+Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
  
 
 | Label                          | Field Type     | Validation messages                     |
