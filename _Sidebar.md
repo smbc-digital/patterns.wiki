@@ -6,7 +6,7 @@
 <br>
 [Address picker](https://github.com/smbc-digital/Patterns/wiki/Address-picker)
 <br>
-[Book](https://github.com/smbc-digital/Patterns/wiki/Book-Pattern)
+[Book]()
 <br>
 [Date input](https://github.com/smbc-digital/Patterns/wiki/Date-input)
 <br>
