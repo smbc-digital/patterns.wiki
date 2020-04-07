@@ -39,6 +39,8 @@ If you are asking users to enter their phone number, set the autocomplete at
 
 for fields labelled ‘phone number’ 
 
+<br>
+
 ### Email
 
 When asking users for their email address, you must: 
