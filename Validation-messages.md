@@ -18,18 +18,18 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 
 | Label                          | Field Type     | Validation messages                     |
 | ------------------------------ | -------------- | --------------------------------------- |
-| First name                     | Text           | Check the {field name} and try again    |
-| Last name                      | Text           | Check the {field name} and try again    |
-| Date of birth                  | Memorable date | Check the date and try again            |
+| First name                     | Text           | Enter your first name                   |
+| Last name                      | Text           | Enter your last name                    |
+| Date of birth                  | Memorable date | Enter a date of birth                   |
 | Enter the date                 | Date picker    | Check the {field name} and try again    |
-| Postcode lookup                | Alphanumeric   | Check the {field name} and try again    |
-| Address line 1                 | Alphanumeric   | Check the {field name} and try again    |
-| Town                           | Text           | Check the {field name} and try again    |
-| Enter your postcode            | Text           | Check the {field name} and try again    |
-| Enter the postcode             | Text           | Check the {field name} and try again    |
-| Phone number                   | Alphanumeric   | Check the {field name} and try again    |
-| Email address                  | Text           | Check the {field name} and try again    |
-| Confirm the/your email address | Text           | You must confirm the/your email address |
+| Postcode lookup                | Alphanumeric   | Enter your postcode                     |
+| Address line 1                 | Alphanumeric   | Enter your address                      |
+| Town                           | Text           | Enter your town                         |
+| Enter your postcode            | Text           | Enter your postcode                     |
+| Select the address below       | Text           | Select your address from the list       |
+| Phone number                   | Alphanumeric   | Enter a phone number                    |
+| Email address                  | Text           | Enter your email address                |
+| Confirm the/your email address | Text           | You must answer this question           |
 
 <br>
 
