@@ -21,7 +21,7 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 | First name                     | Text           | Enter your first name                   |
 | Last name                      | Text           | Enter your last name                    |
 | Date of birth                  | Memorable date | Enter a date of birth                   |
-| Enter the date                 | Date picker    | Check the {field name} and try again    |
+| Enter the date                 | Date picker    | Enter the date                          |
 | Postcode lookup                | Alphanumeric   | Enter your postcode                     |
 | Address line 1                 | Alphanumeric   | Enter your address                      |
 | Town                           | Text           | Enter your town                         |
