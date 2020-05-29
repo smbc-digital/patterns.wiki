@@ -43,7 +43,7 @@ In order to locate an asset, a user must be able to zoom in on the asset, this c
 
 ### Searching 
 
-Users can search by street address or postcode, doing so will activate the map to zoom in on the search input. Users would then locate the asset that needs to be reported and click on the icon. Clicking an icon will bring up a popup and deepening on the assets state; the action will be different for the user. 
+Users can search by street address or postcode, doing so will activate the map to zoom in on the search input. Users would then locate the asset that needs to be reported and click on the icon. Clicking an icon will bring up a popup and depending on the assets state; the action will be different for the user. 
 
 Popup actions: 
 
