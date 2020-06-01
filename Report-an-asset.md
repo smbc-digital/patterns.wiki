@@ -67,17 +67,19 @@ When incorporating the map system for mobile devices, you must:
 * not have a full-screen icon 
 * no zoom buttons 
 
-Research and possible future updates
+### Research and possible future updates
 
-Changing the icons - Spike in place
+**Changing the icons - Spike in place**
 Due to the complexity of how the mapping system works, we are investigating if it is possible to change the icons of each asset set. For example, a green circle for not reported assets, orange square for work in progress on the asset and a red triangle for reported problems and awaiting action. By carrying out this change it would make it more accessible to more users, they would not have to rely on one format to distinguish between the different icons.
 
 Add the image of the key
 
-Find my location - Spike in place
+**Find my location - Spike in place**
 To incorporate this feature into the mapping system would add massive value to the user to find their point of reference on a large map. The feature could be used in other projects to help users locate and report assets.
-Centralised asset pop-ups – on hold
+
+**Centralised asset pop-ups – on hold**
 Assessing the old mapping system, pop-up information can be hidden via other elements on the map. The pop-ups are cumbersome; this is only exaggerated and made worse on mobile devices. After the new mapping system has been implemented, a review will be carried out to see if this is still an issue. 
+
 If pop-ups are still hiding information to users, then a possible solution would be to have the pop-ups be centralised every time a user clicks on one. The map would move to account for the position of the pop-up. By doing this, we give focus to the pop-up and eliminate the possibility of the pop-up being hidden. Notes to understand, this possible solution is not an easy fix and would take up a lot of developer’s time.
 
 
