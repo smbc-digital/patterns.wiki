@@ -73,7 +73,7 @@ When incorporating the map system for mobile devices, you must:
 
 Due to the complexity of how the mapping system works, we are investigating if it is possible to change the icons of each asset set. For example, a green circle for not reported assets, orange square for work in progress on the asset and a red triangle for reported problems and awaiting action. By carrying out this change it would make it more accessible to more users, they would not have to rely on one format to distinguish between the different icons.
 
-Add the image of the key
+<img src="https://user-images.githubusercontent.com/37778927/83401502-cd51d600-a3fc-11ea-9724-a6215dd1f972.png" alt="Check eligibility, before you apply user flow">
 
 **Find my location - Spike in place**
 
