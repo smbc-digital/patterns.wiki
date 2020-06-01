@@ -75,6 +75,9 @@ Due to the complexity of how the mapping system works, we are investigating if i
 
 <img src="https://user-images.githubusercontent.com/37778927/83401502-cd51d600-a3fc-11ea-9724-a6215dd1f972.png" alt="Check eligibility, before you apply user flow">
 
+<br>
+<br>
+
 **Find my location - Spike in place**
 
 To incorporate this feature into the mapping system would add massive value to the user to find their point of reference on a large map. The feature could be used in other projects to help users locate and report assets.
