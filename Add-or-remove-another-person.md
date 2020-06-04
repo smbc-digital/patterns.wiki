@@ -58,7 +58,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup](https://https://5yu46a.axshare.com/#id=5vmuto)
+[Axure mockup](https://5yu46a.axshare.com/#id=5vmuto)
 
 <br>
 
