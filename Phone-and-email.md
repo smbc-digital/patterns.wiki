@@ -89,7 +89,7 @@ Use a validation message to identify when the user has failed to provide the inf
  
 For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
 
-| Label                          | Field Type     | Validation messages                     |
+| Label                          | Error state    | Validation messages                     |
 | ------------------------------ | -------------- | --------------------------------------- |
 | First name                     | Text           | Enter your first name                   |
 | Last name                      | Text           | Enter your last name                    |
