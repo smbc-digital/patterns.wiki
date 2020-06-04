@@ -2,7 +2,6 @@
 
 [– User needs](#user-needs)<br>
 [– How it works](#how-it-works)<br>
-[– Services where this pattern is used](#services-where-this-pattern-is-used-and-link-to-test-example)<br>
 [– Status](#status)<br>
 [– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
@@ -29,13 +28,6 @@ When using this pattern, you should:
 * use the same rules for each pattern that you are using 
 * use the green plus and minus icons with link text to display more users 
 * allow users to remove a person’s details that they have entered  
-
-<br>
-
-## Services where this pattern is used and link to test example.
-
-Please click the link to explore what service this pattern is used in:
-[Link-to-master-file]().
 
 <br>
 
