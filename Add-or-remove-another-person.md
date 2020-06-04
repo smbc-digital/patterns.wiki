@@ -7,7 +7,7 @@
 [– Accessibility statement](#accessibility-statement)<br>
 [– Image examples](#image-examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
-[– Date of creation + review date](#date-of-creation--review-date)<br>
+[– Date added to the library](#date-added-to-the-library)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
 
 <hr>
@@ -69,9 +69,9 @@ For the development of this pattern, we looked closely at:
 
 <br>
 
-## Date of creation + review date
+## Date added to the library
 
-This pattern was created **.**.** and will be review **.**.**
+This pattern was added month + year
 
 <br>
 
