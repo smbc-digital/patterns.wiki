@@ -5,7 +5,7 @@
 [– Status](#status)<br>
 [– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
-[– Image examples](#image-examples)<br>
+[– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
 [– Date added to the library](#date-added-to-the-library)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
@@ -56,9 +56,9 @@ To make it AAA, we need to:
 
 <br>
 
-## Image examples
+## Examples
 
-Image of pattern here..
+[Axure mockup](https://https://5yu46a.axshare.com/#id=5vmuto)
 
 <br>
 
