@@ -1,2 +1,2 @@
 # What are Patterns?
-A design pattern is generally a reusable solution to a frequently occurring problem or design. Patterns provide the best design practice solutions for specific tasks. These patterns can initially help us to develop our online journeys much more quickly and efficiently as patterns are a description or template for how to use a design that can be used in many different situations.
+They are a set of reusable capabilities that we can use to improve the way in which we work with Services. These capabilities can initially help us to develop our online journeys much more quickly and efficiently.
