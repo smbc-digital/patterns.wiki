@@ -1,16 +1,17 @@
-Contents
-– User needs
-– How it works
-– Status
-– Error messages
-– Accessibility statement
-– Image examples
-– Research into this pattern
-– Date added to the library
-– Discuss this pattern
+## **Contents**
 
-User needs
-This pattern is to help users provide an address, using one of the following:
+[– User needs](#user-needs)<br>
+[– How it works](#how-it-works)<br>
+[– Status](#status)<br>
+[– Error messages](#error-messages)<br>
+[– Accessibility statement](#accessibility-statement)<br>
+[– Image examples](#image-examples)<br>
+[– Research into this pattern](#research-into-this-pattern)<br>
+[– Date added to the library](#date-added-to-the-library)<br>
+[– Discuss this pattern](#discuss-this-pattern)<br>
+
+<hr>
+
 
 Address lookup
 Multiple text inputs
