@@ -5,7 +5,7 @@
 [– Status](#status)<br>
 [– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
-[– Code examples](#code-exampleslinks-to-gds)<br>
+[– Image examples](#image-examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
 [– Link to next related pattern](#link-to-next-related-pattern)<br>
 [– Date of creation + review date](#date-of-creation--review-date)<br>
@@ -57,12 +57,9 @@ To make it AAA, we need to:
 
 <br>
 
-## Code examples/links to GDS
+## Image examples
 
- ``` js
-
-
- ```
+Image of pattern here..
 
 <br>
 
