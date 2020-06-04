@@ -8,7 +8,6 @@
 [– Accessibility statement](#accessibility-statement)<br>
 [– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
-[– Link to next related pattern](#link-to-next-related-pattern)<br>
 [– Date added](#date-added)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
 
