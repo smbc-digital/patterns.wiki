@@ -5,7 +5,7 @@
 [– Status](#status)<br>
 [– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
-[– Image examples](#image-examples)<br>
+[– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
 [– Date added to the library](#date-added-to-the-library)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
@@ -88,8 +88,9 @@ Add...
 
 <br>
 
-## Image examples
-Image of pattern here..
+## Examples
+Image of pattern and Axure link.
+
 
 <br>
 
