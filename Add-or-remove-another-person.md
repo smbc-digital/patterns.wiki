@@ -7,7 +7,6 @@
 [– Accessibility statement](#accessibility-statement)<br>
 [– Image examples](#image-examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
-[– Link to next related pattern](#link-to-next-related-pattern)<br>
 [– Date of creation + review date](#date-of-creation--review-date)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
 
@@ -67,13 +66,6 @@ Image of pattern here..
 For the development of this pattern, we looked closely at:
 
 [Ministry of Justice](https://moj-design-system.herokuapp.com/components/add-another)
-
-<br>
-
-## Link to next related pattern
-
-[Pattern 1]()<br>
-[Pattern 2]()<br>
 
 <br>
 
