@@ -49,13 +49,6 @@ Button text:
 
 <br>
 
-## Services where this pattern is used and link to test example.
-
-Please click the link to explore what service this pattern is used in:
-[Link-to-master-file]().
-
-<br>
-
 ## Status
 
 Working progress
@@ -80,9 +73,7 @@ To make it AAA, we need to:
 
 ## Examples
 
- ``` js
-
- ```
+AXURE MOCKUP LINK HERE
 
 <br>
 
