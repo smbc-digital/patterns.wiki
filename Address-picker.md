@@ -5,7 +5,7 @@
 [– Status](#status)<br>
 [– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
-[– Image examples](#image-examples)<br>
+[– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
 [– Date added to the library](#date-added-to-the-library)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
@@ -64,14 +64,6 @@ If you are asking users to enter their address in multiple fields, set the aut
 
 To make sure the user’s addresses will not be spellchecked, set the spellcheck attribute to false. 
 
-
-<br>
-
-## Services where this pattern is used and link to test example.
-
-Please click the link to explore what service this pattern is used in:
-[Link-to-master-file]().
-
 <br>
 
 ## Status
@@ -107,7 +99,7 @@ To make it AAA, we need to:
 
 <br>
 
-## Image examples
+## Examples
 
 Image of pattern here..
 
