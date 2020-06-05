@@ -55,6 +55,11 @@ To make it AAA, we need to:
 
 <br>
 
+## Research into this pattern
+More research is needed to develop this pattern.
+
+<br>
+
 ## Date added to the library
 
 This pattern was added month + year
