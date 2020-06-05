@@ -8,8 +8,6 @@
 <br>
 [Book]()
 <br>
-[Date input](https://github.com/smbc-digital/Patterns/wiki/Date-input)
-<br>
 [Eligibility end-point](https://github.com/smbc-digital/Patterns/wiki/Eligibility-end-point)
 <br>
 [Error pages](https://github.com/smbc-digital/Patterns/wiki/Error-pages)
