@@ -7,7 +7,6 @@
 [– Accessibility statement](#accessibility-statement)<br>
 [– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
-[– Date added to the library](#date-added-to-the-library)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
 
 <hr>
@@ -118,12 +117,6 @@ For the development of this pattern, we looked closely at:<br>
 [Phone - GOV.UK](https://design-system.service.gov.uk/patterns/telephone-numbers/)<br>
 [Email - GOV.UK](https://design-system.service.gov.uk/patterns/email-addresses/)<br>
 [Smashing magazine - one thing per page](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/)
-
-<br>
-
-## Date added to the library
-
-This pattern was added month + year
 
 <br>
 
