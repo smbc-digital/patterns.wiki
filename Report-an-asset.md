@@ -6,7 +6,6 @@
 [– Accessibility statement](#accessibility-statement)<br>
 [– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
-[– Date added to the library](#date-added-to-the-library)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
 
 <hr>
@@ -119,12 +118,6 @@ To make it AAA, we need to:
 ## Research into this pattern
 
 []()
-
-<br>
-
-## Date added to the library 
-
-This pattern was added month + year
 
 <br>
 
