@@ -55,13 +55,6 @@ To make it AAA, we need to:
 
 <br>
 
-## Research into this pattern
-For the development of this pattern, we looked closely at:
-
-[Ministry of Justice](https://moj-design-system.herokuapp.com/components/add-another)
-
-<br>
-
 ## Date added to the library
 
 This pattern was added month + year
