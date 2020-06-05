@@ -70,9 +70,11 @@ Pause
 
 ## Add/remove component 
 <br>
-This component was created before the implementation of the GOV.UK design system as a part of the user details [add/remove a person](https://github.com/smbc-digital/patterns/wiki/Add-or-remove-another-person) pattern.
+This component was created before the implementation of the GOV.UK design system. Further research is needed to develop and modify this component. 
 
-Further research is needed to develop and modify this component. 
+
+<br>
+
 
 This component also includes the GOV.UK typography styling for [links](https://design-system.service.gov.uk/styles/typography/#links).
 
