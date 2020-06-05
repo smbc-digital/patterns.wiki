@@ -1,4 +1,5 @@
 [Home](https://github.com/smbc-digital/Patterns/wiki)
+
 [SMBC Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki)
 ***
 
