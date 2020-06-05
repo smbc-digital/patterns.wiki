@@ -101,7 +101,9 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup](https://5yu46a.axshare.com/#id=t0uq3w)
+[Axure mockup - Stockport resident](https://5yu46a.axshare.com/#id=jzdtpl)
+
+[Axure mockup - Non Stockport resident](https://5yu46a.axshare.com/#id=guc3nv)
 
 <br>
 
