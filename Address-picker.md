@@ -74,12 +74,17 @@ Working progress
 
 ## Error messages
 
+Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
+ 
 For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
 
-Use this message when an invalid address has been entered:
-* Check the postcode and try again
-* Check the Address Line 1 and try again
-* Check the Town and try again
+| Label              | Error state                | Validation messages                         |
+| ------------------ | -------------------------- | ------------------------------------------- |
+| Postcode lookup    | If the text field is blank | Enter [your/their] postcode                 |
+| Postcode lookup    | If the postcode is in the incorrect format | Enter a postcode in the correct format|
+| Select the address below | If the user hasn't selected an address | Select [your/their] address from the list|
+| Address line 1     | If the text field is blank | Enter [your/their] address                  |
+| Town or city       | If the text field is blank | Enter the town or city.                     |
 
 <br>
 
