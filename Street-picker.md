@@ -49,7 +49,7 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 
 | Label              | Error state                | Validation messages                         |
 | ------------------ | -------------------------- | ------------------------------------------- |
-| Street lookup      | If the text field is blank | Enter the street                            |
+| Street lookup      | If the text field is blank | Enter the street name                       |
 | Select the street below | If the user hasn't selected a street | Select the street from the list|
 
 <br>
