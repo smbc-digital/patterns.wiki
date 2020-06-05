@@ -86,13 +86,6 @@ For the development of this pattern, we looked closely at:<br>
 
 <br>
 
-## Link to next related pattern
-
-[Pattern 1]()<br>
-[Pattern 2]()<br>
-
-<br>
-
 ## Date added to the library
 
 This pattern was added month + year
