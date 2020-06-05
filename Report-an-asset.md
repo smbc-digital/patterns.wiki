@@ -3,7 +3,6 @@
 [– User needs](#user-needs)<br>
 [– How it works](#how-it-works)<br>
 [– Status](#status)<br>
-[– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
 [– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
@@ -92,13 +91,6 @@ If pop-ups are still hiding information to users, then a possible solution would
 ## Status
 
 Working progress
-
-<br>
-
-## Error messages
-
-* We’re sorry, there was a problem with the map
-* Reload the page to try again
 
 <br>
 
