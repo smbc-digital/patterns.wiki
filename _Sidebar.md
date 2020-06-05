@@ -22,6 +22,8 @@
 <br>
 [Report an asset](https://github.com/smbc-digital/Patterns/wiki/Report-an-asset)
 <br>
+[Street picker](https://github.com/smbc-digital/Patterns/wiki/Street-picker)
+<br>
 [Success page](https://github.com/smbc-digital/Patterns/wiki/Success-page)
 
 
