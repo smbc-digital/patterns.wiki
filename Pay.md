@@ -190,7 +190,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup](https://dsg6jw.axshare.com)
+[Axure mockup - pay](https://dsg6jw.axshare.com)
 
 <br>
 
