@@ -120,7 +120,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup](https://xs1t9c.axshare.com)
+[Axure mockup - report an asset](https://xs1t9c.axshare.com)
 
 <br>
 
