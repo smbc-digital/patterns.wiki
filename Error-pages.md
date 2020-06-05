@@ -3,7 +3,6 @@
 [– User needs](#user-needs)<br>
 [– How it works](#how-it-works)<br>
 [– Status](#status)<br>
-[– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
 [– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
