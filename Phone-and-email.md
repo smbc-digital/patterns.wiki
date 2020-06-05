@@ -75,22 +75,14 @@ Working progress
 
 ## Error messages
 
-For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
-
-Use this message when an invalid phone number has been entered:
-* Check the phone number and try again<br>
-
-Use this message when an invalid email address has been entered:
-* Check the email address and try again
-
 Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
  
 For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
 
-| Label                          | Error state    | Validation messages                     |
-| ------------------------------ | -------------- | --------------------------------------- |
-| First name                     | Text           | Enter your first name                   |
-| Last name                      | Text           | Enter your last name                    |
+| Label              | Error state                | Validation messages                         |
+| ------------------ | -------------------------- | ------------------------------------------- |
+| Phone number       | If the text field is blank | Enter a phone number - use a/your/their/the |
+| Phone number       | If the phone number is not in the correct format | Enter a phone number, like 01632 960 001, 07700 900 982 or +44 0808 157 0192  |
 
 <br>
 
