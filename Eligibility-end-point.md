@@ -6,7 +6,6 @@
 [– Accessibility statement](#accessibility-statement)<br>
 [– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
-[– Date added to the library](#date-added-to-the-library)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
 
 <hr>
@@ -81,12 +80,6 @@ For the development of this pattern, we looked closely at:<br>
 [GOV.UK - problem with the service](https://design-system.service.gov.uk/patterns/problem-with-the-service-pages/)<br>
 [GOV.UK - service unavailable](https://design-system.service.gov.uk/patterns/service-unavailable-pages/)<br>
 [GOV.UK - page not found](https://design-system.service.gov.uk/patterns/page-not-found-pages/)
-
-<br>
-
-## Date added to the library
-
-This pattern was added month + year
 
 <br>
 
