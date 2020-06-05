@@ -101,7 +101,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-Image of pattern here..
+[Axure mockup](https://5yu46a.axshare.com/#id=t0uq3w)
 
 <br>
 
