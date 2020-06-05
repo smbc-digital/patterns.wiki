@@ -112,7 +112,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-AXURE LINK HERE
+[Axure mockup](https://5yu46a.axshare.com/#id=gry5c5)
 
 <br>
 
