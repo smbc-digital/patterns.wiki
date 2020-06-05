@@ -74,7 +74,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-AXURE LINK HERE
+[Axure mockup](https://bs0mih.axshare.com/#id=8mkl1h)
 
 <br>
 
