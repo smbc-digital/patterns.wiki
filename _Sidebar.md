@@ -6,7 +6,7 @@
 <br>
 [Address picker](https://github.com/smbc-digital/Patterns/wiki/Address-picker)
 <br>
-[Book]()
+[Book](https://github.com/smbc-digital/Patterns/wiki/Book)
 <br>
 [Eligibility end-point](https://github.com/smbc-digital/Patterns/wiki/Eligibility-end-point)
 <br>
