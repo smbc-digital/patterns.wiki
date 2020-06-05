@@ -62,7 +62,8 @@ To make it AAA, we need to:
 
 ## Examples
 
-AXURE LINK HERE
+[Axure mockup desktop view](https://bs0mih.axshare.com/#id=iyferl)
+[Axure mockup mobile view](https://bs0mih.axshare.com/#id=jz4u4x)
 
 <br>
 
