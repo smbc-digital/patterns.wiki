@@ -3,9 +3,9 @@
 [– User needs](#user-needs)<br>
 [– How it works](#how-it-works)<br>
 [– Status](#status)<br>
+[– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
 [– Examples](#examples)<br>
-[– Research into this pattern](#research-into-this-pattern)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
 
 <hr>
@@ -41,6 +41,19 @@ Working progress
 
 <br>
 
+## Error messages
+
+Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
+ 
+For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
+
+| Label              | Error state                | Validation messages                         |
+| ------------------ | -------------------------- | ------------------------------------------- |
+| Street lookup      | If the text field is blank | Enter the street                            |
+| Select the street below | If the user hasn't selected a street | Select the street from the list|
+
+<br>
+
 ## Accessibility statement
 
 This pattern has a rating of AA.
@@ -59,7 +72,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - street picker]()
+[Axure mockup - street picker](https://5yu46a.axshare.com/#id=jzdtpl)
 
 <br>
 
