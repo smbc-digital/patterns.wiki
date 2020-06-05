@@ -1,1 +1,121 @@
-test
+## **Contents**
+
+[– User needs](#user-needs)<br>
+[– How it works](#how-it-works)<br>
+[– Status](#status)<br>
+[– Error messages](#error-messages)<br>
+[– Accessibility statement](#accessibility-statement)<br>
+[– Examples](#examples)<br>
+[– Research into this pattern](#research-into-this-pattern)<br>
+[– Discuss this pattern](#discuss-this-pattern)<br>
+
+<hr>
+
+
+## User needs
+This pattern is to help users provide a street location via "Street lookup".
+
+<br>
+
+## How it works
+
+The address picker identifies a Stockport address by having users entering their postcode and selecting their address from a list. For occasions where necessary, there is also an option to enter address manually. 
+
+
+### Address picker 
+
+When using the address picker, you should: 
+
+* Use inset text to inform the user when the address picker is restricted to Stockport addresses only.
+* Allow people to enter their postcodes in upper or lower case and with or without spaces.
+* Provide a manual option – this should be presented as a link.
+
+<br>
+
+### Manual input
+
+When using the manual input, you should: 
+
+* Make all text inputs mandatory except, Address line 2 which is optional.
+* Accommodate for long addresses using larger character allowances. For example, users who might include a flat number or house name.
+* Allow people to enter their postcodes in upper or lower case and with or without spaces.
+
+<br>
+
+#### Use the autocomplete attribute on address fields 
+
+Use the autocomplete attribute when asking for a user’s address. This lets browsers autofill the information on a user’s behalf if they’ve entered it previously. 
+
+If you are asking users to enter their address in multiple fields, set the autocomplete attribute on all fields using: 
+
+* For fields labelled ‘Postcode’
+* For fields labelled ‘Address Line 1’
+* For fields labelled ‘Address Line 2’ 
+* For fields labelled ‘Town’
+
+<br>
+
+#### Do not spellcheck user’s addresses 
+
+To make sure the user’s addresses will not be spellchecked, set the spellcheck attribute to false. 
+
+<br>
+
+## Status
+
+Working progress
+
+<br>
+
+## Error messages
+
+Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
+ 
+For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
+
+| Label              | Error state                | Validation messages                         |
+| ------------------ | -------------------------- | ------------------------------------------- |
+| Postcode lookup    | If the text field is blank | Enter [your/their] postcode                 |
+| Postcode lookup    | If the postcode is in the incorrect format | Enter a postcode in the correct format|
+| Select the address below | If the user hasn't selected an address | Select [your/their] address from the list|
+| Address line 1     | If the text field is blank | Enter [your/their] address                  |
+| Town or city       | If the text field is blank | Enter the town or city                      |
+
+<br>
+
+## Accessibility statement
+
+This pattern has a rating of AA.
+
+Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
+[Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
+
+
+### Improvements
+
+To make it AAA, we need to:
+
+* Add...
+
+<br>
+
+## Examples
+
+[Axure mockup - Stockport resident address picker](https://5yu46a.axshare.com/#id=jzdtpl)
+
+[Axure mockup - Non Stockport resident address picker](https://5yu46a.axshare.com/#id=guc3nv)
+
+<br>
+
+## Research into this pattern
+
+For the development of this pattern, we looked closely at:<br>
+[GOV.UK](https://design-system.service.gov.uk/patterns/addresses/)<br>
+[Smashing magazine - one thing per page](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/)
+
+<br>
+
+## Discuss this pattern
+
+
+<br>
