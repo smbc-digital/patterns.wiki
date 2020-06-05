@@ -73,7 +73,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-AXURE MOCKUP LINK HERE
+[Axure mockup](https://bs0mih.axshare.com/#id=n9piny)
 
 <br>
 
