@@ -7,7 +7,6 @@
 [– Accessibility statement](#accessibility-statement)<br>
 [– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
-[– Date added to the library](#date-added-to-the-library)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
 
 <hr>
@@ -117,12 +116,6 @@ To make it AAA, we need to:
 For the development of this pattern, we looked closely at:<br>
 [GOV.UK](https://design-system.service.gov.uk/patterns/addresses/)<br>
 [Smashing magazine - one thing per page](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/)
-
-<br>
-
-## Date added to the library
-
-This pattern was added month + year
 
 <br>
 
