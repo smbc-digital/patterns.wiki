@@ -105,7 +105,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Stockport resident address picker](https://5yu46a.axshare.com/#id=jzdtpl)
+[Axure mockup - Stockport resident address picker](https://app.axure.cloud/app/project/5yu46a/preview/t0uq3w)
 
 [Axure mockup - Non Stockport resident address picker](https://5yu46a.axshare.com/#id=guc3nv)
 
