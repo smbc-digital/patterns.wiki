@@ -55,7 +55,7 @@ If you are asking users to enter their address in multiple fields, set the aut
 * For fields labelled ‘Postcode’
 * For fields labelled ‘Address Line 1’
 * For fields labelled ‘Address Line 2’ 
-* For fields labelled ‘Town’
+* For fields labelled ‘Town or city’
 
 <br>
 
