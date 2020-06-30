@@ -71,7 +71,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Date picker](https://app.axure.cloud/app/project/5yu46a/preview/t0uq3w)
+[Axure mockup - Date picker](https://oku3ny.axshare.com)
 
 <br>
 
