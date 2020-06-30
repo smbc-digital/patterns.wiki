@@ -47,11 +47,9 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 
 | Label              | Error state                | Validation messages                         |
 | ------------------ | -------------------------- | ------------------------------------------- |
-| Date from     | If the text field is blank | Enter the postcode                          |
-| Postcode lookup    | If the postcode is in the incorrect format | Enter a postcode in the correct format|
-| Select the address below | If the user hasn't selected an address | Select [your/their] address from the list|
-| Address line 1     | If the text field is blank | Enter [your/their] address                  |
-| Town or city       | If the text field is blank | Enter the town or city                      |
+| Date from          | If the text field is blank |                                             |
+| Date to            | If the date is in the incomplete  |                                      |
+
 
 <br>
 
