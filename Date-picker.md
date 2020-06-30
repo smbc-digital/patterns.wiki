@@ -47,8 +47,8 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 
 | Label              | Error state                | Validation messages                         |
 | ------------------ | -------------------------- | ------------------------------------------- |
-| Date from          | If the text field is blank |                                             |
-| Date to            | If the date is in the incomplete  |                                      |
+| Date               | If the text field is blank |  Enter the date you'd like the...           |
+| Date               | If the date is entered incorrectly| Check the date and try again         |
 
 
 <br>
