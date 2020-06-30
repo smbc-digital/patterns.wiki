@@ -21,11 +21,7 @@ This pattern is to help users pick a date in the near future; the use of a calen
 
 ## How it works
 
-The date picker pattern allows users to enter a date, either with a textbox or the use of a visual representation of a calendar. 
-
-The field input presents the resulting format in day, month and year or DD/MM/YYYY.
-
-By presenting the user with a calendar, it allows them to easily see what day of the week and week of the month a particular date is in, which is made useful when picking dates.
+The date picker pattern allows users to enter a date, either with a textbox or the use of a visual representation of a calendar. The field input presents the resulting format in day, month and year or DD/MM/YYYY.By presenting the user with a calendar, it allows them to easily see what day of the week and week of the month a particular date is in, which is made useful when picking dates.
 
 The use of calendar control relies on HTML5 and should be treated as an enhancement; users should always be able to enter the date into a text field as well as use the control.
 
@@ -78,7 +74,7 @@ To make it AAA, we need to:
 ## Research into this pattern
 
 For the development of this pattern, we looked closely at:<br>
-[GOV.UK]()<br>
+[GOV.UK](https://design-system.service.gov.uk/components/date-input/)<br>
 
 
 <br>
