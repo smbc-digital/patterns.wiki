@@ -80,7 +80,7 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 
 | Label              | Error state                | Validation messages                         |
 | ------------------ | -------------------------- | ------------------------------------------- |
-| Phone number       | If the text field is blank | Enter a phone number                        |
+| Phone number       | If the text field is blank | Enter [a/your/their] phone number                        |
 | Phone number       | If the phone number is not in the correct format | Enter a phone number, like 01632 960 001, 07700 900 982 or +44 0808 157 0192  |
 |                    |                            |                                             |
 | Email address      | If the text field is blank | Enter [your/their] email address            |
