@@ -25,8 +25,8 @@ The date picker pattern allows users to enter a date, either with a textbox or t
 
 The use of calendar control relies on HTML5 and should be treated as an enhancement; users should always be able to enter the date into a text field as well as use the control.
 
-The user interface can vary from browser to browser [browser to browser](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/date)
-, and not all browsers are compatible with HTML 5 calendar. In unsupported browsers, for example, IE and Safari the calendar diminishes to just a textbox.
+The user interface can vary from browser to browser, you can see this on [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/date)
+, and not all browsers are compatible with HTML 5 calendar, you can see this on [Caniuse.com](https://caniuse.com/#search=type%3D%22date%22). In unsupported browsers, for example, IE and Safari the calendar diminishes to just a textbox.
 
 <br>
 
