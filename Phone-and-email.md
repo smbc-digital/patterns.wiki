@@ -26,7 +26,7 @@ If you are asking users for both details, then they should be presented on the s
 When collecting a user’s phone number, you should:
 
 * Allow users to enter a phone number in multiple formats. For example, this could be an area code, spaces, hyphens, brackets and dashes, and with +44.
-* Validate phone numbers so you can let users know if they have entered one incorrectly. 
+* We are only validating the phone number field when it is blank; this is due to an understanding that we will be researching how users react to no validations when typing a phone number.
 
 #### Use the autocomplete attribute on phone numbers 
 
@@ -80,8 +80,7 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 
 | Label              | Error state                | Validation messages                         |
 | ------------------ | -------------------------- | ------------------------------------------- |
-| Phone number       | If the text field is blank | Enter [a/your/their] phone number                        |
-| Phone number       | If the phone number is not in the correct format | Enter a phone number, like 01632 960 001, 07700 900 982 or +44 0808 157 0192  |
+| Phone number       | If the text field is blank | Enter [a/your/their] phone number           |
 |                    |                            |                                             |
 | Email address      | If the text field is blank | Enter [your/their] email address            |
 | Email address      | If the email address is not in the correct format | Enter an email address in the correct format, like name@example.com |
