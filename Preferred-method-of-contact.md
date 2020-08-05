@@ -25,7 +25,7 @@ If you are asking users to select their preferred method of contact, then the fi
 
 **If phone is selected:** 
 <br>
-The user is taken to a page where phone number is mandatory and email address is optional. You can provide **hint text** in this instance to tell the user that they’ll receive email confirmation **if** they provide an email address **as well** as phone number. But the preferred method for the service getting in touch with the user will be by phone number.  
+The user is taken to a page where phone number is **mandatory** and email address is **optional**. You can provide **hint text** in this instance to tell the user that they’ll receive email confirmation **if** they provide an email address **as well** as phone number. But the preferred method for the service getting in touch with the user will be by phone number.  
 
 <br>
 
