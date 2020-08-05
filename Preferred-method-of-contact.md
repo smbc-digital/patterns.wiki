@@ -30,9 +30,7 @@ The user is taken to a page where phone number is mandatory and email address is
 <br>
 
 **If email is selected:**
-
 <br>
-
 The user is taken to a page where email address is **mandatory** and phone number is **optional**. 
 
 <br>
