@@ -25,6 +25,8 @@
 [Street picker](https://github.com/smbc-digital/Patterns/wiki/Street-picker)
 <br>
 [Success page](https://github.com/smbc-digital/Patterns/wiki/Success-page)
+<br> 
+[Preferred method of contact]()
 
 
 
