@@ -13,13 +13,21 @@
 
 
 ## User needs
-Use this pattern when the service requires a phone number or email address.
+Use this pattern when you are giving the user the option of how they would prefer to be contacted by the service.
 
 <br>
 
 ## How it works
 
-If you are asking users for both details, then they should be presented on the same page, if a service is only collecting one of the two, then it be displayed on its own page.
+If you are asking users to select their preferred method of contact, then the first page will ask the user to select either ‘phone’ or ‘email’ using radio buttons.  
+Inset text can be added to the radio button page to tell the user why we are collecting their contact details, such as: 
+‘We may need to get in touch with you about your [report]’ 
+If phone is selected: 
+The user is taken to a page where phone number is mandatory and email address is optional. You can provide ‘hint text’ in this instance to tell the user that they’ll receive email confirmation if they provide an email address as well as phone number. But the preferred method for the service getting in touch with the user will be by phone number.  
+If email is selected: 
+The user is taken to a page where email address is mandatory and phone number is optional. 
+
+* Note: * Only collect contact details if the service genuinely needs them, make sure that the service understands that not everyone has or can use a phone or email.
 
 ### Phone number
 
@@ -55,15 +63,7 @@ for fields labelled ‘email address’
 
 #### Do not spellcheck user’s email addresses 
 
-Make sure the user’s email addresses will not be spellchecked, set the spellcheck attribute to false. 
-
-<br>
-
-## Services where this pattern is used and link to test example.
-
-Please click the link to explore what service this pattern is used in:
-[Link-to-master-file]().
-
+Make sure the user’s email addresses will not be spellchecked, set the spellcheck attribute to false.
 <br>
 
 ## Status
@@ -106,17 +106,14 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - phone and email](https://5yu46a.axshare.com/#id=gry5c5)
+[Axure mockup - Preferred method of contact](https://5yu46a.axshare.com/#id=f72yyu)
 
 <br>
 
 ## Research into this pattern
 
 For the development of this pattern, we looked closely at:<br>
-[Phone - GOV.UK](https://design-system.service.gov.uk/patterns/telephone-numbers/)<br>
-[Email - GOV.UK](https://design-system.service.gov.uk/patterns/email-addresses/)<br>
-[Smashing magazine - one thing per page](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/)
-
+[Radios GOV.UK](https://design-system.service.gov.uk/components/radios/)<br>
 <br>
 
 ## Discuss this pattern
