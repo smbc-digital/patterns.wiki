@@ -26,7 +26,7 @@
 <br>
 [Success page](https://github.com/smbc-digital/Patterns/wiki/Success-page)
 <br> 
-[Preferred method of contact]()
+[Preferred method of contact](https://github.com/smbc-digital/patterns/wiki/Preferred-method-of-contact)
 
 
 
