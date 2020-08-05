@@ -13,7 +13,7 @@
 
 
 ## User needs
-This pattern is to help users pick a date in the past or near future; the use of a calendar control can aid users to select the right date. A typical example is for selecting a date in the past.
+This pattern is to help users pick a date in the past or near future; the use of a calendar control can aid users to select the right date. 
 
 
 <br>
