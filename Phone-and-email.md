@@ -48,7 +48,7 @@ When asking users for their email address, you must:
 
 Use the autocomplete attribute when asking for an email address This lets browsers autofill the information on a user’s behalf if they’ve entered it previously. 
 
-If you are asking users to enter their email address, set the autocomplete attribute on all fields using: 
+If you are asking users to enter their email address, set the  autocomplete attribute on all fields using: 
 
 for fields labelled ‘email address’ 
 
