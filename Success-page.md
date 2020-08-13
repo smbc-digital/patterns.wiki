@@ -32,7 +32,7 @@ Success page must include:
 Success pages could include: 
 
 * a leading paragraph in the panel component
-* a reference number in the panel component if the service requires it
+* a reference number in the panel component or within the body text if the service requires it
 
 <br>
 
