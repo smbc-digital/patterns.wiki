@@ -15,8 +15,10 @@
 ## User needs
 This pattern is to help users provide an address, using one of the following: 
 
-* Address lookup
-* Multiple text inputs
+* Address picker
+* Manual input
+
+(Or, in some cases if no manual entry can be provided the user is given an action for how to provide the address)
 
 <br>
 
@@ -65,6 +67,12 @@ To make sure the user’s addresses will not be spellchecked, set the spellcheck
 
 <br>
 
+### No manual input
+
+Use the [GOV.UK Design System 'Details' component](https://design-system.service.gov.uk/components/details/) **instead** of manual address input when the user **can't** find their address in the list and it's a business requirement to have a unique property reference number for the street or property to associate the case to. The component is a link that expands to show some guidance text when a user clicks on it. 
+
+The link should always say **'I can't find my address in the list'** and the guidance text when the link expands is configurable depending on the context.
+
 ## Status
 
 Working progress
@@ -108,6 +116,8 @@ To make it AAA, we need to:
 [Axure mockup - Stockport resident address picker](https://app.axure.cloud/app/project/5yu46a/preview/t0uq3w)
 
 [Axure mockup - Non Stockport resident address picker](https://5yu46a.axshare.com/#id=guc3nv)
+
+[Axure mockup - No manual entry](https://5yu46a.axshare.com/#id=frcjnm)
 
 <br>
 
