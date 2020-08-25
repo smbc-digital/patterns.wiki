@@ -18,7 +18,7 @@ This pattern is to help users provide an address, using one of the following:
 * Address picker
 * Manual input
 
-(Or, in some cases if no manual entry can be provided the user is given an action for how to provide the address)
+(Or, in some cases if no manual input can be provided the user is given an action for how to provide the address)
 
 <br>
 
