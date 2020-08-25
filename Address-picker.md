@@ -117,7 +117,7 @@ To make it AAA, we need to:
 
 [Axure mockup - Non Stockport resident address picker](https://5yu46a.axshare.com/#id=guc3nv)
 
-[Axure mockup - No manual entry](https://5yu46a.axshare.com/#id=frcjnm)
+[Axure mockup - No manual input](https://5yu46a.axshare.com/#id=frcjnm)
 
 <br>
 
