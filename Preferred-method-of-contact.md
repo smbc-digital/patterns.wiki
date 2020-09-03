@@ -89,6 +89,8 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 
 | Label              | Error state                | Validation messages                         |
 | ------------------ | -------------------------- | ------------------------------------------- |
+| How would you like to be contacted?| If the text field is blank | Select if you'd like to be contacted by phone or email |
+|                    |                            |                                             |
 | Phone number       | If the text field is blank | Enter [a/your/their] phone number           |
 |                    |                            |                                             |
 | Email address      | If the text field is blank | Enter [your/their] email address            |
