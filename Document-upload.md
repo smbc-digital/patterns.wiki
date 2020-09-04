@@ -20,9 +20,9 @@ This pattern is to help users upload any supporting documents by:
 
 <br>
 
-## How it works
+## How it works - Java Script disabled
 
-### Java Script disabled - Mandatory in form document upload 
+### Mandatory in form document upload 
 
 The user **must** upload their supporting documents within the form. 
 
@@ -30,16 +30,16 @@ Mandatory in form document upload allows users to select files from their device
 
 When using mandatory in form document upload, you should:
 
-* Include a list of required documents 
-* Allow users to upload documents that fit the file type and size criteria
-* Allow users to upload multiple files in one transaction
-* Allow users to delete files
+* include a list of required documents 
+* allow users to upload documents that fit the file type and size criteria
+* allow users to upload multiple files in one transaction
+* allow users to delete files
 
 [Miro - Mandatory in from document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348828709305&cot=12)
 
 
 
-### Java Script disabled - Optional in form document upload 
+### Optional in form document upload 
 
 The user **can** upload their supporting documents within the form. 
 
@@ -47,30 +47,89 @@ Optional in form document upload allows users to select files from their device,
 
 When using optional in form document upload, you should:
 
-* Include a primary and secondary button so that users can decide if they want to upload documents or submit. 
-* Allow users to submit without uploading any documents. 
-* Allow users to upload documents that fit the file type and size criteria
-* Allow users to upload multiple files in one transaction
-* Allow users to delete files
+* include a primary and secondary button so that users can decide if they want to upload documents or submit. 
+* allow users to submit without uploading any documents. 
+* allow users to upload documents that fit the file type and size criteria
+* allow users to upload multiple files in one transaction
+* allow users to delete files
 
 [Miro - Optional in from document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348833421224&cot=12)
 
 
 
-### Java Script disabled - Multiple mandatory and optional in form document upload
+### Multiple mandatory and optional in form document upload
 
 The user must upload the documents required on each mandatory upload page. An optional upload is included after the mandatory uploads, to allow the user to upload any additional files. This pattern is usually used for specific services that require legal or important documents. To ensure specific documents are uploaded, the uploads are split up into multiple mandatory upload pages to ensure no documents are missed and that the correct amount are uploaded.
 
 When using mandatory and optional in form document upload, you should:
 
-* Include more than one mandatory document upload page 
-* List the documents needed on each page 
-* Remind the user on the next page what documents they have already uploaded 
-* Allow users to upload documents that fit the file type and size criteria
-* Allow users to upload multiple files in one transaction
-* Allow users to delete files
-* If an optional upload is needed, include a primary and secondary button so that users can decide if they want to upload documents or submit
+* include more than one mandatory document upload page 
+* list the documents needed on each page 
+* remind the user on the next page what documents they have already uploaded 
+* allow users to upload documents that fit the file type and size criteria
+* allow users to upload multiple files in one transaction
+* allow users to delete files
+* if an optional upload is needed, include a primary and secondary button so that users can decide if they want to upload documents or submit
  
+[Miro - Multiple mandatory and optional in form document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348877049382&cot=12)
+
+
+
+### Out of form document upload
+
+The user must upload their documents after submitting a form using the link provided on the success page or email, the user will be directed to a mandatory document upload page. This is used in cases where the user may need more time to gather any documents that they need. 
+
+When using out of form document upload, you should:
+
+* include a reference number taken from the success page or email
+* include breadcrumbs 
+* include reCAPTCHA before the user submits the document uploads 
+* allow users to upload documents that fit the file type and size criteria
+* allow users to upload multiple files in one transaction
+* allow users to delete files
+
+[Miro - Out of form document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348856421057&cot=12)
+ 
+<br>
+
+## How it works - Java Script enabled
+
+
+### Mandatory in form document upload 
+
+Still in development/in the backlog
+
+[Axure - Mandatory document upload - MOBILE](https://45q1vx.axshare.com/#id=o0wzuy)
+ 
+[Axure - Mandatory document upload - DESKTOP](https://45q1vx.axshare.com/#id=342mr3)
+
+
+### Optional in form document upload 
+
+Still in development/in the backlog
+
+[Axure - Optional document upload - DESKTOP](https://45q1vx.axshare.com/#id=342mr3)
+
+[Axure - Optional document upload - MOBILE](https://45q1vx.axshare.com/#id=o0wzuy)
+ 
+
+
+### Multiple mandatory and optional in form document upload
+
+Still in development/in the backlog
+
+[Axure - Mandatory multiple and optional document upload - MOBILE](https://45q1vx.axshare.com/#id=khi0fy)
+
+
+
+### Out of form document upload
+
+Still in development/in the backlog
+
+[Axure - Out of form document upload - DESKTOP](https://45q1vx.axshare.com/#id=3c8uk5)
+
+[Axure - Out of form document upload - MOBILE](https://45q1vx.axshare.com/#id=5eirv9)
+
 
 
 
