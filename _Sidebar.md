@@ -10,7 +10,7 @@
 <br>
 [Book](https://github.com/smbc-digital/Patterns/wiki/Book)
 <br>
-[Document upload]()
+[Document upload](https://github.com/smbc-digital/patterns/wiki/Document-upload)
 <br>
 [Eligibility end-point](https://github.com/smbc-digital/Patterns/wiki/Eligibility-end-point)
 <br>
