@@ -148,7 +148,8 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 | ------------------ | -------------------------- | ------------------------------------------- |
 | Choose file        | If a file hasn't been uploaded in a mandatory upload and the uses presses submit/continue/upload file(s) | You must upload a file                         |
 <br>
-Erro Messages [Miro mock-ups](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12)<br>
+
+Erro Messages-[Miro mock-ups](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12)<br>
 
 ## Accessibility statement
 
