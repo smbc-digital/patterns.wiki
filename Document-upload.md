@@ -11,7 +11,6 @@
 
 <hr>
 
-
 ## User needs
 This pattern is to help users upload any supporting documents by:
 
@@ -36,44 +35,44 @@ When using mandatory in form document upload, you should:
 * Allow users to upload multiple files in one transaction
 * Allow users to delete files
 
+[Miro - Mandatory in from document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348828709305&cot=12)
 
-<br>
 
 
-### Manual input
+### Java Script disabled - Optional in form document upload 
 
-When using the manual input, you should: 
+The user **can** upload their supporting documents within the form. 
 
-* Make all text inputs mandatory except, Address line 2 which is optional.
-* Accommodate for long addresses using larger character allowances. For example, users who might include a flat number or house name.
-* Allow people to enter their postcodes in upper or lower case and with or without spaces.
+Optional in form document upload allows users to select files from their device, view the files they have chosen in a table format with the opportunity to delete files, re-upload or upload more files and finally submit the form. Or the user can press submit once they have reached the document upload page if they do not have any supporting documents to upload. 
 
-<br>
+When using optional in form document upload, you should:
 
-#### Use the autocomplete attribute on address fields 
+* Include a primary and secondary button so that users can decide if they want to upload documents or submit. 
+* Allow users to submit without uploading any documents. 
+* Allow users to upload documents that fit the file type and size criteria
+* Allow users to upload multiple files in one transaction
+* Allow users to delete files
 
-Use the autocomplete attribute when asking for a user’s address. This lets browsers autofill the information on a user’s behalf if they’ve entered it previously. 
+[Miro - Optional in from document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348833421224&cot=12)
 
-If you are asking users to enter their address in multiple fields, set the autocomplete attribute on all fields using: 
 
-* For fields labelled ‘Postcode’
-* For fields labelled ‘Address Line 1’
-* For fields labelled ‘Address Line 2’ 
-* For fields labelled ‘Town or city’
 
-<br>
+### Java Script disabled - Multiple mandatory and optional in form document upload
 
-#### Do not spellcheck user’s addresses 
+The user must upload the documents required on each mandatory upload page. An optional upload is included after the mandatory uploads, to allow the user to upload any additional files. This pattern is usually used for specific services that require legal or important documents. To ensure specific documents are uploaded, the uploads are split up into multiple mandatory upload pages to ensure no documents are missed and that the correct amount are uploaded.
 
-To make sure the user’s addresses will not be spellchecked, set the spellcheck attribute to false. 
+When using mandatory and optional in form document upload, you should:
 
-<br>
+* Include more than one mandatory document upload page 
+* List the documents needed on each page 
+* Remind the user on the next page what documents they have already uploaded 
+* Allow users to upload documents that fit the file type and size criteria
+* Allow users to upload multiple files in one transaction
+* Allow users to delete files
+* If an optional upload is needed, include a primary and secondary button so that users can decide if they want to upload documents or submit
+ 
 
-### No manual input
 
-Use the [GOV.UK Design System 'Details' component](https://design-system.service.gov.uk/components/details/) **instead** of manual address input when the user **can't** find their address in the list **and** it's a business requirement to have a unique property reference number for the street or property to associate the case to. The component is a link that expands to show some guidance text when a user clicks on it. 
-
-The link should always say **'I can't find my address in the list'** and the guidance text when the link expands is configurable depending on the context.
 
 ## Status
 
