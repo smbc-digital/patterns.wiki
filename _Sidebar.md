@@ -10,6 +10,8 @@
 <br>
 [Book](https://github.com/smbc-digital/Patterns/wiki/Book)
 <br>
+[Document upload]()
+<br>
 [Eligibility end-point](https://github.com/smbc-digital/Patterns/wiki/Eligibility-end-point)
 <br>
 [Error pages](https://github.com/smbc-digital/Patterns/wiki/Error-pages)
