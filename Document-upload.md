@@ -1,1 +1,137 @@
-document upload
+## **Contents**
+
+[– User needs](#user-needs)<br>
+[– How it works](#how-it-works)<br>
+[– Status](#status)<br>
+[– Error messages](#error-messages)<br>
+[– Accessibility statement](#accessibility-statement)<br>
+[– Examples](#examples)<br>
+[– Research into this pattern](#research-into-this-pattern)<br>
+[– Discuss this pattern](#discuss-this-pattern)<br>
+
+<hr>
+
+
+## User needs
+This pattern is to help users upload any supporting documents by:
+
+- Upload supporting documents within an online from. 
+
+- Upload supporting documents after completing an online form via a link on the success page or success email.
+
+<br>
+
+## How it works
+
+### Java Script disabled - Mandatory in form document upload 
+
+The user **must** upload their supporting documents within the form. 
+
+Mandatory in form document upload allows users to select files from their device, view the files they have chosen in a table format with the opportunity to delete files, re-upload or upload more files and finally submit the form. 
+
+When using mandatory in form document upload, you should:
+
+* Include a list of required documents 
+* Allow users to upload documents that fit the file type and size criteria
+* Allow users to upload multiple files in one transaction
+* Allow users to delete files
+
+
+<br>
+
+
+### Manual input
+
+When using the manual input, you should: 
+
+* Make all text inputs mandatory except, Address line 2 which is optional.
+* Accommodate for long addresses using larger character allowances. For example, users who might include a flat number or house name.
+* Allow people to enter their postcodes in upper or lower case and with or without spaces.
+
+<br>
+
+#### Use the autocomplete attribute on address fields 
+
+Use the autocomplete attribute when asking for a user’s address. This lets browsers autofill the information on a user’s behalf if they’ve entered it previously. 
+
+If you are asking users to enter their address in multiple fields, set the autocomplete attribute on all fields using: 
+
+* For fields labelled ‘Postcode’
+* For fields labelled ‘Address Line 1’
+* For fields labelled ‘Address Line 2’ 
+* For fields labelled ‘Town or city’
+
+<br>
+
+#### Do not spellcheck user’s addresses 
+
+To make sure the user’s addresses will not be spellchecked, set the spellcheck attribute to false. 
+
+<br>
+
+### No manual input
+
+Use the [GOV.UK Design System 'Details' component](https://design-system.service.gov.uk/components/details/) **instead** of manual address input when the user **can't** find their address in the list **and** it's a business requirement to have a unique property reference number for the street or property to associate the case to. The component is a link that expands to show some guidance text when a user clicks on it. 
+
+The link should always say **'I can't find my address in the list'** and the guidance text when the link expands is configurable depending on the context.
+
+## Status
+
+Working progress
+
+<br>
+
+## Error messages
+
+Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
+ 
+For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
+
+| Label              | Error state                | Validation messages                         |
+| ------------------ | -------------------------- | ------------------------------------------- |
+| Postcode lookup    | If the text field is blank | Enter the postcode                          |
+| Postcode lookup    | If the postcode is in the incorrect format | Enter a postcode in the correct format|
+| Select the address below | If the user hasn't selected an address | Select [your/their] address from the list|
+| Address line 1     | If the text field is blank | Enter [your/their] address                  |
+| Town or city       | If the text field is blank | Enter the town or city                      |
+
+<br>
+
+## Accessibility statement
+
+This pattern has a rating of AA.
+
+Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
+[Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
+
+
+### Improvements
+
+To make it AAA, we need to:
+
+* Add...
+
+<br>
+
+## Examples
+
+[Axure mockup - Stockport resident address picker](https://app.axure.cloud/app/project/5yu46a/preview/t0uq3w)
+
+[Axure mockup - Non Stockport resident address picker](https://5yu46a.axshare.com/#id=guc3nv)
+
+[Axure mockup - No manual input](https://5yu46a.axshare.com/#id=frcjnm)
+
+<br>
+
+## Research into this pattern
+
+For the development of this pattern, we looked closely at:<br>
+[GOV.UK](https://design-system.service.gov.uk/patterns/addresses/)<br>
+[Smashing magazine - one thing per page](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/)
+
+<br>
+
+## Discuss this pattern
+
+
+<br>
