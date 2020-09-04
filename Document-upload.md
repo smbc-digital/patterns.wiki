@@ -5,7 +5,6 @@
 [– Status](#status)<br>
 [– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
-[– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
 
@@ -145,15 +144,11 @@ Use a validation message to identify when the user has failed to provide the inf
  
 For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
 
-| Label              | Error state                | Validation messages                         |
+| Component          | Error state                | Validation messages                         |
 | ------------------ | -------------------------- | ------------------------------------------- |
-| Postcode lookup    | If the text field is blank | Enter the postcode                          |
-| Postcode lookup    | If the postcode is in the incorrect format | Enter a postcode in the correct format|
-| Select the address below | If the user hasn't selected an address | Select [your/their] address from the list|
-| Address line 1     | If the text field is blank | Enter [your/their] address                  |
-| Town or city       | If the text field is blank | Enter the town or city                      |
-
+| Choose file        | If a file hasn't been uploaded in a mandatory upload and the uses presses submit/continue/upload file(s) | You must upload a file                         |
 <br>
+Erro Messages [Miro mock-ups](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12)<br>
 
 ## Accessibility statement
 
@@ -171,21 +166,13 @@ To make it AAA, we need to:
 
 <br>
 
-## Examples
-
-[Axure mockup - Stockport resident address picker](https://app.axure.cloud/app/project/5yu46a/preview/t0uq3w)
-
-[Axure mockup - Non Stockport resident address picker](https://5yu46a.axshare.com/#id=guc3nv)
-
-[Axure mockup - No manual input](https://5yu46a.axshare.com/#id=frcjnm)
-
-<br>
 
 ## Research into this pattern
 
 For the development of this pattern, we looked closely at:<br>
-[GOV.UK](https://design-system.service.gov.uk/patterns/addresses/)<br>
-[Smashing magazine - one thing per page](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/)
+
+[GOV.UK](https://design-system.service.gov.uk/components/file-upload/)<br>
+[MOJ.GOV.UK](https://moj-design-system.herokuapp.com)
 
 <br>
 
