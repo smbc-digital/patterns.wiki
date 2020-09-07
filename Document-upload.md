@@ -36,6 +36,7 @@ When using mandatory in form document upload, you should:
 
 [Miro - Mandatory in from document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348828709305&cot=12)
 
+[Axure - Mandatory in from document upload - DESKTOP](https://45q1vx.axshare.com/#id=jykxah&p=page_1-_mandatory_upload_js_disabled&g=1)
 
 
 ### Optional in form document upload 
@@ -54,6 +55,7 @@ When using optional in form document upload, you should:
 
 [Miro - Optional in from document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348833421224&cot=12)
 
+[Axure - Optional in from document upload - DESKTOP](https://45q1vx.axshare.com/#id=48m7c2&p=page_1-_optional_upload_js_disabled&g=1)
 
 
 ### Multiple mandatory and optional in form document upload
@@ -88,7 +90,9 @@ When using out of form document upload, you should:
 * allow users to delete files
 
 [Miro - Out of form document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348856421057&cot=12)
- 
+
+[Axure - Out of form document upload - DESKTOP](https://45q1vx.axshare.com/#id=l4q1zk&p=out_of_form_page_1-_js_disabled&g=1)
+
 <br>
 
 ## How it works - Java Script enabled
