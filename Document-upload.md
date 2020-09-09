@@ -13,9 +13,9 @@
 ## User needs
 This pattern is to help users upload any supporting documents by:
 
-- Upload supporting documents within an online from. 
+- Uploading supporting documents within an online from. 
 
-- Upload supporting documents after completing an online form via a link on the success page or success email.
+- Uploading supporting documents after completing an online form via a link on the success page or success email.
 
 <br>
 
