@@ -147,10 +147,15 @@ Working progress
 Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
  
 For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
-
-| Component          | Error state                | Validation messages                         |
-| ------------------ | -------------------------- | ------------------------------------------- |
-| Choose file        | If a file hasn't been uploaded in a mandatory upload and the uses presses submit/continue/upload file(s) | You must upload a file                         |
+| Label              | Error state                | Validation messages                         |For example           |
+| ------------------- | --------------------------  | ------------------------------------------------- | ------------------------- |
+| Choose file| If a file hasn't been uploaded in a mandatory upload and the uses presses submit/continue/upload file(s) | You must upload a file|   |
+| Choose file| If the file is the wrong file type | The selected file must be a {{list of file types}}|The selected file must be a CSV or ODS’ or ‘The selected file must be a JPG, BMP, PNG, TIF or PDF |
+| Choose file| If the file is too big | The selected file must be smaller than {{largest file size}}|The selected file must be smaller than 4MB |
+| Choose file| If the file is empty | The selected file is empty|
+| Choose file| If there was a problem and the file was not uploaded |The selected file could not be uploaded – try again|
+| Choose file| If the combined file size is over the limit | The total size of all your added files must not be more than 20MB|
+                     
 <br>
 
 Erro Messages-[Miro mock-ups](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12)<br>
