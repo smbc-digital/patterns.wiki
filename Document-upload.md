@@ -17,6 +17,18 @@ This pattern is to help users upload any supporting documents by:
 
 - Uploading supporting documents after completing an online form via a link on the success page or success email.
 
+
+## When to use document upload
+
+
+- Use **optional document upload** when the service wants users to upload any supporting documents if they have them.
+
+- Use **mandatory in-form document upload** when the service needs supporting documents that the user will have easy access to. 
+
+- Use **multiple mandatory and optional in form document upload** when the service needs specific documents from a user. This upload is usually used for legal documents to ensure that these important documents are uploaded. The optional upload at the end is optional and dependent on the service, an optional upload may be used to uploading any further supporting evidence. 
+
+- **Out of form document upload** is used when a user may not have the documents required to hand at the time of completing a form. For example, if they need to collect any documents from somewhere else that they don’t have in their home. The user is given 7 days or more (dependent on the service) to upload and provide the documents to complete their form/application. 
+
 <br>
 
 ## How it works - Java Script disabled
