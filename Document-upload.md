@@ -21,11 +21,11 @@ This pattern is to help users upload any supporting documents by:
 ## When to use document upload
 
 
-- Use **optional document upload** when the service wants users to upload any supporting documents if they have them.
+- Use **in-form optional document upload** when the service wants users to upload any supporting documents if they have them.
 
-- Use **mandatory in-form document upload** when the service needs supporting documents that the user will have easy access to. 
+- Use **in-form mandatory document upload** when the service needs supporting documents that the user will have easy access to. 
 
-- Use **multiple mandatory and optional in form document upload** when the service needs specific documents from a user. This upload is usually used for legal documents to ensure that these important documents are uploaded. The optional upload at the end is optional and dependent on the service, an optional upload may be used to uploading any further supporting evidence. 
+- Use **in-form multiple mandatory and optional document upload** when the service needs specific documents from a user. This upload is usually used for legal documents to ensure that these important documents are uploaded. The optional upload at the end is optional and dependent on the service, an optional upload may be used to uploading any further supporting evidence. 
 
 - **Out of form document upload** is used when a user may not have the documents required to hand at the time of completing a form. For example, if they need to collect any documents from somewhere else that they don’t have in their home. The user is given 7 days or more (dependent on the service) to upload and provide the documents to complete their form/application. 
 
@@ -33,31 +33,31 @@ This pattern is to help users upload any supporting documents by:
 
 ## How it works - Java Script disabled
 
-### Mandatory in form document upload 
+### Mandatory in-form document upload 
 
 The user **must** upload their supporting documents within the form. 
 
-Mandatory in form document upload allows users to select files from their device, view the files they have chosen in a table format with the opportunity to delete files, re-upload or upload more files and finally submit the form. 
+Mandatory in-form document upload allows users to select files from their device, view the files they have chosen in a table format with the opportunity to delete files, re-upload or upload more files and finally submit the form. 
 
-When using mandatory in form document upload, you should:
+When using mandatory in-form document upload, you should:
 
 * include a list of required documents 
 * allow users to upload documents that fit the file type and size criteria
 * allow users to upload multiple files in one transaction
 * allow users to delete files
 
-[Miro - Mandatory in from document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348828709305&cot=12)
+[Miro - Mandatory in-from document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348828709305&cot=12)
 
-[Axure - Mandatory in from document upload - DESKTOP](https://45q1vx.axshare.com/#id=jykxah&p=page_1-_mandatory_upload_js_disabled&g=1)
+[Axure - Mandatory in-from document upload - DESKTOP](https://45q1vx.axshare.com/#id=jykxah&p=page_1-_mandatory_upload_js_disabled&g=1)
 
 
-### Optional in form document upload 
+### Optional in-form document upload 
 
 The user **can** upload their supporting documents within the form. 
 
-Optional in form document upload allows users to select files from their device, view the files they have chosen in a table format with the opportunity to delete files, re-upload or upload more files and finally submit the form. Or the user can press submit once they have reached the document upload page if they do not have any supporting documents to upload. 
+Optional in-form document upload allows users to select files from their device, view the files they have chosen in a table format with the opportunity to delete files, re-upload or upload more files and finally submit the form. Or the user can press submit once they have reached the document upload page if they do not have any supporting documents to upload. 
 
-When using optional in form document upload, you should:
+When using optional in-form document upload, you should:
 
 * include a primary and secondary button so that users can decide if they want to upload documents or submit. 
 * allow users to submit without uploading any documents. 
@@ -65,16 +65,16 @@ When using optional in form document upload, you should:
 * allow users to upload multiple files in one transaction
 * allow users to delete files
 
-[Miro - Optional in from document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348833421224&cot=12)
+[Miro - Optional in-from document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348833421224&cot=12)
 
-[Axure - Optional in from document upload - DESKTOP](https://45q1vx.axshare.com/#id=48m7c2&p=page_1-_optional_upload_js_disabled&g=1)
+[Axure - Optional in-from document upload - DESKTOP](https://45q1vx.axshare.com/#id=48m7c2&p=page_1-_optional_upload_js_disabled&g=1)
 
 
-### Multiple mandatory and optional in form document upload
+### Multiple mandatory and optional in-form document upload
 
 The user must upload the documents required on each mandatory upload page. An optional upload is included after the mandatory uploads, to allow the user to upload any additional files. This pattern is usually used for specific services that require legal or important documents. To ensure specific documents are uploaded, the uploads are split up into multiple mandatory upload pages to ensure no documents are missed and that the correct amount are uploaded.
 
-When using mandatory and optional in form document upload, you should:
+When using mandatory and optional in-form document upload, you should:
 
 * include more than one mandatory document upload page 
 * list the documents needed on each page 
@@ -84,7 +84,7 @@ When using mandatory and optional in form document upload, you should:
 * allow users to delete files
 * if an optional upload is needed, include a primary and secondary button so that users can decide if they want to upload documents or submit
  
-[Miro - Multiple mandatory and optional in form document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348877049382&cot=12)
+[Miro - Multiple mandatory and optional in-form document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348877049382&cot=12)
 
 
 
@@ -110,7 +110,7 @@ When using out of form document upload, you should:
 ## How it works - Java Script enabled
 
 
-### Mandatory in form document upload 
+### Mandatory in-form document upload 
 
 Still in development/in the backlog
 
@@ -119,7 +119,7 @@ Still in development/in the backlog
 [Axure - Mandatory document upload - DESKTOP](https://45q1vx.axshare.com/#id=342mr3)
 
 
-### Optional in form document upload 
+### Optional in-form document upload 
 
 Still in development/in the backlog
 
@@ -129,7 +129,7 @@ Still in development/in the backlog
  
 
 
-### Multiple mandatory and optional in form document upload
+### Multiple mandatory and optional in-form document upload
 
 Still in development/in the backlog
 
@@ -164,7 +164,6 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 | Choose file| If a file hasn't been uploaded in a mandatory upload and the uses presses submit/continue/upload file(s) | You must upload a file|   |
 | Choose file| If the file is the wrong file type | The selected file must be a {{list of file types}}|The selected file must be a CSV or ODS’ or ‘The selected file must be a JPG, BMP, PNG, TIF or PDF |
 | Choose file| If the file is too big | The selected file must be smaller than {{largest file size}}|The selected file must be smaller than 4MB |
-| Choose file| If the file is empty | The selected file is empty|
 | Choose file| If there was a problem and the file was not uploaded |The selected file could not be uploaded – try again|
 | Choose file| If the combined file size is over the limit | The total size of all your added files must not be more than 20MB|
                      
