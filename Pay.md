@@ -102,14 +102,6 @@ Reassure users that they have completed a transaction and helps them understand 
 <hr>
 <br>
 
-**Logic:** for when a user has added their optional email address:
-
-‘If you've provided your email address you'll receive a confirmation email.’
-
-<br>
-<hr>
-<br>
-
 **Logic:** If an email address is optional:
 
 'If you provided your email address when you made your payment, you’ll receive an email receipt.'
