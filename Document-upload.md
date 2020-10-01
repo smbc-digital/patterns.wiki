@@ -115,7 +115,9 @@ When **Java Script is disabled** two buttons are needed for the user to be able 
 
 On **desktop**, the secondary ‘Upload file(s)’ button would go under the ‘Choose file’ component. The primary ’Submit’ or ‘Continue’ button would then go below the secondary button . 
 
+[Axure - Desktop button example](https://45q1vx.axshare.com/#id=7gsihx)
 
+[Axure - Mobile button example](https://45q1vx.axshare.com/#id=yrhvod)
 
 
 ## How it works - Java Script enabled
