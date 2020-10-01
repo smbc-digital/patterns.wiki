@@ -107,7 +107,14 @@ When using out of form document upload, you should:
 
 <br>
 
-## Button components 
+## Button component override
+
+Button spacing/overrides for when both the ‘Upload file(s)’ and ‘Submit/Continue’ button is needed on the same page. On both mobile and desktop for Java Scrip disabled document uploads, the secondary 'upload file(s)' button should be placed **ABOVE** the primary 'Submit' or ‘Continue’ button. **This is an override from the GOV.UK button component**. GOV.UK put secondary and mandatory buttons next to each other(side by side) rather than below each other (apart from mobile as they have to go below each other due to screen width). GOV.UK always put the primary button **before** the secondary. 
+
+When **Java Script is disabled** two buttons are needed for the user to be able to upload and submit documents. When there is a secondary ‘upload file(s)’ button and a ‘Submit/Continue’ button, the secondary button goes **first** as its closer to the choose file component, then the primary 'Submit/Continue' button would go below. We don’t want the user to make the mistake of submitting their form instead of uploading their documents due to the buttons being too close together. 
+
+On **desktop**, the secondary ‘Upload file(s)’ button would go under the ‘Choose file’ component. The primary ’Submit’ or ‘Continue’ button would then go below the secondary button . 
+
 
 
 
