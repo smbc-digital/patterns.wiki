@@ -2,6 +2,7 @@
 
 [– User needs](#user-needs)<br>
 [– How it works](#how-it-works)<br>
+[- Success pages](#Success-pages)<br>
 [– Status](#status)<br>
 [– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
@@ -106,9 +107,6 @@ When using out of form document upload, you should:
 [Axure - Out of form document upload - DESKTOP](https://45q1vx.axshare.com/#id=l4q1zk&p=out_of_form_page_1-_js_disabled&g=1)
 
 
-# ADD SUCCESS PAGES FOR OOF
-<br>
-
 ## Button component override
 
 Button spacing/overrides for when both the ‘Upload file(s)’ and ‘Submit/Continue’ button is needed on the same page. On both mobile and desktop for Java Scrip disabled document uploads, the secondary 'upload file(s)' button should be placed **ABOVE** the primary 'Submit' or ‘Continue’ button. **This is an override from the GOV.UK button component**. GOV.UK put secondary and mandatory buttons next to each other(side by side) rather than below each other (apart from mobile as they have to go below each other due to screen width). GOV.UK always put the primary button **before** the secondary. 
@@ -161,7 +159,20 @@ Still in development/in the backlog
 [Axure - Out of form document upload - MOBILE](https://45q1vx.axshare.com/#id=5eirv9)
 
 
+## Success pages
 
+Standard success page **after** documents have been successfully uploaded: 
+
+* [Axure - MOBILE](https://45q1vx.axshare.com/#id=ccmydq)
+* [Axure - DESKTOP](https://45q1vx.axshare.com/#id=ad8w4l)
+
+Out of form success page and email used **before document upload**:
+
+* [Axure - MOBILE](https://45q1vx.axshare.com/#id=f64sdm)
+* [Axure - DESKTOP](https://45q1vx.axshare.com/#id=7aco0u)
+
+
+[Axure - Out of form document upload - SUCCESS PAGE](https://45q1vx.axshare.com/#id=7aco0u)
 
 ## Status
 
