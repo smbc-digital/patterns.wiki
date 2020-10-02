@@ -158,6 +158,7 @@ Still in development/in the backlog
 
 [Axure - Out of form document upload - MOBILE](https://45q1vx.axshare.com/#id=5eirv9)
 
+<br>
 
 ## Success pages
 
@@ -170,9 +171,7 @@ Out of form success page and email used **before document upload**:
 
 * [Axure - MOBILE](https://45q1vx.axshare.com/#id=f64sdm)
 * [Axure - DESKTOP](https://45q1vx.axshare.com/#id=7aco0u)
-
-
-[Axure - Out of form document upload - SUCCESS PAGE](https://45q1vx.axshare.com/#id=7aco0u)
+<br>
 
 ## Status
 
