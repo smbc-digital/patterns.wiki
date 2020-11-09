@@ -5,7 +5,6 @@
 [– Status](#status)<br>
 [– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
-[– Image examples](#image-examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
 
@@ -138,12 +137,6 @@ Accessibility testing is the process of testing the pattern for ease of use with
 ### Improvements
 
 To make it AAA, we need to:
-
-<br>
-
-## Image examples
-
-Image of pattern here..
 
 <br>
 
