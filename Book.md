@@ -25,6 +25,7 @@ If the service requires the user to select a date and time, the time picker comp
 
 The selected date and time will be pulled through onto the ‘check your booking’ page. 
 
+[Axure mock-up - Book](https://l3h8xr.axshare.com/#id=nubagn)
 <br>
 
 ## Date picker
@@ -69,13 +70,13 @@ When a user has selected both a date and time, they will press continue which wi
 
 Below the date, on the following line of the table, is the time selected by the user. In the format of: ‘timeam/pm to timeam/pm’ for example: ‘1pm to 4pm’. or simply 1pm.
 
-Axure example: 
+[Axure mock-up - Check your booking - date and time](https://l3h8xr.axshare.com/#id=76juki)
 
 When the user is only given the option to book a date and not a time, the ‘check your booking’ page will look like this, displaying the chosen date and an estimated time scale of when the appointment will be. 
 
 For services such as Pest Control that don’t allow the user to select a time but gives the user a rough time scale of when the appointment will take place. In these scenarios the date will be displayed in the same table format with the time displayed as: “Time: between ## and ##”. ‘Between’ is needed as there is not a specific time that the service can give the user, instead of #am to #pm which would cause the user to assume the appointment will last for that specific time period.
 
-Axure example: 
+[Axure mock-up - Check your booking - date only](https://l3h8xr.axshare.com/#id=vtp3n0)
 
 <br>
 
@@ -94,15 +95,16 @@ When the user has JavaScript enabled error messages will not be needed. Instead 
 **When the disabled ‘continue’ button is used**
 
 The disabled button will not enable until a user has:
+
 * selected a date
 
 * selected a time
 
-Axure mock-up:
+[Axure mock-up - Error message - JavaScript enabled](https://l3h8xr.axshare.com/#id=a4bo8z)
 
 <br>
 
-### JavaScript enabled
+### JavaScript disabled
 
 When the user has JavaScript disabled error messages are needed as the disabled button does not work without JavaScript. 
 
@@ -114,15 +116,15 @@ Use a validation message to identify when the user has failed to provide the inf
 
 For styling follow GOV.UK
 
-Axure mockup select a date and time: 
-Axure mockup select a date:
+[Axure mock-up - Error message - select a date and time](https://l3h8xr.axshare.com/#id=d3q4y2)
 
-**Select a time **
+[Axure mock-up - Error message - select a date](https://l3h8xr.axshare.com/#id=t2wx3s)
+
+**Select a time**
 
 When the user has selected a date but not a time and presses ‘continue’ the error message ‘You must select a time’ appears.
 
-Axure mock-up:
-
+[Axure mock-up - Error message - select a time](https://l3h8xr.axshare.com/#id=thw7es)
 
 <br>
 
