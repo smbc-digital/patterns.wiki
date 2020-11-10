@@ -19,7 +19,7 @@ This pattern helps users to book an appointment/trip/test by using a calendar co
 
 ## How it works
 
-The ‘Book’ pattern consists of a calendar component and a time picker if needed, followed by an optional ‘check your booking’ page. The ‘select a date’ page will contain a monthly calendar date picker, with the first available date pre-selected. Unavailable dates will be disabled. When a date is selected, the user will be able to check the booking which will lead to a success page. When the booking is made the user will receive a confirmation e-mail. 
+The ‘Book’ pattern consists of a calendar component and a time picker if needed, followed by an optional ‘check your booking’ page. The ‘select a date’ page will contain a monthly calendar, with the first available date pre-selected. Unavailable dates will be disabled. When a date is selected, the user will be able to check the booking which will lead to a success page. When the booking is made the user will receive a confirmation e-mail. 
 
 If the service requires the user to select a date and time, the time picker component will be placed below the calendar component. 
 
@@ -28,7 +28,7 @@ The selected date and time will be pulled through onto the ‘check your booking
 [Axure mock-up - Book](https://l3h8xr.axshare.com/#id=nubagn)
 <br>
 
-## Date picker
+## Calendar component
 
 When using the Date picker, you should:
 
@@ -48,33 +48,33 @@ When using the Date picker, you should:
 
 <br>
 
-## Time picker
+## Time selection component
 
 When using the Time picker, you should:
 
-* pre-select the ‘Morning’ tab if there are both morning and afternoon times available 
+* default to the ‘Morning’ tab if there are both morning and afternoon times available 
 
-* pre-select the ‘Afternoon’ tab if there are no morning times available
+* default to the ‘Afternoon’ tab if there are no morning times available
 
-* use Warning text when there are no Morning times available. Inset text: “There are no available morning #### on this date, please select a morning time slot or a different date”
+* use Warning text when there are no Morning times available. Warning text: “There are no available morning #### on this date, please select an afternoon time slot or a different date”
 
-* use Warning text when there are no Afternoon times available. Inset text: “use Warning text when there are no Morning times available”
+* use Warning text when there are no Afternoon times available. Warning text: “There are no afternoon #### on this date, please select a morning time slot or a different date”
 
 <br>
 
 ## Check your booking
 
-This page can be toggled on and off and is dependent on the service and form. If the service does not want or need this page, the journey would either go from the calendar and submit to the success page. If additional patterns such as pay or document upload etc are needed, the journey would be calendar to pay/document upload etc to submit to success page. 
+This page can be toggled on and off and is dependent on the service and form. If the service does not want or need this page, the journey would either go from the calendar > submit > success page. If additional patterns such as pay or document upload etc are needed, the journey would be calendar > pay/document upload etc > submit > success page. 
 
 When a user has selected both a date and time, they will press continue which will take them to the ‘check your booking’ page. The date chosen by the user will be pulled through in the format ‘day date month year’ for example: ‘Thursday 15 October 2020’.
 
-Below the date, on the following line of the table, is the time selected by the user. In the format of: ‘timeam/pm to timeam/pm’ for example: ‘1pm to 4pm’. or simply 1pm.
+Below the date on the following line of the table shows the time selected by the user. In the format of: ‘time am/pm to time am/pm’ for example: ‘1pm to 4pm’. or simply 1pm.
 
 [Axure mock-up - Check your booking - date and time](https://l3h8xr.axshare.com/#id=76juki)
 
 When the user is only given the option to book a date and not a time, the ‘check your booking’ page will look like this, displaying the chosen date and an estimated time scale of when the appointment will be. 
 
-For services such as Pest Control that don’t allow the user to select a time but gives the user a rough time scale of when the appointment will take place. In these scenarios the date will be displayed in the same table format with the time displayed as: “Time: between ## and ##”. ‘Between’ is needed as there is not a specific time that the service can give the user, instead of #am to #pm which would cause the user to assume the appointment will last for that specific time period.
+For services such as Pest Control that don’t allow the user to select a time instead it gives the user a rough time scale of when the appointment will take place. In these scenarios the date will be displayed in the same table format with the time displayed as: “Time: between ## and ##”. ‘Between’ is needed as there is not a specific time that the service can give the user, instead of #am to #pm which would cause the user to assume the appointment will last for that specific time period.
 
 [Axure mock-up - Check your booking - date only](https://l3h8xr.axshare.com/#id=vtp3n0)
 
@@ -112,10 +112,6 @@ When the user has JavaScript disabled error messages are needed as the disabled 
 
 Though unlikely, it is possible for a user to see the error message ‘You must select a date and time’. Users should not be able to deselect a date; therefore, a date should always be selected. However, if the user finds a way around this an error message is needed if the user tries to continue without selecting a date or time.
 
-Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
-
-For styling follow GOV.UK
-
 [Axure mock-up - Error message - select a date and time](https://l3h8xr.axshare.com/#id=d3q4y2)
 
 [Axure mock-up - Error message - select a date](https://l3h8xr.axshare.com/#id=t2wx3s)
@@ -125,6 +121,11 @@ For styling follow GOV.UK
 When the user has selected a date but not a time and presses ‘continue’ the error message ‘You must select a time’ appears.
 
 [Axure mock-up - Error message - select a time](https://l3h8xr.axshare.com/#id=thw7es)
+
+
+Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
+
+For styling follow GOV.UK
 
 <br>
 
