@@ -30,7 +30,7 @@ The selected date and time will be pulled through onto the ‘check your booking
 
 ## Calendar component
 
-When using the Date picker, you should:
+When using the calendar component, you should:
 
 * pre-select the first available date in the calendar on page load
 
@@ -42,7 +42,7 @@ When using the Date picker, you should:
 
 * use chevrons to allow the user to navigate between different months
 
-* if there are no available appointments direct the user to an end point
+* if there are no available appointments direct the user to an [end point](https://l3h8xr.axshare.com/#id=a8pr4d)
 
 * when there’s a month with no available appointments the month will still be shown.
 
@@ -50,7 +50,7 @@ When using the Date picker, you should:
 
 ## Time selection component
 
-When using the Time picker, you should:
+When using the time selection component, you should:
 
 * default to the ‘Morning’ tab if there are both morning and afternoon times available 
 
@@ -60,11 +60,13 @@ When using the Time picker, you should:
 
 * use Warning text when there are no Afternoon times available. Warning text: “There are no afternoon #### on this date, please select a morning time slot or a different date”
 
+[Time selection - warning text](https://l3h8xr.axshare.com/#id=4b1o5t)
+
 <br>
 
 ## Check your booking
 
-This page can be toggled on and off and is dependent on the service and form. If the service does not want or need this page, the journey would either go from the calendar > submit > success page. If additional patterns such as pay or document upload etc are needed, the journey would be calendar > pay/document upload etc > submit > success page. 
+This page can be toggled on and off and is dependent on the service and form. If the service does not want or need this page, the journey would either go from the calendar > submit > success page. If additional patterns such as pay or document upload etc are needed, the journey would be calendar > pay/document upload > submit > success page. 
 
 When a user has selected both a date and time, they will press continue which will take them to the ‘check your booking’ page. The date chosen by the user will be pulled through in the format ‘day date month year’ for example: ‘Thursday 15 October 2020’.
 
@@ -72,9 +74,9 @@ Below the date on the following line of the table shows the time selected by the
 
 [Axure mock-up - Check your booking - date and time](https://l3h8xr.axshare.com/#id=76juki)
 
-When the user is only given the option to book a date and not a time, the ‘check your booking’ page will look like this, displaying the chosen date and an estimated time scale of when the appointment will be. 
+When the user is only given the option to book a date and not a time, the ‘check your booking’ page will display the chosen date and an estimated time scale of when the appointment will be. 
 
-For services such as Pest Control that don’t allow the user to select a time instead it gives the user a rough time scale of when the appointment will take place. In these scenarios the date will be displayed in the same table format with the time displayed as: “Time: between ## and ##”. ‘Between’ is needed as there is not a specific time that the service can give the user, instead of #am to #pm which would cause the user to assume the appointment will last for that specific time period.
+Services such as Pest Control don’t allow the user to select a time, instead it gives the user a rough time scale of when the appointment will take place. In these scenarios the date will be displayed in the same table format with the time displayed as: “Time: between ## am/pm and ## am/pm”. ‘Between’ is needed as there is not a specific time that the service can give the user, instead of 10am to 8pm which would cause the user to assume the appointment will last for that specific time period.
 
 [Axure mock-up - Check your booking - date only](https://l3h8xr.axshare.com/#id=vtp3n0)
 
@@ -92,11 +94,11 @@ Working progress
 
 When the user has JavaScript enabled error messages will not be needed. Instead the ‘continue/submit’ button will be disabled. 
 
-**When the disabled ‘continue’ button is used**
-
 The disabled button will not enable until a user has:
 
 * selected a date
+
+and/or 
 
 * selected a time
 
