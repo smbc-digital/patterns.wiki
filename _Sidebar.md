@@ -3,7 +3,7 @@
 [SMBC Design System](https://github.com/smbc-digital/stockportgov-design-system/wiki)
 ***
 
-**<p>Design</p>**
+**<p>Patterns</p>**
 [Add/remove person](https://github.com/smbc-digital/patterns/wiki/Add-or-remove-another-person)
 <br>
 [Address picker](https://github.com/smbc-digital/Patterns/wiki/Address-picker)
