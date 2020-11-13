@@ -35,23 +35,3 @@
 
 ***
 
-**<p>Service</p>**
-[User Details]
-<br>
-[Check]
-<br>
-[Report]
-<br>
-[Track]
-<br>
-[Book]
-<br>
-[Order]
-<br>
-[Pay]
-<br>
-[Success page and Error messages]
-<br>
-[Manage]
-<br>
-[Notify]
