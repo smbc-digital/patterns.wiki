@@ -62,6 +62,10 @@ When using the time selection component, you should:
 
 [Time selection - warning text](https://l3h8xr.axshare.com/#id=4b1o5t)
 
+
+## Time selection JavaScript disabled
+
+
 <br>
 
 ## Check your booking
