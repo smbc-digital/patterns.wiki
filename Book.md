@@ -15,8 +15,6 @@
 
 This pattern helps users to book an appointment/trip/test by using a calendar component and if needed, a time selection component. 
 
-<br>
-
 ## How it works
 
 The ‘Book’ pattern consists of a calendar component and a time picker if needed, followed by an optional ‘check your booking’ page. The ‘select a date’ page will contain a monthly calendar, with the first available date pre-selected. Unavailable dates will be disabled. When a date is selected, the user will be able to check the booking which will lead to a success page. When the booking is made the user will receive a confirmation e-mail. 
@@ -26,6 +24,7 @@ If the service requires the user to select a date and time, the time picker comp
 The selected date and time will be pulled through onto the ‘check your booking’ page. 
 
 [Axure mock-up - Book](https://l3h8xr.axshare.com/#id=nubagn)
+
 <br>
 
 ## Calendar component
@@ -62,6 +61,7 @@ When using the time selection component, you should:
 
 [Time selection - warning text](https://l3h8xr.axshare.com/#id=4b1o5t)
 
+<br>
 
 ## Time selection JavaScript disabled
 
@@ -74,7 +74,7 @@ When JavaScript is turned off, you should:
 * include date heading above each range of times, for example ’Thursday 21 January 2021’
 
 
-[Axure mock-up - Time selection, JavaScript disabled - date and time](https://l3h8xr.axshare.com/#id=76juki)
+[Axure mock-up - Time selection - JavaScript disabled](https://l3h8xr.axshare.com/#id=04qyz3)
 
 
 <br>
