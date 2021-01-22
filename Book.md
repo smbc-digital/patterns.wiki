@@ -65,6 +65,17 @@ When using the time selection component, you should:
 
 ## Time selection JavaScript disabled
 
+When JavaScript is turned off, you should: 
+
+* remove morning and afternoon tabs
+
+* remove dates from the calendar leaving only the month, year and chevrons 
+
+* include date heading above each range of times, for example ’Thursday 21 January 2021’
+
+
+[Axure mock-up - Time selection, JavaScript disabled - date and time](https://l3h8xr.axshare.com/#id=76juki)
+
 
 <br>
 
