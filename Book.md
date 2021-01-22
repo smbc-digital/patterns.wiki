@@ -2,6 +2,7 @@
 
 [– User needs](#user-needs)<br>
 [– How it works](#how-it-works)<br>
+[- Calendar component](calendar-component)<br>
 [– Status](#status)<br>
 [– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
