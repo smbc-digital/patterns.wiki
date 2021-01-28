@@ -40,7 +40,7 @@ When using the calendar component, you should:
 
 * use inset text to inform the user when the next available date is in a different month. For example, if today’s date is 1/10/20 but the next available appointment isn’t until 2/11/20 this inset would appear on page load. Inset text: “This is the next available [appointment/trip/test]”
 
-* use inset text to inform the user when they can select a date but not a time, say “You can select a date for ##### but you can not select a time. We’ll be with you between ## and ##.”
+* use inset text to inform the user when they can select a date but not a time, say “You can select a date but you can not select a time. We’ll be with you between ## and ##.”
 
 * use chevrons to allow the user to navigate between different months
 
@@ -60,7 +60,7 @@ When using the time selection component, you should:
 
 * use Warning text when there are no Morning times available. Warning text: “There are no available morning #### on this date, please select an afternoon time slot or a different date”
 
-* use Warning text when there are no Afternoon times available. Warning text: “There are no afternoon #### on this date, please select a morning time slot or a different date”
+* use Warning text when there are no Afternoon times available. Warning text: “There are no available afternoon #### on this date, please select a morning time slot or a different date”
 
 [Time selection - warning text](https://l3h8xr.axshare.com/#id=4b1o5t)
 
