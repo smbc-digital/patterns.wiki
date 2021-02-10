@@ -38,7 +38,7 @@ H1 examples might include:
 The call to action decides if a H2 is needed and if it is, what the H2 says.  
 You can use 'why not' and 'what you can do next' or just one of these depending on what information is helpful to give to the user. 
 
-* Breadcrumb is needed for this pattern as the user can’t go back in the form  
+* Breadcrumb is needed for this pattern as the user can’t go back in the form. See Eligibility end-point Axure mock-up below for breadcrumb rules  
 * **No** A-Z 
 
 Button text: 
