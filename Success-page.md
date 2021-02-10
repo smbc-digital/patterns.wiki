@@ -26,8 +26,8 @@ Success page must include:
 * H1 stating the success of the action
 * what happens next - with contact information, if it exists and helps meet a user need
 * ‘go to the homepage’ as ether a primary or a link depending on the context
-* breadcrumbs
-* A-Z search
+* breadcrumbs - see Success page Axure mock-up below for breadcrumb rules
+* A-Z search cannot appear on Success pages as Formbuilder doesn’t have this function
 
 Success pages could include: 
 
