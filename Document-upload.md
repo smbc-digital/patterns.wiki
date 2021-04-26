@@ -200,7 +200,7 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
                      
 <br>
 
-Erro Messages-[Miro mock-ups](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12)<br>
+Error Messages-[Miro mock-ups](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12)<br>
 
 ## Accessibility statement
 
