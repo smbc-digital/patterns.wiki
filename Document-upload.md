@@ -173,6 +173,12 @@ Out of form success page and email used **before document upload**:
 * [Axure - DESKTOP](https://45q1vx.axshare.com/#id=7aco0u)
 <br>
 
+## Content rules
+
+See [Axure mock-up's](https://45q1vx.axshare.com/#id=342mr3) and [Miro](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12) for content rules
+
+<br>
+
 ## Status
 
 Working progress
