@@ -96,7 +96,6 @@ The user must upload their documents after submitting a form using the link prov
 When using out of form document upload, you should:
 
 * include a reference number taken from the success page or email
-* include breadcrumbs 
 * include reCAPTCHA before the user submits the document uploads 
 * allow users to upload documents that fit the file type and size criteria
 * allow users to upload multiple files in one transaction
