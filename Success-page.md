@@ -38,6 +38,8 @@ Success pages could include:
 
 ## Content rules
 
+**General content rules for Success pages:** https://bs0mih.axshare.com/#id=jz4u4x 
+
 **Content for payments - see:**
 
 * Pay Axure pattern: https://dsg6jw.axshare.com/#id=najx55 
