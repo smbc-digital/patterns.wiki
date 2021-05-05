@@ -40,7 +40,7 @@ Success pages could include:
 
 **General content rules for Success pages:** https://bs0mih.axshare.com/#id=jz4u4x 
 
-**Content rules for payments - see:**
+**Content rules for Payments - see:**
 
 * Pay Axure pattern: https://dsg6jw.axshare.com/#id=najx55 
 
