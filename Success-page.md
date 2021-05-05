@@ -40,15 +40,15 @@ Success pages could include:
 
 **Content for payments - see:**
 
-* Pay Axure pattern: https://dsg6jw.axshare.com/#id=najx55
+* Pay Axure pattern: https://dsg6jw.axshare.com/#id=najx55 
 
-* Pay GitHub: https://github.com/smbc-digital/Patterns/wiki/Pay 
+* Pay GitHub: https://github.com/smbc-digital/Patterns/wiki/Pay  
 
 **Content for Document Upload - see:**
 
 Document Upload Axure pattern: 
 
-* Out of form document upload: https: //45q1vx.axshare.com/#id=f64sdm
+* Out of form document upload: https://45q1vx.axshare.com/#id=f64sdm 
 
 * Standard success page Document upload: https://45q1vx.axshare.com/#id=ccmydq
 
