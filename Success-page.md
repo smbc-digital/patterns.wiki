@@ -40,13 +40,13 @@ Success pages could include:
 
 **General content rules for Success pages:** https://bs0mih.axshare.com/#id=jz4u4x 
 
-**Content for payments - see:**
+**Content rules for payments - see:**
 
 * Pay Axure pattern: https://dsg6jw.axshare.com/#id=najx55 
 
 * Pay GitHub: https://github.com/smbc-digital/Patterns/wiki/Pay  
 
-**Content for Document Upload - see:**
+**Content rules for Document Upload - see:**
 
 Document Upload Axure pattern: 
 
