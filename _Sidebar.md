@@ -14,6 +14,8 @@
 <br>
 [Eligibility end-point](https://github.com/smbc-digital/Patterns/wiki/Eligibility-end-point)
 <br>
+[Emails] (https://github.com/smbc-digital/patterns/wiki/Emails)
+<br>
 [Error pages](https://github.com/smbc-digital/Patterns/wiki/Error-pages)
 <br>
 [Name](https://github.com/smbc-digital/Patterns/wiki/Name)
