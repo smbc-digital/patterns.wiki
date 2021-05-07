@@ -38,6 +38,13 @@ Success pages could include:
 
 ## Content rules
 
+Always follow the correct heading structure when it's appropriate. If it's not appropriate to say 'Thanks for...' (eg insurance claims) do not say it. Therefore in this situation the heading structure would be: 
+<br>
+We've received....
+<br>
+Your reference number is ....
+
+
 **General content rules for Success pages:** https://bs0mih.axshare.com/#id=jz4u4x 
 
 **Content rules for Payments - see:**
