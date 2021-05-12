@@ -10,6 +10,8 @@
 <br>
 [Book](https://github.com/smbc-digital/Patterns/wiki/Book)
 <br>
+[Check your order](https://github.com/smbc-digital/Patterns/wiki/Check-your-order)
+<br>
 [Document upload](https://github.com/smbc-digital/patterns/wiki/Document-upload)
 <br>
 [Eligibility end-point](https://github.com/smbc-digital/Patterns/wiki/Eligibility-end-point)
