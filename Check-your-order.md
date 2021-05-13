@@ -30,6 +30,12 @@ The pattern provides users with relevant information, allowing them to review an
 
 <br>
 
+## Content rules
+
+See [Axure mock-up's](https://gqmozo.axshare.com)
+
+<br>
+
 ## Status
 
 Working progress
@@ -54,9 +60,9 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Check your order desktop view](####)
+[Axure mockup - Check your order desktop view](https://gqmozo.axshare.com/#id=h3xdwh)
 
-[Axure mockup - Check your order mobile view](####)
+[Axure mockup - Check your order mobile view](https://gqmozo.axshare.com/#id=gkqa2w)
 
 <br>
 
