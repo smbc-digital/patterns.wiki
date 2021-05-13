@@ -38,6 +38,17 @@ Emails could include:
 
 **General content rules for Emails:** https://bs0mih.axshare.com/#id=dl6avb
 
+**Subject line:**
+
+"We've received your... "
+
+application
+report
+claim
+booking
+request
+Same as the H1 in the email
+
 H1 - in most cases we want it to say
 
 **"We've received your..."**
