@@ -54,12 +54,15 @@ When using mandatory in-form document upload, you should:
 
 ### Optional in-form document upload 
 
+Add the word 'optional' in brackets next to the H1 for all **optional** document upload pages
+
 The user **can** upload their supporting documents within the form. 
 
 Optional in-form document upload allows users to select files from their device, view the files they have chosen in a table format with the opportunity to delete files, re-upload or upload more files and finally submit the form. Or the user can press submit once they have reached the document upload page if they do not have any supporting documents to upload. 
 
 When using optional in-form document upload, you should:
 
+* add the word 'optional' in brackets next to the H1 for all **optional** document upload pages
 * include a primary and secondary button so that users can decide if they want to upload documents or submit. 
 * allow users to submit without uploading any documents. 
 * allow users to upload documents that fit the file type and size criteria
@@ -73,10 +76,13 @@ When using optional in-form document upload, you should:
 
 ### Multiple mandatory and optional in-form document upload
 
+Add 'optional' in brackets next to the H1 for all **optional** document upload pages
+
 The user must upload the documents required on each mandatory upload page. An optional upload is included after the mandatory uploads, to allow the user to upload any additional files. This pattern is usually used for specific services that require legal or important documents. To ensure specific documents are uploaded, the uploads are split up into multiple mandatory upload pages to ensure no documents are missed and that the correct amount are uploaded.
 
 When using mandatory and optional in-form document upload, you should:
 
+* add the word 'optional' in brackets next to the H1 for all **optional** document upload pages
 * include more than one mandatory document upload page 
 * list the documents needed on each page 
 * remind the user on the next page what documents they have already uploaded 
