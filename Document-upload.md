@@ -76,7 +76,7 @@ When using optional in-form document upload, you should:
 
 ### Multiple mandatory and optional in-form document upload
 
-Add 'optional' in brackets next to the H1 for all **optional** document upload pages
+Add the word 'optional' in brackets next to the H1 for all **optional** document upload pages
 
 The user must upload the documents required on each mandatory upload page. An optional upload is included after the mandatory uploads, to allow the user to upload any additional files. This pattern is usually used for specific services that require legal or important documents. To ensure specific documents are uploaded, the uploads are split up into multiple mandatory upload pages to ensure no documents are missed and that the correct amount are uploaded.
 
