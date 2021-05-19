@@ -237,3 +237,7 @@ For the development of this pattern, we looked closely at:<br>
 
 
 <br>
+
+## Review status
+
+Reviewed by the UX team, Content team and Tech Leads in May 2021 
