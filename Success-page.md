@@ -107,3 +107,10 @@ For the development of this pattern, we looked closely at:
 
 
 <br>
+
+## Review status
+
+Last reviewed by the UX team, Content team and Tech Leads in May 2021 
+
+
+<br>
