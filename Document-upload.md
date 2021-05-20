@@ -235,6 +235,8 @@ For the development of this pattern, we looked closely at:<br>
 
 ## Discuss this pattern
 
+From a user test - I try to upload the same file name again, it doesn't let me & just removes it from the box which remains empty. And there is no error message displayed, so it took me a while to figure out why it wasn't letting me upload this file.
+
 
 <br>
 
