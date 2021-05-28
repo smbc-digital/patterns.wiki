@@ -12,19 +12,15 @@
 
 
 ## User needs
-Use this pattern whenever you need to add multiple user’s details.
+Use this pattern whenever you need to let users enter alternative information multiple times.
 
 <br>
 
 ## How it works
 
-The add or remove another person pattern accumulates different user details to display them on one page; this is so the user can see, review, edit and remove all of the added person’s information.  
+The add another pattern accumulates the same components to display them on one page; this is so the user can see, review, edit and remove all of the added information.  
 
 When using this pattern, you should: 
-
-* use the same rules for each pattern that you are using 
-* use the green plus and minus icons with link text to display more users 
-* allow users to remove a person’s details that they have entered  
 
 <br>
 
