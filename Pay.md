@@ -45,7 +45,6 @@ This page is used when there is an unexpected technical error with the service o
 #### Error page payments unsuccessful due to a technical error, it must include: 
 
 * Inform the user that a problem has accord via a H1.
-* Contact information of the service if possible.
 * Inform the user that no money has been taken, as body text.
 * Go back to try the payment again, as a primary button.
 * Go to the homepage, as a link.
