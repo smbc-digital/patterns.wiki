@@ -28,7 +28,7 @@ When designing a very large transaction with multiple sections, it may help to i
 
 ## Content rules
 
-See [Axure mock-up's](URL GOES HERE)
+See [Axure mock-up's](https://22bw79.axshare.com)
 
 <br>
 
