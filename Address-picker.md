@@ -34,7 +34,7 @@ When using the address picker, you should:
 
 * Use inset text with the message: "The address must be in Stockport" to inform the user when the address picker is restricted to Stockport addresses only.
 * Allow people to enter their postcodes in upper or lower case and with or without spaces.
-* Provide a manual option – this should be presented as a link and say "I can’t find my address" for example.
+* Provide a manual option – this should be presented as a link and say "I cannot find my address in the list" for example.
  
 <br>
 
