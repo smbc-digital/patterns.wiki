@@ -83,9 +83,7 @@ Reassure users that they have completed a transaction and helps them understand 
 
 * a reference number, if there is one 
 * what happens next 
-* go to the homepage, as a link 
-* Breadcrumbs 
-* A-Z search 
+* go to the homepage, as a link
 
 <br>
 
