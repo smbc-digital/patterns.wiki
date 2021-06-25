@@ -4,7 +4,7 @@
 ***
 
 **<p>Patterns</p>**
-[Add/remove person](https://github.com/smbc-digital/patterns/wiki/Add-or-remove-another-person)
+[Add another](https://github.com/smbc-digital/patterns/wiki/Add-another)
 <br>
 [Address picker](https://github.com/smbc-digital/Patterns/wiki/Address-picker)
 <br>
