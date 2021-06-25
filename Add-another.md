@@ -4,6 +4,7 @@
 [– How it works](#how-it-works)<br>
 [– Status](#status)<br>
 [– Accessibility statement](#accessibility-statement)<br>
+[– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
 
@@ -38,6 +39,12 @@ Accessibility testing is the process of testing the pattern for ease of use with
 ### Improvements
 
 To make it AAA, we need to:
+
+<br>
+
+## Examples
+
+[Axure mockup - Add another](https://5yu46a.axshare.com/#id=5vmuto)
 
 <br>
 
