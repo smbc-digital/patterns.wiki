@@ -109,7 +109,7 @@ When using out of form document upload, you should:
 
 [Miro - Out of form document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348856421057&cot=12)
 
-[Axure - Out of form document upload - DESKTOP](https://45q1vx.axshare.com/#id=l4q1zk&p=out_of_form_page_1-_js_disabled&g=1)
+[Axure - Out of form document upload - DESKTOP](https://45q1vx.axshare.com/#id=3zfqnh)
 
 
 ## Button component override
