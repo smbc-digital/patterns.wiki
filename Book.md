@@ -40,7 +40,7 @@ When using the calendar component, you should:
 
 * use inset text to inform the user when the next available date is in a different month. For example, if today’s date is 1/10/20 but the next available appointment isn’t until 2/11/20 this inset would appear on page load. Inset text: “This is the next available [appointment/trip/test]”
 
-* use inset text to inform the user when they can select a date but not a time, say “You can select a date but you can not select a time. We’ll be with you between ## and ##.”
+* use inset text to inform the user when they can select a date but not a time, say “You can select a date but you cannot select a time. We’ll be with you between ## and ##.”
 
 * use chevrons to allow the user to navigate between different months
 
