@@ -56,7 +56,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Summary page](ULR GOES HERE)
+[Axure mockup - Summary page](https://22bw79.axshare.com)
 
 
 <br>
