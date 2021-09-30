@@ -1,0 +1,96 @@
+## **Contents**
+
+[– User needs](#user-needs)<br>
+[– How it works](#how-it-works)<br>
+[– Status](#status)<br>
+[– Accessibility statement](#accessibility-statement)<br>
+[– Examples](#examples)<br>
+[– Research](#research)<br>
+[– Discuss this pattern](#discuss-this-pattern)<br>
+
+<hr>
+
+
+## User needs
+Conditionally revealing a related question is **not a pattern**, but is **part** of the **radio button** and **checkbox** components:
+Use it to ask the user a related question when they select a particular **checkbox** or **radio button**. They will then only see the question when it’s relevant to them.
+
+<br>
+
+## How it works
+
+Use when you need to ask the user a related question when they select a particular **checkbox** or **radio button**. They will then only see the question when it’s relevant to them.
+
+See **GOV.UK Design System** for **guidance on how to use** these for **radio buttons** and **checkboxes** (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**):
+
+**Radio buttons:** https://design-system.service.gov.uk/components/radios/
+<br>
+**Checkboxes:** https://design-system.service.gov.uk/components/checkboxes/ 
+
+<br>
+
+## Status
+
+Working progress - See **GOV.UK Design System** for guidance on how to use these for radio buttons and checkboxes (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**):
+
+**Radio buttons:** https://design-system.service.gov.uk/components/radios/
+<br>
+**Checkboxes:** https://design-system.service.gov.uk/components/checkboxes/ 
+
+There are some known accessibility issues that GOV.UK addresses in this blog: https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/ 
+
+However, use the guidance on each component from the links above for how to use them. GOV.UK are learning more about how conditionally revealed questions should be used, so this pattern will need updating when further information is provided by GOV.UK. 
+
+To read about the **known accessibility issues**, scroll halfway down the page to the section titled **'Known issues'** using the following links:
+
+**Radio buttons:** https://design-system.service.gov.uk/components/radios/
+<br>
+**Checkboxes:** https://design-system.service.gov.uk/components/checkboxes/ 
+
+<br>
+
+## Accessibility statement
+
+This pattern has a rating of ##
+
+See GOV.UK guidance on **known accessibility issues**, scroll halfway down the page to the section titled **'Known issues'** using the following links:
+
+**Radio buttons:** https://design-system.service.gov.uk/components/radios/
+<br>
+**Checkboxes:** https://design-system.service.gov.uk/components/checkboxes/
+
+Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
+[Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
+
+
+### Improvements
+
+To make it AAA, we need to:
+
+<br>
+
+## Examples
+
+**Radio buttons:** https://design-system.service.gov.uk/components/radios/
+<br>
+**Checkboxes:** https://design-system.service.gov.uk/components/checkboxes/ 
+
+<br>
+
+## Research 
+More research is needed to develop this part of the radio button and checkbox component 
+
+Check **GOV.UK Design System backlog** and **Design Patterns** for further updates:
+**Design System backlog:** https://github.com/alphagov/govuk-design-system-backlog/issues/37
+<br>
+**Radio buttons:** https://design-system.service.gov.uk/components/radios/
+<br>
+**Checkboxes:** https://design-system.service.gov.uk/components/checkboxes/ 
+
+<br>
+
+## Discuss this pattern
+
+Pause
+
+<br>
