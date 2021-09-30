@@ -23,7 +23,7 @@ Show a single check answers page immediately before the confirmation screen for 
 
 When designing a very large transaction with multiple sections, it may help to include a check answers pages at the end of each section.
 
-See the [Check your answers (summary) Miro board](https://miro.com/app/board/o9J_lt-2vQs=/) for further guidance on how to use it.
+See the [Check your answers (summary page) Miro board](https://miro.com/app/board/o9J_lt-2vQs=/) for further guidance on how to use it.
 
 
 <br>
@@ -32,7 +32,7 @@ See the [Check your answers (summary) Miro board](https://miro.com/app/board/o9J
 
 See [Axure mock-up's](https://22bw79.axshare.com)
 <br>
-See [Check your answers (summary) Miro board](https://miro.com/app/board/o9J_lt-2vQs=/)
+See [Check your answers (summary page) Miro board](https://miro.com/app/board/o9J_lt-2vQs=/)
 
 <br>
 
@@ -60,9 +60,9 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Check your answers (summary)](https://22bw79.axshare.com)
+[Axure mockup - Check your answers (summary page)](https://22bw79.axshare.com)
 <br>
-[Check your answers (summary) Miro board](https://miro.com/app/board/o9J_lt-2vQs=/)
+[Check your answers (summary page) Miro board](https://miro.com/app/board/o9J_lt-2vQs=/)
 
 
 <br>
