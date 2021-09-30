@@ -21,7 +21,7 @@ Use it to ask the user a related question when they select a particular **checkb
 
 Use when you need to ask the user a related question when they select a particular **checkbox** or **radio button**. They will then only see the question when it’s relevant to them.
 
-See **GOV.UK Design System** for **guidance on how to use** these for **radio buttons** and **checkboxes** (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**):
+See **GOV.UK Design System** for **guidance on how to use** this for **radio buttons** and **checkboxes** (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**):
 
 **Radio buttons:** https://design-system.service.gov.uk/components/radios/
 <br>
@@ -31,15 +31,15 @@ See **GOV.UK Design System** for **guidance on how to use** these for **radio bu
 
 ## Status
 
-Working progress - See **GOV.UK Design System** for guidance on how to use these for radio buttons and checkboxes (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**):
+Working progress - See **GOV.UK Design System** for the status of using this for radio buttons and checkboxes (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**):
 
 **Radio buttons:** https://design-system.service.gov.uk/components/radios/
 <br>
 **Checkboxes:** https://design-system.service.gov.uk/components/checkboxes/ 
 
-There are some known accessibility issues that GOV.UK addresses in this blog: https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/ 
+There are some **known accessibility issues** that GOV.UK addresses in this blog: https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/ 
 
-However, use the guidance on each component from the links above for how to use them. GOV.UK are learning more about how conditionally revealed questions should be used, so this pattern will need updating when further information is provided by GOV.UK. 
+However, use the guidance on each component from the links above for how to use them. GOV.UK are learning more about how conditionally revealed questions should be used, so this guidance will need updating when further information is provided by GOV.UK. 
 
 To read about the **known accessibility issues**, scroll halfway down the page to the section titled **'Known issues'** using the following links:
 
@@ -78,9 +78,10 @@ To make it AAA, we need to:
 <br>
 
 ## Research 
-More research is needed to develop this part of the radio button and checkbox component 
+More research is needed to develop this part of the radio button and checkbox component.
 
-Check **GOV.UK Design System backlog** and **Design Patterns** for further updates:
+Check **GOV.UK Design System backlog** and **Design Patterns** for **further updates**:
+<br>
 **Design System backlog:** https://github.com/alphagov/govuk-design-system-backlog/issues/37
 <br>
 **Radio buttons:** https://design-system.service.gov.uk/components/radios/
