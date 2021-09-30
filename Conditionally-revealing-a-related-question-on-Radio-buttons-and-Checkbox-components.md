@@ -13,7 +13,7 @@
 
 ## User needs
 Conditionally revealing a related question is **not a pattern**, but is **part** of the **radio button** and **checkbox** components:
-Use it to ask the user a related question when they select a particular **checkbox** or **radio button**. They will then only see the question that is relevant to them.
+use it to ask the user a related question when they select a particular **checkbox** or **radio button**. They will then only see the question that is relevant to them.
 
 <br>
 
