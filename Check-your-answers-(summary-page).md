@@ -32,7 +32,7 @@ See the [Check your answers (summary page) Miro board](https://miro.com/app/boar
 
 See [Axure mock-up's](https://22bw79.axshare.com)
 <br>
-See [Check your answers (summary page) Miro board](https://miro.com/app/board/o9J_lt-2vQs=/)
+See [Miro board - Check your answers (summary page)](https://miro.com/app/board/o9J_lt-2vQs=/)
 
 <br>
 
@@ -62,7 +62,7 @@ To make it AAA, we need to:
 
 [Axure mockup - Check your answers (summary page)](https://22bw79.axshare.com)
 <br>
-[Check your answers (summary page) Miro board](https://miro.com/app/board/o9J_lt-2vQs=/)
+[Miro board - Check your answers (summary page)](https://miro.com/app/board/o9J_lt-2vQs=/)
 
 
 <br>
