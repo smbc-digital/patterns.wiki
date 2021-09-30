@@ -37,7 +37,7 @@ Working progress - See **GOV.UK Design System** for the status of using this for
 <br>
 **Checkboxes:** https://design-system.service.gov.uk/components/checkboxes/ 
 
-There are some **known accessibility issues** that GOV.UK addresses in this blog: https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/ 
+There are some **known accessibility issues** that GOV.UK discuss in this blog: https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/ 
 
 However, use the guidance on each component from the links above for how to use them. GOV.UK are learning more about how conditionally revealed questions should be used, so this guidance will need updating when further information is provided by GOV.UK. 
 
