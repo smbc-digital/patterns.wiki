@@ -12,6 +12,7 @@
 <br>
 [Check your answers (summary page)](https://github.com/smbc-digital/patterns/wiki/Check-your-answers-(summary))
 [Check your order](https://github.com/smbc-digital/Patterns/wiki/Check-your-order)
+[Conditionally revealing a related question on Radio buttons and Checkboxes](https://github.com/smbc-digital/patterns/wiki/Conditionally-revealing-a-related-question-on-Radio-buttons-and-Checkboxes)
 <br>
 [Document upload](https://github.com/smbc-digital/patterns/wiki/Document-upload)
 <br>
