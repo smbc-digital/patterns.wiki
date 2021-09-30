@@ -80,7 +80,7 @@ To make it AAA, we need to:
 ## Research 
 More research is needed to develop this part of the radio button and checkbox component.
 
-Check **GOV.UK Design System backlog** and **Design Patterns** for **further updates**:
+Check **GOV.UK Design System backlog** and **GOV.UK Design System Components** for **further updates**:
 <br>
 **Design System backlog:** https://github.com/alphagov/govuk-design-system-backlog/issues/37
 <br>
