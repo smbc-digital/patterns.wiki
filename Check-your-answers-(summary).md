@@ -31,6 +31,7 @@ See the [Check your answers (summary) Miro board](https://miro.com/app/board/o9J
 ## Content rules
 
 See [Axure mock-up's](https://22bw79.axshare.com)
+<br>
 See [Check your answers (summary) Miro board](https://miro.com/app/board/o9J_lt-2vQs=/)
 
 <br>
