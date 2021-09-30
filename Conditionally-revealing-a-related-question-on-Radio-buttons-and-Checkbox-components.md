@@ -6,7 +6,7 @@
 [– Accessibility statement](#accessibility-statement)<br>
 [– Examples](#examples)<br>
 [– Research](#research)<br>
-[– Discuss this pattern](#discuss-this-pattern)<br>
+[– Discuss](#discuss)<br>
 
 <hr>
 
@@ -89,7 +89,7 @@ Check **GOV.UK Design System backlog** and **Design Patterns** for further updat
 
 <br>
 
-## Discuss this pattern
+## Discuss
 
 Pause
 
