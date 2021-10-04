@@ -23,7 +23,7 @@ Show a single check answers page immediately before the confirmation screen for 
 
 When designing a very large transaction with multiple sections, it may help to include a check answers pages at the end of each section.
 
-Do not display the word (optional) next to optional questions that have been answered. Do not display optional questions that have not been answered. 
+Do not display the word (optional) next to optional questions that **have** been answered. Do not display optional questions that **have not** been answered. 
 
 See the [Check your answers (summary page) Miro board](https://miro.com/app/board/o9J_lt-2vQs=/) for further guidance on how to use it.
 
