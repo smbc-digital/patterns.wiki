@@ -39,7 +39,7 @@ Working progress - See **GOV.UK Design System** for the status of using this for
 
 There are some **known accessibility issues** that GOV.UK discuss in the ['An update on the accessibility of conditionally revealed questions' blog](https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/).
 
-However, use the guidance on each component from the links above for how to use them. 
+However, use the current guidance on each component from the links above for how to use them. 
 
 **The guidance on this GitHub page will need updating when further information is provided by GOV.UK.** 
 
