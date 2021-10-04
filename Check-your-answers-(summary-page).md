@@ -27,6 +27,7 @@ Do not display the word (optional) next to optional questions that have been ans
 
 See the [Check your answers (summary page) Miro board](https://miro.com/app/board/o9J_lt-2vQs=/) for further guidance on how to use it.
 
+See the [GOV.UK Design System Check answers pattern](https://design-system.service.gov.uk/patterns/check-answers/)
 
 <br>
 
