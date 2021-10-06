@@ -19,9 +19,11 @@ Use this pattern when a user has answered a question or a series of questions th
 
 ## How it works
 
+Always put the end points at the **beginning** of the form. Ask the questions that could potentially be 'kick outs' at the start. You do not want a user to input lots of information in the form to be kicked out at the end.
+
 Eligibility end-point must: 
-* provide a meaningful H1 explaining why the user is not eligible, for example: ‘We’re sorry, but you cannot use this form’ 
-* give a reason why the user is not eligible to continue within the form  
+* provide a meaningful H1 explaining why the user is not eligible, for example: **‘We’re sorry, but you cannot use this form’** 
+* give a reason **why** the user is not eligible to continue within the form  
 * say what the user can do next after this page 
 
 Eligibility end-point should: 
