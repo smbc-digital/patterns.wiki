@@ -79,6 +79,8 @@ See **GOV.UK Design System** for the status of using 'Conditionally revealing a 
 <br>
 [GOV.UK Design System checkboxes component](https://design-system.service.gov.uk/components/checkboxes/)
 
+**The guidance on this GitHub page will need updating if/when further information is provided by GOV.UK.**
+
 <br>
 
 ## Error messages
