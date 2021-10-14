@@ -20,14 +20,17 @@ Use this pattern when you are giving the user the option of how they would prefe
 If you are asking users to select their preferred method of contact, then the first page will ask the user to select either **‘phone’** or **‘email’** using radio buttons.
 
 <br>
+
 **Inset text** can be added to the radio button page to tell the user why we are collecting their contact details, such as: 
 ‘We may need to get in touch with you about your [report]’ 
 
 <br>
+
 Conditionally revealing a related question will reveal the text input for either a **phone number** or **email address**, depending on which radio button the user selected. 
 
 <br>
-Only collect contact details if the service genuinely needs them, make sure that the service understands that not everyone has or can use a phone or email.
+
+Only collect contact details if the service can't be provided without them, make sure that the service understands that not everyone has or can use a phone or email.
 
 ### Phone number
 
@@ -45,6 +48,7 @@ If you are asking users to enter their phone number, set the autocomplete at
 for fields labeled ‘phone number’ 
 
 <br>
+
 ### Email
 
 When asking users for their email address, you must: 
