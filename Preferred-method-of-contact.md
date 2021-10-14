@@ -106,6 +106,10 @@ There are some **known accessibility issues** that GOV.UK discuss in the ['An up
 
 However, use the current guidance on the **radio** and **checkbox** components pages from the links below for how to use them with 'Conditionally revealing a related question' (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**). 
 
+[GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
+<br>
+[GOV.UK Design System checkboxes component](https://design-system.service.gov.uk/components/checkboxes/)
+
 **The guidance on this GitHub page will need updating if/when further information is provided by GOV.UK.** 
 
 To read about the **known accessibility issues**, scroll halfway down the page to the section titled **'Known issues'** using the following links:
