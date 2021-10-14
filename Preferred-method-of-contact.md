@@ -17,7 +17,7 @@ Use this pattern when you are giving the user the option of how they would prefe
 <br>
 ## How it works
 
-If you are asking users to select their preferred method of contact, then the first page will ask the user to select either **‘phone’** or **‘email’** using radio buttons.
+If you are asking users to select their preferred method of contact, then the first page will ask the user to select either **phone** or **email** using radio buttons.
 
 <br>
 
