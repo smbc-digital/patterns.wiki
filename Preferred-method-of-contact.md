@@ -71,7 +71,13 @@ Make sure the user’s email addresses will not be spellchecked, set the spell
 
 ## Status
 
-Working progress - further research is needed for this pattern
+Working progress - further research is needed for this pattern.
+
+See **GOV.UK Design System** for the status of using 'Conditionally revealing a related question' for radio buttons and checkboxes (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**):
+
+[GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
+<br>
+[GOV.UK Design System checkboxes component](https://design-system.service.gov.uk/components/checkboxes/)
 
 <br>
 
