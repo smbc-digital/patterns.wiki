@@ -61,6 +61,8 @@ See GOV.UK guidance on **known accessibility issues**, scroll halfway down the p
 <br>
 [GOV.UK Design System checkboxes component](https://design-system.service.gov.uk/components/checkboxes/) 
 
+**The guidance on this GitHub page for accessibility will need updating if/when further information is provided by GOV.UK.**
+
 Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
 [Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
 
