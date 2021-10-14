@@ -71,7 +71,7 @@ Make sure the user’s email addresses will not be spellchecked, set the spell
 
 ## Status
 
-Working progress
+Working progress - further research is needed for this pattern
 
 <br>
 
