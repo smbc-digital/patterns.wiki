@@ -55,7 +55,9 @@ To read about the **known accessibility issues**, scroll halfway down the page t
 
 This pattern has a rating of ##
 
-See GOV.UK guidance on **known accessibility issues**, scroll halfway down the page to the section titled **'Known issues'** using the following links:
+There are some **known accessibility issues** that GOV.UK discuss in the ['An update on the accessibility of conditionally revealed questions' blog](https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/).
+
+To read the GOV.UK guidance on **known accessibility issues**, scroll halfway down the page to the section titled **'Known issues'** using the following links:
 
 [GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
 <br>
