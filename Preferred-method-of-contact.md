@@ -87,7 +87,7 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 |                    |                            |                                             |
 | Phone number       | If the text field is blank | Enter [a/your/their] phone number           |
 |                    |                            |                                             |
-| Email address      | If the text field is blank | Enter [your/their] email address            |
+| Email address      | If the text field is blank | Enter [an/your/their] email address            |
 | Email address      | If the email address is not in the correct format | Enter an email address in the correct format, like name@example.com |
 
 <br>
