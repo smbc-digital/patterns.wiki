@@ -26,7 +26,6 @@ If you are asking users to select their preferred method of contact, then the fi
 
 <br>
 
-
 Conditionally revealing a related question will reveal the text input for either a **phone number** or **email address**, depending on which radio button the user selected. 
 
 <br>
@@ -98,6 +97,18 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 ## Accessibility statement
 
 This pattern has a rating of ##.
+
+There are some **known accessibility issues** that GOV.UK discuss in the ['An update on the accessibility of conditionally revealed questions' blog](https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/).
+
+However, use the current guidance on each component from the links below for how to use them. 
+
+**The guidance on this GitHub page will need updating if/when further information is provided by GOV.UK.** 
+
+To read about the **known accessibility issues**, scroll halfway down the page to the section titled **'Known issues'** using the following links:
+
+[GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
+<br>
+[GOV.UK Design System checkboxes component](https://design-system.service.gov.uk/components/checkboxes/)  
 
 Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
 [Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
