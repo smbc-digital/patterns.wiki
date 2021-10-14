@@ -104,7 +104,7 @@ This pattern has a rating of ##.
 
 There are some **known accessibility issues** that GOV.UK discuss in the ['An update on the accessibility of conditionally revealed questions' blog](https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/).
 
-However, use the current guidance on the **radio** and **checkbox** components pages from the links below for how to use them with **'Conditionally revealing a related question**. 
+However, use the current guidance on the **radio** and **checkbox** components pages from the links below for how to use them with 'Conditionally revealing a related question' (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**). 
 
 **The guidance on this GitHub page will need updating if/when further information is provided by GOV.UK.** 
 
