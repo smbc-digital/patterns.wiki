@@ -79,6 +79,14 @@ See **GOV.UK Design System** for the status of using 'Conditionally revealing a 
 <br>
 [GOV.UK Design System checkboxes component](https://design-system.service.gov.uk/components/checkboxes/)
 
+There are some **known accessibility issues** that GOV.UK discuss in the ['An update on the accessibility of conditionally revealed questions' blog](https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/).
+
+However, use the current guidance on the **radio** and **checkbox** components pages from the links below for how to use them with 'Conditionally revealing a related question' (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**). 
+
+[GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
+<br>
+[GOV.UK Design System checkboxes component](https://design-system.service.gov.uk/components/checkboxes/)
+
 **The guidance on this GitHub page will need updating if/when further information is provided by GOV.UK.**
 
 <br>
