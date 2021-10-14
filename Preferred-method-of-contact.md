@@ -23,15 +23,8 @@ If you are asking users to select their preferred method of contact, then the fi
 ‘We may need to get in touch with you about your [report]’ 
 <br>
 
-**If phone is selected:** 
-<br>
-The user is taken to a page where phone number is **mandatory** and email address is **optional**. You can provide **hint text** in this instance to tell the user that they’ll receive email confirmation **if** they provide an email address **as well** as phone number. But the preferred method for the service getting in touch with the user will be by phone number.  
 
-<br>
-
-**If email is selected:**
-<br>
-The user is taken to a page where email address is **mandatory** and phone number is **optional**. 
+Conditionally revealing a related question will reveal the text input for either a **phone number** or **email address**, depending on which radio button the user selected. 
 
 <br>
 
@@ -50,7 +43,7 @@ Use the autocomplete attribute when asking for a phone number. This lets bro
 
 If you are asking users to enter their phone number, set the autocomplete attribute on all fields using: 
 
-for fields labelled ‘phone number’ 
+for fields labeled ‘phone number’ 
 
 <br>
 
@@ -66,7 +59,7 @@ Use the autocomplete attribute when asking for an email address This lets br
 
 If you are asking users to enter their email address, set the  autocomplete attribute on all fields using: 
 
-for fields labelled ‘email address’ 
+for fields labeled ‘email address’ 
 
 
 #### Do not spellcheck user’s email addresses 
@@ -101,7 +94,7 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 
 ## Accessibility statement
 
-This pattern has a rating of AA.
+This pattern has a rating of ##.
 
 Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
 [Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
@@ -117,14 +110,15 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Preferred method of contact](https://5yu46a.axshare.com/#id=f72yyu)
+[Axure mockup - Preferred method of contact](https://5yu46a.axshare.com/#id=n0dosa)
 
 <br>
 
 ## Research into this pattern
 
 For the development of this pattern, we looked closely at:<br>
-[Radios - GOV.UK](https://design-system.service.gov.uk/components/radios/)<br>
+[Radios - GOV.UK](https://design-system.service.gov.uk/components/radios/) - Scroll halfway down the page to the section titled: **'Conditionally revealing a related question'**<br>
+
 <br>
 
 ## Discuss this pattern
