@@ -30,7 +30,7 @@ Conditionally revealing a related question will reveal the text input for either
 
 <br>
 
-Only collect contact details if the service can't be provided without them, make sure that the service understands that not everyone has or can use a phone or email.
+Only collect contact details if the service needs them and can't be provided without them, make sure that the service understands that not everyone has or can use a phone or email.
 
 ### Phone number
 
