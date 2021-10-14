@@ -31,7 +31,7 @@ See **GOV.UK Design System** for **guidance on how to use** 'Conditionally revea
 
 ## Status
 
-Working progress - See **GOV.UK Design System** for the status of using 'Conditionally revealing a related question for radio buttons and checkboxes (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**):
+Working progress - See **GOV.UK Design System** for the status of using 'Conditionally revealing a related question' for radio buttons and checkboxes (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**):
 
 [GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
 <br>
