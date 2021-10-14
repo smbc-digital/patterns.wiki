@@ -20,16 +20,13 @@ Use this pattern when you are giving the user the option of how they would prefe
 If you are asking users to select their preferred method of contact, then the first page will ask the user to select either **‘phone’** or **‘email’** using radio buttons.
 
 <br>
-
 **Inset text** can be added to the radio button page to tell the user why we are collecting their contact details, such as: 
 ‘We may need to get in touch with you about your [report]’ 
 
 <br>
-
 Conditionally revealing a related question will reveal the text input for either a **phone number** or **email address**, depending on which radio button the user selected. 
 
 <br>
-
 Only collect contact details if the service genuinely needs them, make sure that the service understands that not everyone has or can use a phone or email.
 
 ### Phone number
@@ -48,7 +45,6 @@ If you are asking users to enter their phone number, set the autocomplete at
 for fields labeled ‘phone number’ 
 
 <br>
-
 ### Email
 
 When asking users for their email address, you must: 
@@ -63,7 +59,6 @@ If you are asking users to enter their email address, set the  autocomplete 
 
 for fields labeled ‘email address’ 
 
-
 #### Do not spellcheck user’s email addresses 
 
 Make sure the user’s email addresses will not be spellchecked, set the spellcheck attribute to false. 
@@ -75,7 +70,6 @@ Make sure the user’s email addresses will not be spellchecked, set the spell
 Working progress
 
 <br>
-
 ## Error messages
 
 Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
@@ -90,7 +84,6 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 |                    |                            |                                             |
 | Email address      | If the text field is blank | Enter [your/their] email address            |
 | Email address      | If the email address is not in the correct format | Enter an email address in the correct format, like name@example.com |
-
 
 <br>
 
