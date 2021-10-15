@@ -19,7 +19,9 @@ Use this pattern when the service requires a phone number or email address.
 
 ## How it works
 
-If you are asking users for both details, then they should be presented on the same page, if a service is only collecting one of the two, then it be displayed on its own page.
+If you are asking users for both details, then they should be presented on the same page, if a service is only collecting one of the two, then it should be displayed on its own page.
+
+Follow the guidance on the [GOV.UK Design System Email addresses Patterns page](https://design-system.service.gov.uk/patterns/email-addresses/) when asking users for their email address. The guidance includes information about making it clear why you’re asking for an email address and what the email address will be used for and telling users why you need the email address.
 
 ### Phone number
 
