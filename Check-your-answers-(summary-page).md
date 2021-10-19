@@ -12,16 +12,14 @@
 
 
 ## User needs
-Let users check their answers before submitting information to a service.
+Let users check their answers before submitting.
 
 <br>
 
 
 ## How it works
 
-Show a single check answers page immediately before the confirmation screen for small to medium-sized transactions.
-
-When designing a very large transaction with multiple sections, it may help to include a check answers pages at the end of each section.
+See the [GOV.UK Design System Check answers pattern](https://design-system.service.gov.uk/patterns/check-answers/) for how to use this pattern.
 
 Do not display the word (optional) next to optional questions that **have** been answered. Do not display optional questions that **have not** been answered. 
 
@@ -72,7 +70,7 @@ To make it AAA, we need to:
 
 ## Research into this pattern
 For the development of this pattern, we looked closely at:
-[GOV.UK](https://design-system.service.gov.uk/patterns/check-answers/)<br>
+[GOV.UK Design System Check answers pattern](https://design-system.service.gov.uk/patterns/check-answers/)
 
 <br>
 
