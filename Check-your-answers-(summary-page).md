@@ -33,7 +33,7 @@ See the [GOV.UK Design System Check answers pattern](https://design-system.servi
 
 ## Content rules
 
-See [Axure mock-up's](https://22bw79.axshare.com)
+See [Axure mock-up's](https://7oo4ob.axshare.com/#id=53f4ig)
 <br>
 See [Miro board - Check your answers (summary page)](https://miro.com/app/board/o9J_lt-2vQs=/)
 
@@ -63,7 +63,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Check your answers (summary page)](https://22bw79.axshare.com)
+[Axure mockup - Check your answers (summary page)](https://7oo4ob.axshare.com/#id=53f4ig)
 <br>
 [Miro board - Check your answers (summary page)](https://miro.com/app/board/o9J_lt-2vQs=/)
 
