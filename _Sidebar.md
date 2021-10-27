@@ -11,6 +11,7 @@
 [Book](https://github.com/smbc-digital/Patterns/wiki/Book)
 <br>
 [Check your answers (summary page)](https://github.com/smbc-digital/patterns/wiki/Check-your-answers-(summary-page))
+<br>
 [Check your order](https://github.com/smbc-digital/Patterns/wiki/Check-your-order)
 <br>
 [Conditionally revealing a related question on Radio buttons and Checkboxes](https://github.com/smbc-digital/patterns/wiki/Conditionally-revealing-a-related-question-on-Radio-buttons-and-Checkbox-components)
