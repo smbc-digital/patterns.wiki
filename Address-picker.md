@@ -100,7 +100,7 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 This pattern has a rating of AA.
 
 Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
-[Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
+[Please see our accessibility statement.](https://www.stockport.gov.uk/accessibility-statement)
 
 
 ### Improvements
