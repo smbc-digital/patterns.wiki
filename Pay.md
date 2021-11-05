@@ -72,7 +72,7 @@ Use this when a user’s payment process has failed.
 * include a primary button: Try the payment again
 * include a secondary button: Go to the homepage
 
-#### Do not include 
+#### Do not include: 
 
 * Breadcrumbs 
 * A – Z
@@ -91,7 +91,7 @@ Reassure users that they have completed a transaction and help them understand w
 * what happens next 
 * include a primary button: Go to the homepage
 
-#### Do not include 
+#### Do not include: 
 
 * Breadcrumbs 
 * A – Z
