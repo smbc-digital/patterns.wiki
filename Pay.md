@@ -134,6 +134,7 @@ Notes to the content author: You should include information that is helpful to t
 For further information, visit the [GitHub Design Patterns Book pattern](https://github.com/smbc-digital/Patterns/wiki/Book) and the [Book Axure pattern](https://l3h8xr.axshare.com)
 
 <br>
+<hr>
 
 ### My Account IAG (if needed)
 
