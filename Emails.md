@@ -60,7 +60,7 @@ Same as the H1 in the email
 * booking
 * request
 
-**Body 1 - Examples:**
+**Body text 1 - examples:**
 
 * Thanks for applying...
 * Thanks for letting us know...
