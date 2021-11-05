@@ -50,7 +50,7 @@ Emails could include:
 
 Same as the H1 in the email
 
-**H1: in most cases, it would say**
+**H1: in most cases, it would say:**
 
 **"We've received your..."**
 
