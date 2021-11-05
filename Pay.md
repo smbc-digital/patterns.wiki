@@ -63,7 +63,7 @@ Use this when a user’s payment process has failed.
 #### End-point - Payment declined must include:
 
 * H1: Your payment was declined 
-* Body text: Contact your bank for more details. No money has been taken from your account.
+* Body text example: Contact your bank for more details. No money has been taken from your account.
 * What the user must do next – for example, 'Contact your bank'.
 * include a primary button: Try the payment again
 * include a secondary button: Go to the homepage
