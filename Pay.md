@@ -14,9 +14,9 @@
 ## User needs
 This pattern informs the user when they are about to make a payment and to be notified when they have successfully or unsuccessfully made a payment.  
 
-The page notifies the user of: 
+The pattern includes: 
 
-* the handover to the third-party payment system.
+* the handover page to the third-party payment system.
 * the success of a payment.
 * failure of payments: payment declined or payment unsuccessful.
 
@@ -25,7 +25,7 @@ The page notifies the user of:
 
 ## How it works
 
-The Pay pattern provides users with relevant information when handing over to the third-party payment system. 
+The Pay pattern provides users with relevant information when being handed over to the third-party payment system. 
 
 ### Handover to third-party payment system 
 
