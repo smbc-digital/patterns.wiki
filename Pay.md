@@ -56,6 +56,8 @@ This page is used when there is an unexpected technical error with the service o
 * Breadcrumbs 
 * A – Z
 
+Visit the [End-point - Payment unsuccessful page in Axure](https://dsg6jw.axshare.com/#id=iyjs0a) for further information.
+
 <br>
 
 ### End-point - Payment declined  
@@ -74,6 +76,8 @@ Use this when a user’s payment process has failed.
 
 * Breadcrumbs 
 * A – Z
+
+Visit the [End-point - Payment declined page in Axure](https://dsg6jw.axshare.com/#id=psx4mu) for further information.
 
 <br>
 
