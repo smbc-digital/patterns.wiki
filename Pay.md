@@ -25,11 +25,11 @@ The page notifies the user of:
 
 ## How it works
 
-The Pay pattern provides users with relevant information when handing over to the third-party application. 
+The Pay pattern provides users with relevant information when handing over to the third-party system. 
 
-### Handover to third party application 
+### Handover to third-party system 
 
-Prior to the payment users will be able to review the amount before being handed over to payment on a third-party application page. Informing the user before payment will build trust and confidence when going to an external payment page. 
+Prior to the payment users will be able to review the amount before being handed over to payment on a third-party system page. Informing the user before payment will build trust and confidence when going to an external payment page. 
 
 #### Handover page must include: 
 
