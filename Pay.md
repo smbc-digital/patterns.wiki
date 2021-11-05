@@ -17,15 +17,15 @@ This pattern informs the user when they are about to make a payment and to be no
 The page notifies the user of: 
 
 * The handover to the third-party payment application.
-* The success of payment.
-* Failure of payments: payment declined or service error.
+* The success of a payment.
+* Failure of payments: payment declined or payment unsuccessful.
 
 <br>
 
 
 ## How it works
 
-The pay pattern provides users with relevant information when handing over to the third-party application. 
+The Pay pattern provides users with relevant information when handing over to the third-party application. 
 
 ### Handover to third party application 
 
@@ -38,35 +38,35 @@ Prior to the payment users will be able to review the amount before being handed
 
 <br>
 
-### Error page payment unsuccessful 
+### End-point - Payment unsuccessful 
 
 This page is used when there is an unexpected technical error with the service or website. 
 
-#### Error page payments unsuccessful due to a technical error, it must include: 
+#### End-point - Payment unsuccessful due to a technical error, it must: 
 
-* Inform the user that a problem has accord via a H1.
-* Inform the user that no money has been taken, as body text.
-* Go back to try the payment again, as a primary button.
-* Go to the homepage, as a link.
+* inform the user that a problem has occured via a H1.
+* inform the user that no money has been taken, as body text.
+* include a primary button: Try the payment again
+* include a secondary button: Go to the homepage
 
-##### Do not include 
+##### Do not include: 
 
 * Breadcrumbs 
 * A – Z
 
 <br>
 
-### Error page payment declined  
+### End-point - Payment declined  
 
 Use this when a user’s payment process has failed.
 
-#### Error page declined must include:
+#### End-point - Payment declined must include:
 
-* The payment was declined - if known why the payment was declined. 
-* Inform the user that no money has been taken, as body text.
-* What the user must do next – for example, “Contact your bank”.
-* Go back to try the payment again, as a primary button.
-* Go to the homepage, as a link.
+* H1: Your payment was declined 
+* Body text: Contact your bank for more details. No money has been taken from your account.
+* What the user must do next – for example, 'Contact your bank'.
+* include a primary button: Try the payment again
+* include a secondary button: Go to the homepage
 
 ##### Do not include 
 
@@ -77,13 +77,18 @@ Use this when a user’s payment process has failed.
 
 ### Success page
 
-Reassure users that they have completed a transaction and helps them understand what to expect next. The content will change depending on the logic of the user through the form. 
+Reassure users that they have completed a transaction and help them understand what to expect next. The content will change depending on the logic of the user through the form. 
 
 #### Confirmation page must include: 
 
 * a reference number, if there is one 
 * what happens next 
-* go to the homepage, as a link
+* include a primary button: Go to the homepage
+
+##### Do not include 
+
+* Breadcrumbs 
+* A – Z
 
 <br>
 
@@ -91,7 +96,7 @@ Reassure users that they have completed a transaction and helps them understand 
 
 <br>
 
-**Logic:** if an email address is mandatory provided use:
+**Logic:** if an email address is **mandatory** use:
 
 'We’ve sent you an email confirmation with this information.'
 
@@ -99,7 +104,7 @@ Reassure users that they have completed a transaction and helps them understand 
 <hr>
 <br>
 
-**Logic:** If an email address is optional:
+**Logic:** If an email address is **optional**:
 
 'If you provided your email address when you made your payment, you’ll receive an email receipt.'
 
@@ -126,9 +131,11 @@ Notes to the content author: You should include information that is helpful to t
 * When the item will be delivered
 * How to change or cancel a booking/payment/appointment
 
+For further information, visit the [GitHub Design Patterns Book pattern](https://github.com/smbc-digital/Patterns/wiki/Book) and the [Book Axure pattern](https://l3h8xr.axshare.com)
+
 <br><hr>
 
-### My Account IAG
+### My Account IAG (if needed)
 
 **H3:** Manage your information in My Account
 
@@ -153,14 +160,6 @@ If there is a primary CTA such as a 'document upload' button then don’t provid
 <hr>
 <br>
 
-
-## Services where this pattern is used and link to test example.
-
-Please click the link to explore what service this pattern is used in:
-[Link-to-master-file]().
-
-<br>
-
 ## Status
 
 Working progress
@@ -171,8 +170,8 @@ Working progress
 
 This pattern has a rating of AA
 
-Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
-[Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
+Accessibility testing - testing the pattern and making it usable to as many people as possible.
+[Please see our accessibility statement.](https://www.stockport.gov.uk/accessibility-statement)
 
 
 ### Improvements
@@ -185,7 +184,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - pay](https://dsg6jw.axshare.com)
+[Axure mockup - Pay](https://dsg6jw.axshare.com)
 
 <br>
 
