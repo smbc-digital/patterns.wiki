@@ -47,10 +47,10 @@ Emails could include:
 * claim
 * booking
 * request
-<br>
+
 Same as the H1 in the email
 
-H1 - in most cases we want it to say
+H1: in most cases it would say
 
 **"We've received your..."**
 
