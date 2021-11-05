@@ -16,7 +16,7 @@ This pattern informs the user when they are about to make a payment and to be no
 
 The page notifies the user of: 
 
-* The handover to the third-party payment application.
+* The handover to the third-party payment system.
 * The success of a payment.
 * Failure of payments: payment declined or payment unsuccessful.
 
