@@ -113,6 +113,7 @@ Reassure users that they have completed a transaction and help them understand w
 'If you provided your email address when you made your payment, you’ll receive an email receipt.'
 
 Visit the ['Pay' Success page Axure link](https://dsg6jw.axshare.com/#id=najx55) for further information.
+<br>
 For information on Pay email IAG, visit the [Pay journey and email IAG page in Axure](https://dsg6jw.axshare.com/#id=bdqcv1)
 
 <br><hr>
