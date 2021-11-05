@@ -116,8 +116,12 @@ Reassure users that they have completed a transaction and help them understand w
 
 Visit the ['Pay' Success page Axure link](https://dsg6jw.axshare.com/#id=najx55) for further information.
 <br>
+
+## 'Pay' email content
+
 <br>
-For information on Pay email IAG, visit the [Pay journey and email IAG page in Axure](https://dsg6jw.axshare.com/#id=bdqcv1)
+
+For information on 'Pay' email content, visit the [Pay journey and email IAG page in Axure](https://dsg6jw.axshare.com/#id=bdqcv1)
 
 <br><hr>
 
