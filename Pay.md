@@ -33,8 +33,8 @@ Prior to the payment users will be able to review the amount before being handed
 
 #### Handover page must include: 
 
-* The amount that the user is paying.
-* Instructions on what is going to happen next.
+* the amount that the user is paying.
+* instructions on what is going to happen next.
 
 Visit the ['Pay' handover page in Axure](https://dsg6jw.axshare.com/#id=vzgnti) for more information.
 
