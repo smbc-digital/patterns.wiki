@@ -42,11 +42,12 @@ Emails could include:
 
 "We've received your... "
 
-application
-report
-claim
-booking
-request
+* application
+* report
+* claim
+* booking
+* request
+<br>
 Same as the H1 in the email
 
 H1 - in most cases we want it to say
