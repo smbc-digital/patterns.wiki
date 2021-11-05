@@ -98,9 +98,11 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Email desktop view](https://bs0mih.axshare.com/#id=6hd5lf)
+[Axure mock-up - Email desktop view](https://bs0mih.axshare.com/#id=6hd5lf)
 
-[Axure mockup - Email mobile view](https://bs0mih.axshare.com/#id=dl6avb)
+[Axure mock-up - Email mobile view](https://bs0mih.axshare.com/#id=dl6avb)
+
+[Axure mock-up - Email success page example](https://bs0mih.axshare.com/#id=aikw53)
 
 <br>
 
