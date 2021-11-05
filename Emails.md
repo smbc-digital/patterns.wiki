@@ -70,7 +70,7 @@ Your reference number is **xxx**
 
 **H2 - this is usually:**
 
-**"What happens next"**
+'What happens next'
 
 <br>
 
