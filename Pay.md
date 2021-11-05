@@ -126,7 +126,7 @@ For information on 'Pay' email content, visit the [Pay journey and email IAG pag
 
 <br><hr>
 
-### If making a booking:
+## Content for if making a **booking**:
 
 'Your appointment is: <br>
 at [time] <br>
@@ -147,7 +147,7 @@ Notes to the content author: You should include information that is helpful to t
 * When the item will be delivered
 * How to change or cancel a booking/payment/appointment
 
-For further information, visit the [GitHub Design Patterns Book pattern](https://github.com/smbc-digital/Patterns/wiki/Book) and the [Book Axure pattern](https://l3h8xr.axshare.com)
+For further information on content for if making a **booking**, visit the [GitHub Design Patterns Book pattern](https://github.com/smbc-digital/Patterns/wiki/Book) and the [Book Axure pattern](https://l3h8xr.axshare.com)
 
 <br>
 <hr>
