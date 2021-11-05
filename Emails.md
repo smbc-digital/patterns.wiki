@@ -68,11 +68,9 @@ Same as the H1 in the email
 
 Your reference number is **xxx**
 
-**H2 - This is mostly**
+**H2 - this is usually:**
 
 **"What happens next"**
-
-**Content rules for Out of Form Document Upload - see:**
 
 <br>
 
