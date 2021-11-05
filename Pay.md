@@ -116,6 +116,7 @@ Reassure users that they have completed a transaction and help them understand w
 
 Visit the ['Pay' Success page Axure link](https://dsg6jw.axshare.com/#id=najx55) for further information.
 <br>
+<br>
 
 ## 'Pay' email content
 
