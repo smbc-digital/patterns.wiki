@@ -100,9 +100,8 @@ Reassure users that they have completed a transaction and help them understand w
 
 'We’ve sent you an email confirmation with this information.'
 
-Visit [Success page Axure link](https://dsg6jw.axshare.com/#id=najx55) for further information.
+Visit the [Success page Axure link](https://dsg6jw.axshare.com/#id=najx55) for further information.
 
-<br>
 <br>
 
 **Logic:** If an email address is **optional**:
