@@ -79,7 +79,7 @@ Use this when a user’s payment process has failed.
 
 Reassure users that they have completed a transaction and help them understand what to expect next. The content will change depending on the logic of the user through the form. 
 
-#### Confirmation page must include: 
+#### Success page must include: 
 
 * a reference number, if there is one 
 * what happens next 
