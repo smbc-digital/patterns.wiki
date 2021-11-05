@@ -100,13 +100,13 @@ Reassure users that they have completed a transaction and help them understand w
 
 'We’ve sent you an email confirmation with this information.'
 
-Visit the [Success page Axure link](https://dsg6jw.axshare.com/#id=najx55) for further information.
-
 <br>
 
 **Logic:** If an email address is **optional**:
 
 'If you provided your email address when you made your payment, you’ll receive an email receipt.'
+
+Visit the [Success page Axure link](https://dsg6jw.axshare.com/#id=najx55) for further information.
 
 <br><hr>
 
