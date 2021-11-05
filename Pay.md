@@ -102,7 +102,7 @@ Reassure users that they have completed a transaction and help them understand w
 
 <br>
 
-**Logic:** if an email address is **mandatory** use:
+**Logic:** if an email address is **mandatory**:
 
 'We’ve sent you an email confirmation with this information.'
 
