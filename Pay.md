@@ -25,7 +25,7 @@ The page notifies the user of:
 
 ## How it works
 
-The Pay pattern provides users with relevant information when handing over to the third-party system. 
+The Pay pattern provides users with relevant information when handing over to the third-party payment system. 
 
 ### Handover to third-party payment system 
 
