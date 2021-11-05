@@ -42,10 +42,10 @@ Prior to the payment users will be able to review the amount before being handed
 
 This page is used when there is an unexpected technical error with the service or website. 
 
-#### End-point - Payment unsuccessful due to a technical error, it must: 
+#### End-point - Payment unsuccessful due to a technical error, it must include: 
 
-* inform the user that a problem has occured via a H1.
-* inform the user that no money has been taken, as body text.
+* H1: We’re sorry, there was a problem with the payment
+* Body text: No money has been taken from your account, please try again if you want to continue
 * include a primary button: Try the payment again
 * include a secondary button: Go to the homepage
 
