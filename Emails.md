@@ -38,7 +38,7 @@ Emails could include:
 
 **General content rules for Emails:** https://bs0mih.axshare.com/#id=dl6avb
 
-**Subject line:**
+**Email subject line:**
 
 "We've received your... "
 
@@ -50,7 +50,7 @@ Emails could include:
 
 Same as the H1 in the email
 
-H1: in most cases it would say
+**H1: in most cases, it would say**
 
 **"We've received your..."**
 
