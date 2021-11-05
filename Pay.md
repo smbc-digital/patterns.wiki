@@ -16,9 +16,9 @@ This pattern informs the user when they are about to make a payment and to be no
 
 The pattern includes: 
 
-* the handover page to the third-party payment system.
-* the success of a payment.
-* failure of payments: payment declined or payment unsuccessful.
+* the handover page to the third-party payment system
+* the success of a payment
+* failure of payments: payment declined or payment unsuccessful
 
 <br>
 
@@ -33,8 +33,8 @@ Prior to the payment users will be able to review the amount before being handed
 
 #### Handover page must include: 
 
-* the amount that the user is paying.
-* instructions on what is going to happen next.
+* the amount that the user is paying
+* instructions on what is going to happen next
 
 Visit the ['Pay' handover page in Axure](https://dsg6jw.axshare.com/#id=vzgnti) for more information.
 
@@ -113,6 +113,7 @@ Reassure users that they have completed a transaction and help them understand w
 'If you provided your email address when you made your payment, you’ll receive an email receipt.'
 
 Visit the ['Pay' Success page Axure link](https://dsg6jw.axshare.com/#id=najx55) for further information.
+For information on Pay email IAG, visit the [Pay journey and email IAG page in Axure](https://dsg6jw.axshare.com/#id=bdqcv1)
 
 <br><hr>
 
