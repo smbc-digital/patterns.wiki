@@ -36,6 +36,8 @@ Prior to the payment users will be able to review the amount before being handed
 * The amount that the user is paying.
 * Instructions on what is going to happen next.
 
+Visit the ['Pay' handover page in Axure](https://dsg6jw.axshare.com/#id=vzgnti) for more information.
+
 <br>
 
 ### End-point - Payment unsuccessful 
@@ -191,8 +193,7 @@ To make it AAA, we need to:
 
 ## Research into this pattern
 
-For the development of this pattern, we looked closely at:
-[GOV.UK](https://design-system.service.gov.uk/patterns/addresses/#error-messages)
+For the development of this pattern, we looked closely at: ##
 
 <br>
 
