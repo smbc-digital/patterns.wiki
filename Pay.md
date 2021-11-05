@@ -119,7 +119,7 @@ at [include address of appointment]
 
 Please keep a record of these details as you’ll need them if you want to contact us about your #### [booking/payment/order/appointment]
 
-<br><hr>
+<br>
 
 ### If required:
 
@@ -133,7 +133,7 @@ Notes to the content author: You should include information that is helpful to t
 
 For further information, visit the [GitHub Design Patterns Book pattern](https://github.com/smbc-digital/Patterns/wiki/Book) and the [Book Axure pattern](https://l3h8xr.axshare.com)
 
-<br><hr>
+<br>
 
 ### My Account IAG (if needed)
 
