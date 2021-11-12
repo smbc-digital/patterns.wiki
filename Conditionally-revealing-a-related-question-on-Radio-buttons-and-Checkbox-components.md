@@ -88,7 +88,7 @@ More research is needed to develop this part of the radio button and checkbox co
 
 Check **GOV.UK Design System backlog** and **GOV.UK Design System Components** for **further updates**:
 <br>
-[GitHub GOV.UK Design System backlog](https://github.com/alphagov/govuk-design-system-backlog/issues/37)
+[GitHub GOV.UK Design System backlog](https://github.com/alphagov/govuk-design-system-backlog/projects/1)
 <br>
 [GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
 <br>
