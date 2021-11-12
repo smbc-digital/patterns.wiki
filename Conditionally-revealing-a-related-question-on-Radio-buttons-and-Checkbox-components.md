@@ -86,9 +86,9 @@ To make it AAA, we need to:
 ## Research 
 More research is needed to develop this part of the radio button and checkbox component.
 
-Check **GOV.UK Design System community backlog** and **GOV.UK Design System Components** for **further updates**:
+Check **GOV.UK Design System Community Backlog** and **GOV.UK Design System Components** for **further updates**:
 <br>
-[GitHub GOV.UK Design System community backlog](https://github.com/alphagov/govuk-design-system-backlog/projects/1)
+[GitHub GOV.UK Design System Community Backlog](https://github.com/alphagov/govuk-design-system-backlog/projects/1)
 <br>
 [GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
 <br>
