@@ -63,13 +63,6 @@ Sometimes, browsers will spellcheck the information a user enters into a text in
 
 <br>
 
-## Services where this pattern is used and link to test example.
-
-Please click the link to explore what service this pattern is used in:
-[Link-to-master-file]().
-
-<br>
-
 ## Status
 
 Working progress
