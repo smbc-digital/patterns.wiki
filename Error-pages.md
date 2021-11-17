@@ -18,10 +18,8 @@ Use this page when there is an unexpected problem with the service or a technica
 
 * there is something wrong with the service 
 * there are internal errors 
-* there is an unforeseen problem 
-* a page doesn't exist (known as a 404 error) 
-* payment declined due to a technical error  
-* payment declined due to the user’s card details being declined 
+* there is an unexpected problem 
+* a page doesn't exist (known as a 404 error)  
 
 <br>
 
