@@ -27,20 +27,20 @@ Use this page when there is an unexpected problem with the service or a technica
 
 ## How it works
 
-Error pages must have:
+**Error pages must have:**
 * a meaningful H1 explaining the error, such as:  ‘Sorry, there is a problem with the service – service name if possible’ or ‘Something went wrong’ Provide more examples 
 
-Error pages could:
+**Error pages could:**
 * tell the user to ‘Try again later’ if required based on the error
 * provide contact information, if it exists and helps meet a user need
 * provide a back to homepage option – this could be presented as a link or a button depending on the error, such as payment declined would need a button to ‘continue to payment’
 
-Contact information should either:
+**Contact information should either:**
 * provide a link to specific pages of the service if there’s a problem with the service, such as the service has gone down
 * include all numbers and opening times for the service if required
 * if it’s a 404 error then the information on the page would be a link to go back the homepage
 
-Do not use: 
+**Do not use: **
 * jargon like ‘404’
 * ‘We are experiencing technical difficulties’
 * red text to warn people
