@@ -19,7 +19,7 @@ Use this pattern when a user has answered a question or a series of questions th
 
 ## How it works
 
-If there are **eligibility questions** that would result in **Eligibility end-points** in the form - you would want these eligibility questions and Eligibility end-points to be at the **beginning** to determine if people are eligible to proceed - as otherwise, if these were at the middle or end of the form, for example, then people could be completing unnecessary information (such as their contact details) to then find out they are not eligible to proceed and have to **leave the form** via the **Eligibility end-point.**
+If there are **eligibility questions** that would result in **Eligibility end-points** in the form - you would want these eligibility questions and Eligibility end-points to be at the **beginning** to determine if people are eligible to proceed - as otherwise, if they were at the middle or end of the form, for example, then people could be completing unnecessary information to then find out they are not eligible to proceed and have to **leave the form** via the **Eligibility end-point.**
 
 **Eligibility end-point must:**
 
