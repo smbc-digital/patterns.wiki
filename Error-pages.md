@@ -40,7 +40,7 @@ Use this page when there is an unexpected problem with the service or a technica
 * include all numbers and opening times for the service if required
 * if it’s a 404 error then the information on the page would be a link to go back the homepage
 
-**Do not use: **
+**Do not use:**
 * jargon like ‘404’
 * ‘We are experiencing technical difficulties’
 * red text to warn people
