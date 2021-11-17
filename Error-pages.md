@@ -59,8 +59,7 @@ Working progress
 
 This pattern has a rating of AA.
 
-Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
-[Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
+[Please see our accessibility statement.](https://www.stockport.gov.uk/accessibility-statement)
 
 
 ### Improvements
@@ -79,9 +78,9 @@ To make it AAA, we need to:
 
 ## Research into this pattern
 For the development of this pattern, we looked closely at:<br>
-[GOV.UK - problem with the service](https://design-system.service.gov.uk/patterns/problem-with-the-service-pages/)<br>
-[GOV.UK - service unavailable](https://design-system.service.gov.uk/patterns/service-unavailable-pages/)<br>
-[GOV.UK - page not found](https://design-system.service.gov.uk/patterns/page-not-found-pages/)
+[GOV.UK Design System patterns - There is a problem with the service pages](https://design-system.service.gov.uk/patterns/problem-with-the-service-pages/)<br>
+[GOV.UK Design System patterns - Service unavailable pages](https://design-system.service.gov.uk/patterns/service-unavailable-pages/)<br>
+[GOV.UK Design System patterns - Page not found pages](https://design-system.service.gov.uk/patterns/page-not-found-pages/)
 
 <br>
 
