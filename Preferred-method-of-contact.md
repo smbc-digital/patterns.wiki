@@ -132,7 +132,6 @@ To read about the **known accessibility issues**, scroll halfway down the page t
 
 **The guidance on this GitHub page for accessibility will need updating if/when further information is provided by GOV.UK.**
 
-Accessibility testing - testing the pattern and making it usable to as many people as possible.
 [Please see our accessibility statement.](https://www.stockport.gov.uk/accessibility-statement)
 
 
