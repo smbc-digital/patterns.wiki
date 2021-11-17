@@ -49,21 +49,19 @@ Your reference number is ....
 
 **Content rules for Payments - see:**
 
-* Pay Axure pattern: https://dsg6jw.axshare.com/#id=najx55 
+* [Pay Axure pattern](https://dsg6jw.axshare.com/#id=najx55) 
 
-* Pay GitHub: https://github.com/smbc-digital/Patterns/wiki/Pay  
+* [Pay GitHub](https://github.com/smbc-digital/Patterns/wiki/Pay)  
 
 **Content rules for Document Upload - see:**
 
 Document Upload Axure pattern: 
 
-* Out of form document upload: https://45q1vx.axshare.com/#id=f64sdm 
+* [Out of form document upload](https://45q1vx.axshare.com/#id=f64sdm) 
 
-* Standard success page Document upload: https://45q1vx.axshare.com/#id=ccmydq
+* [Standard success page Document upload](https://45q1vx.axshare.com/#id=ccmydq)
 
-Document Upload GitHub:
-
-* https://github.com/smbc-digital/patterns/wiki/Document-upload
+* [Document Upload pattern in GitHub](https://github.com/smbc-digital/patterns/wiki/Document-upload)
 
 <br>
 
@@ -98,7 +96,7 @@ To make it AAA, we need to:
 
 ## Research into this pattern
 For the development of this pattern, we looked closely at:
-[GOV.UK](https://design-system.service.gov.uk/patterns/confirmation-pages/)<br>
+[GOV.UK Design System - Confirmation pages](https://design-system.service.gov.uk/patterns/confirmation-pages/)<br>
 
 <br>
 
