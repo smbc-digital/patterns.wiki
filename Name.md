@@ -23,7 +23,7 @@ Use multiple fields to ask for a user’s name. Multiple name fields can accommo
 
 ### Labelling name fields
 
-Use: 
+You could use: 
 
 * ‘Title’ 
 * ‘First name’ 
