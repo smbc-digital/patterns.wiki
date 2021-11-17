@@ -34,7 +34,7 @@ When using the address picker, you should:
 
 * Use inset text with the message: "The address must be in Stockport" to inform the user when the address picker is restricted to Stockport addresses only.
 * Allow people to enter their postcodes in upper or lower case and with or without spaces.
-* Provide a manual option – this should be presented as a link and say "I cannot find my address in the list" for example.
+* Provide a manual option – this should be presented as a link and say "I cannot find the address in the list" for example.
  
 <br>
 
@@ -71,7 +71,7 @@ To make sure the user’s addresses will not be spellchecked, set the spellcheck
 
 Use the [GOV.UK Design System 'Details' component](https://design-system.service.gov.uk/components/details/) **instead** of manual address input when the user **can't** find their address in the list **and** it's a business requirement to have a unique property reference number for the street or property to associate the case to. The component is a link that expands to show some guidance text when a user clicks on it. 
 
-The link should always say **'I cannot find my address in the list'** and the guidance text when the link expands is configurable depending on the context.
+The link should always say **'I cannot find the address in the list'** and the guidance text when the link expands is configurable depending on the context.
 
 ## Status
 
