@@ -152,7 +152,7 @@ To make it AAA, we need to:
 ## Research into this pattern
 
 For the development of this pattern, we looked closely at:<br>
-[Radios - GOV.UK](https://design-system.service.gov.uk/components/radios/) - Scroll halfway down the page to the section titled: **'Conditionally revealing a related question'**<br>
+[GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/) - Scroll halfway down the page to the section titled: **'Conditionally revealing a related question'**<br>
 
 <br>
 
