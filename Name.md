@@ -51,18 +51,13 @@ Use ‘Full name’ when referring to names that users may not know both the fir
 
 #### Use the autocomplete attribute on name fields
 
-Use the autocomplete attribute when asking for a user’s name. This lets browsers autofill the information on a user’s behalf if they’ve entered it previously. 
-
-If you are asking users to enter their name in multiple fields, set the autocomplete attribute on both fields using:
-
-* For fields labelled ‘First name’
-* For fields labelled ‘Last name’
+Use the autocomplete attribute when asking for a user’s name. Follow the guidance on [GOV.UK Design System - Ask users for Names](https://design-system.service.gov.uk/patterns/names/) and scroll to the section titled: **'Use the autocomplete attribute on name fields'** for information on using the autocomplete attribute on name fields.
 
 <br>
 
 #### Do not spellcheck user’s names 
 
-Sometimes, browsers will spellcheck the information a user enters into a text input. To make sure the user’s names will not be spellchecked, set the spellcheck attribute to false. 
+Browsers will sometimes spellcheck the information entered into a text input. Follow the guidance on [GOV.UK Design System - Ask users for Names](https://design-system.service.gov.uk/patterns/names/) and scroll to the section titled: **'Do not spellcheck user’s names'** for information on not using spellcheck for user’s names.
 
 <br>
 
