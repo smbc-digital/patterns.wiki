@@ -33,7 +33,7 @@ Use this page when there is an unexpected problem with the service or a technica
 **Error pages could:**
 * tell the user to ‘Try again later’ if required based on the error
 * provide contact information, if it exists and helps meet a user need
-* provide a back to homepage option – this could be presented as a link or a button depending on the error, such as payment declined would need a button to ‘continue to payment’
+* provide a back to homepage option – this could be presented as a link or a button depending on the error, for example, 'payment declined' would need a button to ‘continue to payment’
 
 **Contact information should either:**
 * provide a link to specific pages of the service if there’s a problem with the service, such as the service has gone down
