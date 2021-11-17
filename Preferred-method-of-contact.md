@@ -51,7 +51,7 @@ for fields labeled ‘phone number’
 
 ### Email
 
-Follow the guidance on the [GOV.UK Design System Email addresses Patterns page](https://design-system.service.gov.uk/patterns/email-addresses/) when asking users for their email address. The guidance includes information about making it clear why you’re asking for an email address and what the email address will be used for and telling users why you need the email address.
+Follow the guidance on the [GOV.UK Design System - Ask users for Email addresses](https://design-system.service.gov.uk/patterns/email-addresses/) when asking users for their email address. The guidance includes information about making it clear why you’re asking for an email address and what the email address will be used for and telling users why you need the email address.
 
 When asking users for their email address, you must: 
 
