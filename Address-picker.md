@@ -99,7 +99,6 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 
 This pattern has a rating of AA.
 
-Accessibility testing - testing the pattern and making it accessible to people with disabilities and usable to as many people as possible.
 [Please see our accessibility statement.](https://www.stockport.gov.uk/accessibility-statement)
 
 
