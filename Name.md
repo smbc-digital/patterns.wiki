@@ -13,13 +13,13 @@
 
 
 ## User needs
-Use this pattern each time you need to ask for a user’s name as part of the service. You must only ask for people’s names if you need that information to deliver a service. 
+Use this pattern when you need to ask for a user’s name as part of the service requirements. You must only ask for users' names if the service requires this information to deliver their service. 
 
 <br>
 
 ## How it works
 
-Use multiple fields to ask for a user’s name. Multiple name fields can accommodate a broad range of name types and means you can reliably extract parts of a name. The fields must be long enough to accommodate the users’ name, use data about existing users to do this.  
+Follow the guidance on [GOV.UK Design System - Ask users for Names](https://design-system.service.gov.uk/patterns/names/) for information on how to ask for names.
 
 ### Labelling name fields
 
@@ -34,15 +34,18 @@ You could use:
 
 ### When to use ‘Title’
 
-Try and avoid asking for a person’s title, it’s extra work for the user, and you’re asking them to potentially reveal their gender or marital status.  
+Try and avoid asking for a person’s title. 
+ 
 For some services, the title is mandatory as the backend system requires it. 
-When using a title, it must be an open text box to allow the user to enter their content. 
+
+Follow the guidance on [GOV.UK Design System - Ask users for Names](https://design-system.service.gov.uk/patterns/names/) and scroll to the section titled: **'Avoid asking for a person’s title'** for information on why it should be avoided and how to ask for title if you have to ask for it.
+
 
 <br>
 
 ### When to use ‘Full name’
 
-Use ‘Full name’ when referring to names that users may not know the first and last name. An example would be a key worker in Debt Advice when the user may not know the first or last name and can still proceed through the form by just knowing part of their name. 
+Use ‘Full name’ when referring to names that users may not know both the first and last name. An example would be a key worker in Debt Advice when the user may not know the first or last name and can still proceed through the form by just entering part of their name. 
 
 <br>
 
@@ -86,8 +89,7 @@ For styling follow [GOV.UK Design System - Error message](https://design-system.
 
 This pattern has a rating of AA.
 
-Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
-[Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
+[Please see our accessibility statement.](https://www.stockport.gov.uk/accessibility-statement)
 
 
 ### Improvements
@@ -111,8 +113,7 @@ Full name: [Axure mockup](https://5yu46a.axshare.com/#id=71pp57)
 ## Research into this pattern
 
 For the development of this pattern, we looked closely at:<br>
-[GOV.UK](https://design-system.service.gov.uk/patterns/names/)<br>
-[Smashing magazine - one thing per page](https://www.smashingmagazine.com/2017/05/better-form-design-one-thing-per-page/)
+[GOV.UK Design System - Ask users for Names](https://design-system.service.gov.uk/patterns/names/)<br>
 
 <br>
 
