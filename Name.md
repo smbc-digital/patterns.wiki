@@ -103,11 +103,11 @@ To make it AAA, we need to:
 
 ## Examples
 
-Name without title: [Axure mockup](https://5yu46a.axshare.com/#id=u36utu)
+[Axure mock-up - Name without title](https://5yu46a.axshare.com/#id=u36utu)
 
-Name with the title: [Axure mockup](https://5yu46a.axshare.com/#id=um725g)
+[Axure mock-up - Name with title](https://5yu46a.axshare.com/#id=um725g)
 
-Full name: [Axure mockup](https://5yu46a.axshare.com/#id=71pp57)
+[Axure mock-up - Full name](https://5yu46a.axshare.com/#id=71pp57)
 
 <br>
 
