@@ -19,7 +19,7 @@ Use this pattern when a user has answered a question or a series of questions th
 
 ## How it works
 
-Always put the end points at the **beginning** of the form. Ask the questions that could potentially be 'kick outs' at the start. You do not want a user to input lots of information in the form to be kicked out at the end.
+If there are **eligibility questions** that would result in **Eligibility end-points** in the form - you would want these eligibility questions and Eligibility end-points to be at the **beginning** to determine if people are eligible to proceed - as otherwise, if these were at the middle or end of the form, for example, then people could be completing unnecessary information (such as their contact details) to then find out they are not eligible to proceed and have to **leave the form** via the **Eligibility end-point.**
 
 **Eligibility end-point must:**
 
@@ -42,13 +42,13 @@ Always put the end points at the **beginning** of the form. Ask the questions th
 The call to action decides if a H2 is needed and if it is, what the H2 says.  
 You can use 'why not' and 'what you can do next' or just one of these depending on what information is helpful to give to the user. 
 
-* **NO breadcrumb** - see Eligibility end-point Axure mock-up below for the the reason behind this decision. The use of **links** and **buttons** (primary and/or secondary) can be used to navigate/signpost users to other relevant content after they are told they are not eligible.  
+* **NO breadcrumb** - see Eligibility end-point Axure mock-up below for the reason behind this decision. The use of **links** and **buttons** (primary and/or secondary) can be used to navigate/signpost users to other relevant content after they are told they are not eligible.  
 * **No** A-Z 
 
 Button text: 
 
 * Text on the primary button is dependent on the call to action 
-* Text on the secondary button is usually 'go to the homepage’ dependant on the actions that the user can take. Or links could be used instead
+* Text on the secondary button is usually 'go to the homepage’ depending on the actions that the user can take. Or links could be used instead
 
 <br>
 
