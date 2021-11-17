@@ -48,9 +48,9 @@ Always follow the correct heading structure when it's appropriate. If it's not a
 
 **Content rules for Payments - see:**
 
-* [Pay Axure pattern](https://dsg6jw.axshare.com/#id=najx55) 
+* [Axure - Pay pattern](https://dsg6jw.axshare.com/#id=najx55) 
 
-* [Pay GitHub](https://github.com/smbc-digital/Patterns/wiki/Pay)  
+* [GitHub patterns - Pay pattern](https://github.com/smbc-digital/Patterns/wiki/Pay)  
 
 **Content rules for Document Upload - see:**
 
@@ -60,7 +60,7 @@ Document Upload Axure pattern:
 
 * [Standard success page Document upload](https://45q1vx.axshare.com/#id=ccmydq)
 
-* [Document Upload pattern in GitHub](https://github.com/smbc-digital/patterns/wiki/Document-upload)
+* [GitHub patterns - Document Upload](https://github.com/smbc-digital/patterns/wiki/Document-upload)
 
 <br>
 
