@@ -49,7 +49,7 @@ Follow the guidance on [GOV.UK Design System - Ask users for Names](https://desi
 
 <br>
 
-### An example of when to use ‘full name'
+### An example for when to use ‘full name'
 
 **Example:** Use ‘Full name’ when referring to names that users may not know both the first and last name. An **example** would be a key worker in Debt Advice when the user may not know both the key worker's first and last name and they can still proceed through the form by just entering the part of the name that they know. 
 
