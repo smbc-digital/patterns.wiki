@@ -44,7 +44,7 @@ Always follow the correct heading structure when it's appropriate. If it's not a
 * Your reference number is ....
 
 
-**General content rules for Success pages:** https://bs0mih.axshare.com/#id=jz4u4x 
+**General content rules for Success pages: [Axure - Success page](https://bs0mih.axshare.com/#id=jz4u4x) 
 
 **Content rules for Payments - see:**
 
