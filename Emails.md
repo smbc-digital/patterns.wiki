@@ -97,9 +97,9 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mock-up - Email desktop view](https://bs0mih.axshare.com/#id=6hd5lf)
+[Axure mock-up - Email success desktop](https://bs0mih.axshare.com/#id=6hd5lf)
 
-[Axure mock-up - Email mobile view](https://bs0mih.axshare.com/#id=dl6avb)
+[Axure mock-up - Email success mobile](https://bs0mih.axshare.com/#id=dl6avb)
 
 [Axure mock-up - Email success page example](https://bs0mih.axshare.com/#id=aikw53)
 
@@ -107,7 +107,7 @@ To make it AAA, we need to:
 
 ## Research into this pattern
 For the development of this pattern, we looked closely at:
-[GOV.UK](https://design-system.service.gov.uk/patterns/confirmation-pages/)<br>
+[GOV.UK Design System - Confirmation pages](https://design-system.service.gov.uk/patterns/confirmation-pages/)<br>
 
 <br>
 
