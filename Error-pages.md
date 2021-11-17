@@ -28,7 +28,7 @@ Use this page when there is an unexpected problem with the service or a technica
 ## How it works
 
 **Error pages must have:**
-* a meaningful H1 explaining the error, such as:  ‘Sorry, there is a problem with the service – service name if possible’ or ‘Something went wrong’ Provide more examples 
+* a meaningful H1 explaining the error, such as:  ‘Sorry, there is a problem with the service’ or ‘Something went wrong’
 
 **Error pages could:**
 * tell the user to ‘Try again later’ if required based on the error
