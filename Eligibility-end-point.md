@@ -75,7 +75,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - eligibility end point](https://bs0mih.axshare.com/#id=n9piny)
+[Axure mockup - Eligibility end-point](https://bs0mih.axshare.com/#id=n9piny)
 
 <br>
 
