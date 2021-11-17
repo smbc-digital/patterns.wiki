@@ -47,7 +47,7 @@ Working progress
 
 This pattern has a rating of AA.
 
-Accessibility testing - testing the pattern and making it usable to as many people as possible.
+Accessibility testing - testing the pattern and making it accessible to people with disabilities and usable to as many people as possible.
 [Please see our accessibility statement.](https://www.stockport.gov.uk/accessibility-statement)
 
 
