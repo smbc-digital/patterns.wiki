@@ -101,7 +101,7 @@ To make it AAA, we need to:
 
 [Axure mock-up - Email success mobile](https://bs0mih.axshare.com/#id=dl6avb)
 
-[Axure mock-up - Email success page example](https://bs0mih.axshare.com/#id=aikw53)
+[Axure mock-up - Email success page](https://bs0mih.axshare.com/#id=aikw53)
 
 <br>
 
