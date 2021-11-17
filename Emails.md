@@ -36,7 +36,7 @@ Emails could include:
 
 ## Content rules
 
-**General content rules for Emails:** https://bs0mih.axshare.com/#id=dl6avb
+**General content rules for Emails:** [Axure mock-up - Email success mobile](https://bs0mih.axshare.com/#id=dl6avb)
 
 **Email subject line:**
 
