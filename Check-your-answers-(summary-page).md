@@ -19,19 +19,19 @@ Let users check their answers before submitting.
 
 ## How it works
 
-See the [GOV.UK Design System Check answers pattern](https://design-system.service.gov.uk/patterns/check-answers/) for how to use this pattern.
+See the [GOV.UK Design System - Help users to Check answers pattern](https://design-system.service.gov.uk/patterns/check-answers/) for how to use this pattern.
 
 Do not display the word (optional) next to optional questions that **have** been answered. Do not display optional questions that **have not** been answered. 
 
 See the [Check your answers (summary page) Miro board](https://miro.com/app/board/o9J_lt-2vQs=/) for further guidance on how to use it.
 
-See the [GOV.UK Design System Check answers pattern](https://design-system.service.gov.uk/patterns/check-answers/)
+See the [GOV.UK Design System - Help users to Check answers pattern](https://design-system.service.gov.uk/patterns/check-answers/)
 
 <br>
 
 ## Content rules
 
-See [Axure mock-up's](https://7oo4ob.axshare.com/#id=53f4ig)
+See [Axure - Check your answers mock-up's](https://7oo4ob.axshare.com/#id=53f4ig)
 <br>
 See [Miro board - Check your answers (summary page)](https://miro.com/app/board/o9J_lt-2vQs=/)
 
@@ -60,7 +60,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Check your answers (summary page)](https://7oo4ob.axshare.com/#id=53f4ig)
+[Axure - Check your answers mock-up's](https://7oo4ob.axshare.com/#id=53f4ig)
 <br>
 [Miro board - Check your answers (summary page)](https://miro.com/app/board/o9J_lt-2vQs=/)
 
@@ -69,7 +69,7 @@ To make it AAA, we need to:
 
 ## Research into this pattern
 For the development of this pattern, we looked closely at:
-[GOV.UK Design System Check answers pattern](https://design-system.service.gov.uk/patterns/check-answers/)
+[GOV.UK Design System - Help users to Check answers pattern](https://design-system.service.gov.uk/patterns/check-answers/)
 
 <br>
 
