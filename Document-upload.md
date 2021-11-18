@@ -47,9 +47,9 @@ When using mandatory in-form document upload, you should:
 * allow users to upload multiple files in one transaction
 * allow users to delete files
 
-[Miro - Mandatory in-from document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348828709305&cot=12)
+[Miro - In-from mandatory upload - mobile](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348828709305&cot=12)
 
-[Axure - Mandatory in-from document upload - DESKTOP](https://45q1vx.axshare.com/#id=jykxah&p=page_1-_mandatory_upload_js_disabled&g=1)
+[Axure - In-from mandatory upload - desktop](https://45q1vx.axshare.com/#id=jykxah&p=page_1-_mandatory_upload_js_disabled&g=1)
 
 
 ### Optional in-form document upload 
@@ -69,9 +69,9 @@ When using optional in-form document upload, you should:
 * allow users to upload multiple files in one transaction
 * allow users to delete files
 
-[Miro - Optional in-from document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348833421224&cot=12)
+[Miro - In-from optional upload - mobile](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348833421224&cot=12)
 
-[Axure - Optional in-from document upload - DESKTOP](https://45q1vx.axshare.com/#id=48m7c2&p=page_1-_optional_upload_js_disabled&g=1)
+[Axure - In-from optional upload - desktop](https://45q1vx.axshare.com/#id=48m7c2&p=page_1-_optional_upload_js_disabled&g=1)
 
 
 ### Multiple mandatory and optional in-form document upload
@@ -107,22 +107,22 @@ When using out of form document upload, you should:
 * allow users to upload multiple files in one transaction
 * allow users to delete files
 
-[Miro - Out of form document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348856421057&cot=12)
+[Miro - Mandatory, out of form document upload - mobile](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348856421057&cot=12)
 
-[Axure - Out of form document upload - DESKTOP](https://45q1vx.axshare.com/#id=3zfqnh)
+[Axure - Out of form success page with document upload - desktop](https://45q1vx.axshare.com/#id=3zfqnh)
 
 
 ## Button component override
 
 Button spacing/overrides for when both the ‘Upload file(s)’ and ‘Submit/Continue’ button is needed on the same page. On both mobile and desktop for Java Scrip disabled document uploads, the secondary 'upload file(s)' button should be placed **ABOVE** the primary 'Submit' or ‘Continue’ button. **This is an override from the GOV.UK button component**. GOV.UK put secondary and mandatory buttons next to each other(side by side) rather than below each other (apart from mobile as they have to go below each other due to screen width). GOV.UK always put the primary button **before** the secondary. 
 
-When **Java Script is disabled** two buttons are needed for the user to be able to upload and submit documents. When there is a secondary ‘upload file(s)’ button and a ‘Submit/Continue’ button, the secondary button goes **first** as its closer to the choose file component, then the primary 'Submit/Continue' button would go below. We don’t want the user to make the mistake of submitting their form instead of uploading their documents due to the buttons being too close together. 
+When **Java Script is disabled** two buttons are needed for the user to be able to upload and submit documents. When there is a secondary ‘upload file(s)’ button and a ‘Submit/Continue’ button, the secondary button goes **first** as it's closer to the choose file component, then the primary 'Submit/Continue' button would go below. We don’t want the user to make the mistake of submitting their form instead of uploading their documents due to the buttons being too close together. 
 
-On **desktop**, the secondary ‘Upload file(s)’ button would go under the ‘Choose file’ component. The primary ’Submit’ or ‘Continue’ button would then go below the secondary button . 
+On **desktop**, the secondary ‘Upload file(s)’ button would go under the ‘Choose file’ component. The primary ’Submit’ or ‘Continue’ button would then go below the secondary button. 
 
-[Axure - Desktop button example](https://45q1vx.axshare.com/#id=7gsihx)
+[Axure - button example - desktop](https://45q1vx.axshare.com/#id=7gsihx)
 
-[Axure - Mobile button example](https://45q1vx.axshare.com/#id=yrhvod)
+[Axure - button example - mobile](https://45q1vx.axshare.com/#id=yrhvod)
 
 
 ## How it works - Java Script enabled
@@ -130,38 +130,38 @@ On **desktop**, the secondary ‘Upload file(s)’ button would go under the ‘
 
 ### Mandatory in-form document upload 
 
-Still in development/in the backlog
+**Note: Still in development/in the backlog**
 
-[Axure - Mandatory document upload - MOBILE](https://45q1vx.axshare.com/#id=o0wzuy)
+[Axure - Mandatory document upload - upload files and submit - mobile](https://45q1vx.axshare.com/#id=o0wzuy)
  
-[Axure - Mandatory document upload - DESKTOP](https://45q1vx.axshare.com/#id=342mr3)
+[Axure - Mandatory document upload - upload files and submit - desktop](https://45q1vx.axshare.com/#id=342mr3)
 
 
 ### Optional in-form document upload 
 
-Still in development/in the backlog
+**Note: Still in development/in the backlog**
 
-[Axure - Optional document upload - DESKTOP](https://45q1vx.axshare.com/#id=342mr3)
+[Axure - Optional document upload - upload files and submit - desktop](https://45q1vx.axshare.com/#id=342mr3)
 
-[Axure - Optional document upload - MOBILE](https://45q1vx.axshare.com/#id=o0wzuy)
+[Axure - Optional document upload - upload files and submit - mobile](https://45q1vx.axshare.com/#id=o0wzuy)
  
 
 
 ### Multiple mandatory and optional in-form document upload
 
-Still in development/in the backlog
+**Note: Still in development/in the backlog**
 
-[Axure - Mandatory multiple and optional document upload - MOBILE](https://45q1vx.axshare.com/#id=khi0fy)
+[Axure - Multiple mandatory and optional document upload - mobile](https://45q1vx.axshare.com/#id=khi0fy)
 
 
 
 ### Out of form document upload
 
-Still in development/in the backlog
+**Note: Still in development/in the backlog**
 
-[Axure - Out of form document upload - DESKTOP](https://45q1vx.axshare.com/#id=3c8uk5)
+[Axure - Out of form - upload files and submit - desktop](https://45q1vx.axshare.com/#id=3c8uk5)
 
-[Axure - Out of form document upload - MOBILE](https://45q1vx.axshare.com/#id=5eirv9)
+[Axure - Out of form - upload files and submit - mobile](https://45q1vx.axshare.com/#id=5eirv9)
 
 <br>
 
@@ -169,18 +169,18 @@ Still in development/in the backlog
 
 Standard success page **after** documents have been successfully uploaded: 
 
-* [Axure - MOBILE](https://45q1vx.axshare.com/#id=ccmydq)
-* [Axure - DESKTOP](https://45q1vx.axshare.com/#id=ad8w4l)
+* [Axure - Success page - mobile](https://45q1vx.axshare.com/#id=ccmydq)
+* [Axure - Success page - desktop](https://45q1vx.axshare.com/#id=ad8w4l)
 
 Out of form success page and email used **before document upload**:
 
-* [Axure - MOBILE](https://45q1vx.axshare.com/#id=f64sdm)
-* [Axure - DESKTOP](https://45q1vx.axshare.com/#id=7aco0u)
+* [Axure - Success page with document upload button - mobile](https://45q1vx.axshare.com/#id=f64sdm)
+* [Axure - Success page with document upload - desktop](https://45q1vx.axshare.com/#id=7aco0u)
 <br>
 
 ## Content rules
 
-See [Axure mock-up's](https://45q1vx.axshare.com/#id=342mr3) and [Miro](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12) for content rules
+For content rules, see [Axure mock-up's - Document upload](https://45q1vx.axshare.com/#id=342mr3) and [Miro - Document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12)
 
 <br>
 
@@ -194,7 +194,7 @@ Working progress
 
 Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
  
-For styling follow [GOV.UK](https://design-system.service.gov.uk/components/error-message/)<br>
+For styling follow [GOV.UK Design System - Error message](https://design-system.service.gov.uk/components/error-message/)<br>
 | Label              | Error state                | Validation messages                         |For example           |
 | ------------------- | --------------------------  | ------------------------------------------------- | ------------------------- |
 | Choose file| If a file hasn't been uploaded in a mandatory upload and the uses presses submit/continue/upload file(s) | You must upload a file|   |
@@ -205,14 +205,13 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
                      
 <br>
 
-Error Messages-[Miro mock-ups](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12)<br>
+For error messages, visit: [Miro Error messages (mock-ups)](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12)<br>
 
 ## Accessibility statement
 
 This pattern has a rating of AA.
 
-Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
-[Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
+[Please see our accessibility statement.](https://www.stockport.gov.uk/accessibility-statement)
 
 
 ### Improvements
@@ -228,14 +227,14 @@ To make it AAA, we need to:
 
 For the development of this pattern, we looked closely at:<br>
 
-[GOV.UK](https://design-system.service.gov.uk/components/file-upload/)<br>
-[MOJ.GOV.UK](https://moj-design-system.herokuapp.com)
+[GOV.UK Design System - File upload](https://design-system.service.gov.uk/components/file-upload/)<br>
+[Ministry of Justice - Pattern Library](https://design-patterns.service.justice.gov.uk)
 
 <br>
 
 ## Discuss this pattern
 
-From a user test - I try to upload the same file name again, it doesn't let me & just removes it from the box which remains empty. And there is no error message displayed, so it took me a while to figure out why it wasn't letting me upload this file.
+From a user test - 'I try to upload the same file name again, it doesn't let me & just removes it from the box which remains empty. And there is no error message displayed, so it took me a while to figure out why it wasn't letting me upload this file'.
 
 
 <br>
