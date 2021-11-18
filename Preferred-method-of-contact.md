@@ -79,7 +79,7 @@ For further details and guidance, visit: [GOV.UK Design System - Ask users for E
 
 Working progress - further research is needed for this pattern.
 
-See **GOV.UK Design System** for the status of using 'Conditionally revealing a related question' for radio buttons and checkboxes (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**) on:
+See **GOV.UK Design System** for the status of using 'Conditionally revealing a related question' for radio buttons and checkboxes (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**) using the following links:
 
 [GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
 <br>
@@ -87,7 +87,7 @@ See **GOV.UK Design System** for the status of using 'Conditionally revealing a 
 
 There are some **known accessibility issues** that GOV.UK discuss in the ['An update on the accessibility of conditionally revealed questions' blog](https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/).
 
-However, use the current guidance on the **radio** and **checkbox** components pages from the links below for how to use them with 'Conditionally revealing a related question' (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**) on: 
+However, use the current guidance on the **radio** and **checkbox** components pages from the links below for how to use them with 'Conditionally revealing a related question' (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**) using the following links: 
 
 [GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
 <br>
@@ -120,7 +120,7 @@ This pattern has a rating of ##.
 
 There are some **known accessibility issues** that GOV.UK discuss in the ['An update on the accessibility of conditionally revealed questions' blog](https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/).
 
-However, use the current guidance on the **radio** and **checkbox** components pages from the links below for how to use them with 'Conditionally revealing a related question' (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**). 
+However, use the current guidance on the **radio** and **checkbox** components pages from the links below for how to use them with 'Conditionally revealing a related question' (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**) using the following links: 
 
 [GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
 <br>
