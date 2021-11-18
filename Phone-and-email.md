@@ -32,7 +32,7 @@ When collecting a user’s phone number, you should:
 
 Use the autocomplete attribute when asking for a phone number. 
 
-Follow the guidance on GOV.UK Design System - Ask users for Telephone numbers and scroll to the section titled: 'Use the autocomplete attribute' for information on using the autocomplete attribute on telephone numbers.
+Follow the guidance on [GOV.UK Design System - Ask users for Telephone numbers](https://design-system.service.gov.uk/patterns/telephone-numbers/) and scroll to the section titled: 'Use the autocomplete attribute' for information on using the autocomplete attribute on telephone numbers.
 
 If you are asking users to enter their phone number, set the autocomplete attribute on all fields using: 
 
