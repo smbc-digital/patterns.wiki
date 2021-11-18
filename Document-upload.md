@@ -175,7 +175,7 @@ Standard success page **after** documents have been successfully uploaded:
 Out of form success page and email used **before document upload**:
 
 * [Axure - Success page with document upload button - mobile](https://45q1vx.axshare.com/#id=f64sdm)
-* [Axure - Success page with document upload - desktop](https://45q1vx.axshare.com/#id=7aco0u)
+* [Axure - Success page with document upload button - desktop](https://45q1vx.axshare.com/#id=7aco0u)
 <br>
 
 ## Content rules
