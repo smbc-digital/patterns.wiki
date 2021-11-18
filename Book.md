@@ -80,7 +80,7 @@ When JavaScript is turned off, you should:
 
 [Axure mock-up - Time selection - JavaScript disabled](https://l3h8xr.axshare.com/#id=04qyz3)
 
-[Calendar component - JavaScript disabled](https://github.com/smbc-digital/stockportgov-design-system/wiki/Accessibility#javascript-not-enabled-in-a-browser)
+[JavaScript not enabled in a browser](https://github.com/smbc-digital/stockportgov-design-system/wiki/Accessibility#javascript-not-enabled-in-a-browser)
 
 
 
