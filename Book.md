@@ -20,7 +20,7 @@ This pattern helps users to book an appointment/trip/test by using a calendar co
 
 ## How it works
 
-The ‘Book’ pattern consists of a calendar component and a time picker if needed, followed by an optional ‘check your booking’ page. The ‘select a date’ page will contain a monthly calendar, with the first available date pre-selected. Unavailable dates will be disabled. When a date is selected, the user will be able to check the booking which will lead to a success page. When the booking is made the user will receive a confirmation e-mail. 
+The ‘Book’ pattern consists of a calendar component and a time picker if needed, followed by an optional ‘check your booking’ page. The ‘select a date’ page will contain a monthly calendar, with the first available date pre-selected. Unavailable dates will be disabled. When a date is selected, the user will be able to check the booking which will lead to a success page. When the booking is made the user will receive a confirmation email. 
 
 If the service requires the user to select a date and time, the time picker component will be placed below the calendar component. 
 
@@ -44,7 +44,7 @@ When using the calendar component, you should:
 
 * use chevrons to allow the user to navigate between different months
 
-* if there are no available appointments direct the user to an [end point](https://l3h8xr.axshare.com/#id=a8pr4d)
+* if there are no available appointments direct the user to a ['no available appointments' end-point](https://l3h8xr.axshare.com/#id=a8pr4d)
 
 * when there’s a month with no available appointments the month will still be shown.
 
@@ -63,7 +63,7 @@ When using the time selection component, you should:
 
 * use Warning text when there are no Afternoon times available. Warning text: “There are no available afternoon #### on this date, please select a morning time slot or a different date”
 
-[Time selection - warning text](https://l3h8xr.axshare.com/#id=4b1o5t)
+[Axure mock-up - Time selection - warning text](https://l3h8xr.axshare.com/#id=4b1o5t)
 
 <br>
 
@@ -114,7 +114,7 @@ Working progress
 
 ### JavaScript enabled
 
-When the user has JavaScript enabled error messages will not be needed. Instead the ‘continue/submit’ button will be disabled. 
+When the user has JavaScript enabled error messages will not be needed. Instead, the ‘continue/submit’ button will be disabled. 
 
 The disabled button will not enable until a user has:
 
@@ -149,7 +149,7 @@ When the user has selected a date but not a time and presses ‘continue’ the 
 
 Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
 
-For styling follow GOV.UK
+For error message styling follow [GOV.UK Design System - Error message](https://design-system.service.gov.uk/components/error-message/)
 
 <br>
 
@@ -157,8 +157,7 @@ For styling follow GOV.UK
 
 This pattern has a rating of AA.
 
-Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
-[Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
+[Please see our accessibility statement.](https://www.stockport.gov.uk/accessibility-statement)
 
 
 ### Improvements
@@ -171,8 +170,7 @@ To make it AAA, we need to:
 
 For the development of this pattern, we looked closely at:
 
-* GOV.UK
-* GOV.UK DVLA booking calendar
+* [GOV.UK Design System](https://design-system.service.gov.uk)
 * https://www.specsavers.co.uk
 
 
