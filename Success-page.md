@@ -20,16 +20,16 @@ This pattern informs the user of a successful process; it is to reassure users t
 
 The content is either generic or could change depending on the logic of the questions the user has answered throughout the form.
 
-Success page must include:
+**Success page must include:**
  
 * the panel component which contains a H1
 * H1 stating the success of the action
-* what happens next - with contact information, if it exists and helps meet a user need
-* ‘go to the homepage’ as ether a primary or a link depending on the context
+* 'What happens next' - with contact information, if it exists and helps meet a user need
+* ‘Go to the homepage’ as either a primary button or a link depending on the context
 * **NO breadcrumbs** - see [Success page Axure mock-up](https://bs0mih.axshare.com/#id=jz4u4x&p=success_page__mobile_) for the the reason behind this decision. The use of **links** and **buttons** (primary and/or secondary) can be used to navigate/signpost users to other relevant content after they've completed their transaction.
-* A-Z search cannot appear on Success pages as Formbuilder doesn’t have this function
+* A-Z search cannot appear on Success pages as Formbuilder doesn’t have this functionality
 
-Success pages could include: 
+**Success pages could include:** 
 
 * a leading paragraph in the panel component
 * a reference number in the panel component if the service requires it
