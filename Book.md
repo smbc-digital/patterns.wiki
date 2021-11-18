@@ -63,7 +63,7 @@ When using the time selection component, you should:
 
 * use Warning text when there are no Afternoon times available. Warning text: “There are no available afternoon #### on this date, please select a morning time slot or a different date”
 
-[Axure mock-up - Time selection - warning text](https://l3h8xr.axshare.com/#id=4b1o5t)
+[Axure mock-up - Time availability - warning text](https://l3h8xr.axshare.com/#id=4b1o5t)
 
 <br>
 
