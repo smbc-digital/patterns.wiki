@@ -21,6 +21,8 @@ Use this pattern when the service requires a phone number or email address.
 
 If you are asking users for both details, then they should be presented on the same page, if a service is only collecting one of the two, then it should be displayed on its own page.
 
+Only collect contact details if the service needs them and can't be provided without them - make sure that the service understands that not everyone has or can use a phone or email. 
+
 ### Phone number
 
 When collecting a user’s phone number, you should:
