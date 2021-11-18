@@ -180,7 +180,7 @@ Out of form success page and email used **before document upload**:
 
 ## Content rules
 
-For content rules, see [Axure mock-up's - Document upload](https://45q1vx.axshare.com/#id=342mr3) and [Miro - Document upload](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12)
+For content rules, see [Axure mock-up's - Document upload](https://45q1vx.axshare.com/#id=342mr3) and [Miro - Document upload](https://miro.com/app/board/o9J_kpA4kkU=/)
 
 <br>
 
@@ -234,7 +234,7 @@ For the development of this pattern, we looked closely at:<br>
 
 ## Discuss this pattern
 
-From a user test - 'I try to upload the same file name again, it doesn't let me & just removes it from the box which remains empty. And there is no error message displayed, so it took me a while to figure out why it wasn't letting me upload this file'.
+From a user test - 'I try to upload the same file name again, it doesn't let me and just removes it from the box which remains empty. And there is no error message displayed, so it took me a while to figure out why it wasn't letting me upload this file'.
 
 
 <br>
