@@ -124,7 +124,7 @@ and/or
 
 * selected a time
 
-[Axure mock-up - Error message - JavaScript enabled](https://l3h8xr.axshare.com/#id=a4bo8z)
+[Axure mock-up - Error messages - JavaScript enabled](https://l3h8xr.axshare.com/#id=a4bo8z)
 
 <br>
 
@@ -136,15 +136,15 @@ When the user has JavaScript disabled error messages are needed as the disabled 
 
 Though unlikely, it is possible for a user to see the error message ‘You must select a date and time’. Users should not be able to deselect a date; therefore, a date should always be selected. However, if the user finds a way around this an error message is needed if the user tries to continue without selecting a date or time.
 
-[Axure mock-up - Error message - select a date and time](https://l3h8xr.axshare.com/#id=d3q4y2)
+[Axure mock-up - Error messages - select a date and time](https://l3h8xr.axshare.com/#id=d3q4y2)
 
-[Axure mock-up - Error message - select a date](https://l3h8xr.axshare.com/#id=t2wx3s)
+[Axure mock-up - Error messages - select a date](https://l3h8xr.axshare.com/#id=t2wx3s)
 
 **Select a time**
 
 When the user has selected a date but not a time and presses ‘continue’ the error message ‘You must select a time’ appears.
 
-[Axure mock-up - Error message - select a time](https://l3h8xr.axshare.com/#id=thw7es)
+[Axure mock-up - Error messages - select a time](https://l3h8xr.axshare.com/#id=thw7es)
 
 
 Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
