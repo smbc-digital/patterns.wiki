@@ -44,7 +44,7 @@ When using the calendar component, you should:
 
 * use chevrons to allow the user to navigate between different months
 
-* if there are no available appointments direct the user to a ['no available appointments' end-point](https://l3h8xr.axshare.com/#id=a8pr4d)
+* if there are no available appointments, direct the user to a ['no available appointments' end-point](https://l3h8xr.axshare.com/#id=a8pr4d)
 
 * when there’s a month with no available appointments the month will still be shown.
 
