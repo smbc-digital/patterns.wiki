@@ -205,7 +205,7 @@ For styling follow [GOV.UK Design System - Error message](https://design-system.
                      
 <br>
 
-For error messages, visit: [Miro Error messages (mock-ups)](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12)<br>
+For error messages, visit: [Miro - Error messages (mock-ups)](https://miro.com/app/board/o9J_kpA4kkU=/?moveToWidget=3074457348999317071&cot=12)<br>
 
 ## Accessibility statement
 
