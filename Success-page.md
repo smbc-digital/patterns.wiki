@@ -38,7 +38,7 @@ The content is either generic or could change depending on the logic of the 
 
 ## Content rules
 
-Always follow the correct heading structure when it's appropriate. If it's not appropriate to say 'Thanks for...' (eg insurance claims) do not say it. Therefore in this situation the heading structure would be: 
+Always follow the correct heading structure when it's appropriate. If it's not appropriate to say 'Thanks for...' then do not say it. Therefore in this situation, the heading structure would be: 
 <br>
 * We've received....
 * Your reference number is ....
