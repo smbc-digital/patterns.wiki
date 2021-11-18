@@ -153,6 +153,8 @@ To make it AAA, we need to:
 
 For the development of this pattern, we looked closely at:<br>
 [GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/) - Scroll halfway down the page to the section titled: **'Conditionally revealing a related question'**<br>
+[GOV.UK Design System - Ask users for Telephone numbers](https://design-system.service.gov.uk/patterns/telephone-numbers/)<br>
+[GOV.UK Design System - Ask users for Email addresses](https://design-system.service.gov.uk/patterns/email-addresses/)<br>
 
 <br>
 
