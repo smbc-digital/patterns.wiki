@@ -96,6 +96,8 @@ Reassure users that they have completed a transaction and help them understand w
 * Breadcrumbs 
 * A – Z
 
+Visit the ['Pay' Success page in Axure](https://dsg6jw.axshare.com/#id=najx55) for further information.
+
 <br>
 
 ## Success page content
