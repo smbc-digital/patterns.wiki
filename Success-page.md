@@ -46,21 +46,21 @@ Always follow the correct heading structure when it's appropriate. If it's not a
 
 **General content rules for Success pages:** [Axure - Success page](https://bs0mih.axshare.com/#id=jz4u4x) 
 
-**Content rules for Payments - see:**
+**Success page content rules for Payments - see:**
 
 * [Axure - Pay pattern](https://dsg6jw.axshare.com/#id=najx55) 
 
 * [GitHub patterns - Pay pattern](https://github.com/smbc-digital/Patterns/wiki/Pay)  
 
-**Content rules for Document Upload - see:**
+**Success page content rules for Document upload - see:**
 
-Document Upload Axure pattern: 
+Document upload Axure pattern: 
 
-* [Out of form document upload](https://45q1vx.axshare.com/#id=f64sdm) 
+* [Out of form success page with document upload](https://45q1vx.axshare.com/#id=f64sdm) 
 
-* [Standard success page Document upload](https://45q1vx.axshare.com/#id=ccmydq)
+* [Success page document upload](https://45q1vx.axshare.com/#id=ccmydq)
 
-* [GitHub patterns - Document Upload](https://github.com/smbc-digital/patterns/wiki/Document-upload)
+* [GitHub patterns - Document upload](https://github.com/smbc-digital/patterns/wiki/Document-upload)
 
 <br>
 
@@ -87,9 +87,9 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - success page desktop view](https://bs0mih.axshare.com/#id=iyferl)
+[Axure mock-up - success page desktop](https://bs0mih.axshare.com/#id=iyferl)
 
-[Axure mockup - success page mobile view](https://bs0mih.axshare.com/#id=jz4u4x)
+[Axure mock-up - success page mobile](https://bs0mih.axshare.com/#id=jz4u4x)
 
 <br>
 
