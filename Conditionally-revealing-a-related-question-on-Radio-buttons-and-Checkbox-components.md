@@ -21,7 +21,7 @@ use it to ask the user a related question when they select a particular **checkb
 
 Use when you need to ask the user a related question when they select a particular **checkbox** or **radio button**. They will then only see the question that is relevant to them.
 
-See **GOV.UK Design System** for **guidance on how to use** 'Conditionally revealing a related question' for **radio buttons** and **checkboxes** (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**):
+See **GOV.UK Design System** for **guidance on how to use** 'Conditionally revealing a related question' for **radio buttons** and **checkboxes** (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**) using the following links:
 
 [GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
 <br>
@@ -31,7 +31,7 @@ See **GOV.UK Design System** for **guidance on how to use** 'Conditionally revea
 
 ## Status
 
-Working progress - See **GOV.UK Design System** for the status of using 'Conditionally revealing a related question' for radio buttons and checkboxes (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**):
+Working progress - See **GOV.UK Design System** for the status of using 'Conditionally revealing a related question' for radio buttons and checkboxes (scroll to halfway down the page to the section titled **'Conditionally revealing a related question'**) using the following links:
 
 [GOV.UK Design System radios component](https://design-system.service.gov.uk/components/radios/)
 <br>
