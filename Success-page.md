@@ -52,13 +52,11 @@ Always follow the correct heading structure when it's appropriate. If it's not a
 
 * [GitHub patterns - Pay pattern](https://github.com/smbc-digital/Patterns/wiki/Pay)  
 
-**Success page content rules for Document upload - see:**
+**Success page content rules for Document upload - see:** 
 
-Document upload Axure pattern: 
+* [Axure - Out of form success page with document upload](https://45q1vx.axshare.com/#id=f64sdm) 
 
-* [Out of form success page with document upload](https://45q1vx.axshare.com/#id=f64sdm) 
-
-* [Success page document upload](https://45q1vx.axshare.com/#id=ccmydq)
+* [Axure - Success page document upload](https://45q1vx.axshare.com/#id=ccmydq)
 
 * [GitHub patterns - Document upload](https://github.com/smbc-digital/patterns/wiki/Document-upload)
 
