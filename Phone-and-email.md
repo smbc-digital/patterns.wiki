@@ -30,17 +30,21 @@ When collecting a user’s phone number, you should:
 
 #### Use the autocomplete attribute on phone numbers 
 
-Use the autocomplete attribute when asking for a phone number. This lets browsers autofill the information on a user’s behalf if they’ve entered it previously. 
+Use the autocomplete attribute when asking for a phone number. 
+
+Follow the guidance on GOV.UK Design System - Ask users for Telephone numbers and scroll to the section titled: 'Use the autocomplete attribute' for information on using the autocomplete attribute on telephone numbers.
 
 If you are asking users to enter their phone number, set the autocomplete attribute on all fields using: 
 
-for fields labelled ‘phone number’ 
+for fields labeled ‘phone number’ 
+
+For further details and guidance, visit: [GOV.UK Design System - Ask users for Telephone numbers](https://design-system.service.gov.uk/patterns/telephone-numbers/)
 
 <br>
 
 ### Email
 
-Follow the guidance on the [GOV.UK Design System Email addresses Patterns page](https://design-system.service.gov.uk/patterns/email-addresses/) when asking users for their email address. The guidance includes information about making it clear why you’re asking for an email address and what the email address will be used for and telling users why you need the email address.
+Follow the guidance on the [GOV.UK Design System Email addresses Patterns page](https://design-system.service.gov.uk/patterns/email-addresses/) when asking users for their email address. The guidance includes information about making it clear **why you’re asking for an email address**, **what the email address will be used for** and **telling users why you need the email address.**
 
 When asking users for their email address, you must: 
 
@@ -48,16 +52,18 @@ When asking users for their email address, you must:
 
 #### Use the autocomplete attribute on emails  
 
-Use the autocomplete attribute when asking for an email address This lets browsers autofill the information on a user’s behalf if they’ve entered it previously. 
+Use the autocomplete attribute when asking for an email address to allow browsers to autofill the email address if they’ve entered it previously. 
 
 If you are asking users to enter their email address, set the  autocomplete attribute on all fields using: 
 
-for fields labelled ‘email address’ 
+for fields labeled ‘email address’ 
 
 
 #### Do not spellcheck user’s email addresses 
 
 Make sure the user’s email addresses will not be spellchecked, set the spellcheck attribute to false. 
+
+For further details and guidance, visit: [GOV.UK Design System - Ask users for Email addresses](https://design-system.service.gov.uk/patterns/email-addresses/)
 
 <br>
 
