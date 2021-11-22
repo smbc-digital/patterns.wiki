@@ -32,8 +32,7 @@ Working progress
 
 This pattern has a rating of AA.
 
-Accessibility testing is the process of testing the pattern for ease of use with specific disabilities.
-[Please see our accessibility guidelines.](https://www.stockport.gov.uk/accessibility-statement)
+[Please see our accessibility statement.](https://www.stockport.gov.uk/accessibility-statement)
 
 
 ### Improvements
@@ -44,9 +43,9 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Add another](https://5yu46a.axshare.com/#id=5vmuto)
+[Axure mockup - Add another: Method 1 - small group of information](https://5yu46a.axshare.com/#id=5vmuto)
 <br>
-[Axure mockup - Add another method 2 - large data set](https://5yu46a.axshare.com/#id=g0oy35)
+[Axure mockup - Add another: Method 2 - large group of information](https://5yu46a.axshare.com/#id=g0oy35)
 
 <br>
 
