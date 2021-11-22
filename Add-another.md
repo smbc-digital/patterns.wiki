@@ -12,7 +12,7 @@
 
 
 ## User needs
-Use this pattern when users need to enter multiple sets of peoples' information multiple times.
+Use this pattern when users need to enter a group of information per person multiple times for multiple people.
 
 <br>
 
