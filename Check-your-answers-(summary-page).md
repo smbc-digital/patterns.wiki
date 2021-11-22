@@ -27,6 +27,8 @@ See the [Check your answers (summary page) Miro board](https://miro.com/app/boar
 
 See the [GOV.UK Design System - Help users to Check answers pattern](https://design-system.service.gov.uk/patterns/check-answers/)
 
+See [Axure - Check your answers mock-up's](https://7oo4ob.axshare.com/#id=53f4ig)
+
 <br>
 
 ## Content rules
