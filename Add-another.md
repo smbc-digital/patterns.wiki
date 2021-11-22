@@ -12,13 +12,21 @@
 
 
 ## User needs
-Use this pattern whenever you need to let users enter alternative information multiple times.
+Use this pattern when users need to enter multiple sets of peoples' information multiple times.
 
 <br>
 
 ## How it works
 
-The add another pattern accumulates the same components to display them on one page; this is so the user can see, review, edit and remove all of the added information. 
+The add another pattern allows for the same components to displayed per person; this is so the user can see, review, edit and remove all of the added information as needed. 
+
+The add another pattern can either be used to collect a **small group of information per person** (method 1) or a **large group of information per person** (method 2).
+
+For further information and guidance for using the add another pattern and which method to use, visit the following links:
+
+[Axure mockup - Add another: Method 1 - small group of information](https://5yu46a.axshare.com/#id=5vmuto)
+<br>
+[Axure mockup - Add another: Method 2 - large group of information](https://5yu46a.axshare.com/#id=g0oy35)
 
 <br>
 
