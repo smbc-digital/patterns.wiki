@@ -43,7 +43,7 @@ If the service only needs **one** method to contact them on, then this method av
 
 Use this method if the service needs **one** preferred method to contact them on, but they could still accept an **optional method as well**, for a particular reason. 
 
-**Example:** If the service will provide an **email confirmation** if the user provides their email address as well. The user can then decide to enter their email address **as well as** their preferred method of phone (as email address would be optional) if they want to receive the email confirmation. Remember to provide information to be transparent with the user and explain what the service will do with their contact details **as well as** the optional contact details if the user provides these as well as their preferred method.
+**Example:** If the service will provide an **email confirmation** if the user provides their email address as well. The user can then decide to enter their email address **as well as** their preferred method of phone (as email address would be optional) if they want to receive the email confirmation. Remember to provide information to be transparent with the user and explain what the service will do with their contact details **as well as** the optional contact details if the user provides this **as well as** their preferred method.
 
 [Axure mockup - Preferred method of contact - with an optional method](https://5yu46a.axshare.com/#id=f72yyu)
 
