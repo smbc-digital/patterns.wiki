@@ -40,8 +40,6 @@ If the service only needs **one** method to contact them on, then this method av
 
 [Axure mockup - Preferred method of contact - conditionally revealing a related question](https://5yu46a.axshare.com/#id=n0dosa)
 
-<br>
-
 **Remember:** Only collect contact details if the service **needs them** and **can't be provided without them**, make sure that the service understands that not everyone has or can use a phone or email. Give users the choice for how they can be contacted.
 
 ### 2. Preferred method of contact - with an optional method 
@@ -51,6 +49,8 @@ Use this method if the service needs **one** preferred method to contact them on
 **Example:** If the service will provide an **email confirmation** if the user provides their email address as well. The user can then decide to enter their email address **as well as** their preferred method of phone (as email address would be optional) if they want to receive the email confirmation. Remember to provide information to be transparent with the user and **explain** what the service will do with the optional contact details if the user provides these **as well as** their preferred method.
 
 [Axure mockup - Preferred method of contact - with an optional method]()
+
+**Remember:** Only collect contact details if the service **needs them** and **can't be provided without them**, make sure that the service understands that not everyone has or can use a phone or email. Give users the choice for how they can be contacted.
 
 ### Phone number
 
