@@ -22,15 +22,27 @@ If you are asking users to select their preferred method of contact, then the fi
 <br>
 
 **Inset text** can be added to the radio button page to tell the user why we are collecting their contact details, such as: 
-‘We may need to get in touch with you about your [report]’ 
+‘We may need to get in touch with you about your [report]’ or 'We'll use your details to contact you about the [referral]'.
+
+Provide information to be transparent with the user about what you are going to do with their details and explain what the service will do with their contact details.
 
 <br>
 
-Conditionally revealing a related question will reveal the text input for either a **phone number** or **email address**, depending on which radio button the user selected. 
+You can display preferred method of contact in two ways, depending on the user need:
+
+1. You can use **conditionally revealing a related question** to reveal the text input for either a **phone number** or **email address**, depending on which radio button the user selected. 
+
+Use this method for if you're asking users to select **one method** for how they would prefer to be contacted. Either option would then be mandatory to provide, depending on which option the user selects. It then becomes mandatory to provide the contact method of their choice. 
+
+If the service only needs **one** method to contact them on, then this method avoids collecting unnecessary information - as there are no optional choices. If you give the user an optional choice as well, and they enter an optional contact method **as well as** their preferred choice, then you could potentially be collecting unnecessary contact details that will not be used by the service. Always check with the service for what contact details are needed.
 
 <br>
 
-Only collect contact details if the service needs them and can't be provided without them, make sure that the service understands that not everyone has or can use a phone or email. Give users the choice for how they can be contacted.
+Remember: Only collect contact details if the service **needs them** and **can't be provided without them**, make sure that the service understands that not everyone has or can use a phone or email. Give users the choice for how they can be contacted.
+
+2. Use this method if the service needs **one** preferred method to contact them on, but they could still accept an **optional alternative as well**, for a particular reason. For example, if the service will provide an **email confirmation** if the user provides their email address as well. 
+
+The user can then decide to enter their email address as well as their preferred method of phone (as email address would be optional) if they want to receive the email confirmation. Remember to provide information to be transparent with the user and **explain ** what the service will do with the optional contact details if the user provides these **as well as** their preferred method.
 
 ### Phone number
 
