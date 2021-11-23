@@ -26,8 +26,6 @@ If you are asking users to select their preferred method of contact, then the fi
 
 Provide information to be transparent with the user about what you are going to do with their details and explain what the service will do with their contact details.
 
-<br>
-
 You can display preferred method of contact in two ways, depending on the user need:
 
 ### 1. Preferred method of contact - conditionally revealing a related question
