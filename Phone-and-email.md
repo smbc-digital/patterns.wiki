@@ -19,9 +19,9 @@ Use this pattern when the service requires a phone number or email address.
 
 ## How it works
 
-If you are asking users for both details, then phone and email should be presented on the same page. If a service is only collecting one of the two, then the phone or email component should be displayed on its own page. Discuss with the service which of these options would be **mandatory** and which would be **optional.**
+If you are asking users for both details, then the phone and email components should be presented on the same page. Discuss with the service which of these options would be **mandatory** and which would be **optional.**
 
-Only collect contact details if the service needs them and can't be provided without them - make sure that the service understands that not everyone has or can use a phone or email. 
+Only collect contact details if the service needs them and **can't be provided without them** - make sure that the service understands that not everyone has or can use a phone or email. 
 
 If you are giving the user the option of **how** they would **prefer** to be contacted by the service, then visit the [preferred method of contact pattern in GitHub patterns](https://github.com/smbc-digital/patterns/wiki/Preferred-method-of-contact).
 
