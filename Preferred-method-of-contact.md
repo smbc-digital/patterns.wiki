@@ -30,7 +30,7 @@ Provide information to be transparent with the user about what you are going to 
 
 You can display preferred method of contact in two ways, depending on the user need:
 
-#1. Preferred method of contact - conditionally revealing a related question
+### 1. Preferred method of contact - conditionally revealing a related question
 
 You can use **conditionally revealing a related question** to reveal the text input for either a **phone number** or **email address**, depending on which radio button the user selected. 
 
@@ -44,7 +44,7 @@ If the service only needs **one** method to contact them on, then this method av
 
 **Remember:** Only collect contact details if the service **needs them** and **can't be provided without them**, make sure that the service understands that not everyone has or can use a phone or email. Give users the choice for how they can be contacted.
 
-# 2. Preferred method of contact - with an optional method 
+### 2. Preferred method of contact - with an optional method 
 
 Use this method if the service needs **one** preferred method to contact them on, but they could still accept an **optional method as well**, for a particular reason. 
 
