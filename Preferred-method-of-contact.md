@@ -35,6 +35,8 @@ Use this method for if you're asking users to select **one method** for how they
 
 If the service only needs **one** method to contact them on, then this method avoids collecting unnecessary information - as there are no optional choices. If you give the user an optional choice as well, and they enter an optional contact method **as well as** their preferred choice, then you could potentially be collecting unnecessary contact details that will not be used by the service. Always check with the service for what contact details are needed.
 
+Remember to provide information to be transparent with the user and explain what the service will do with the contact details.
+
 [Axure mockup - Preferred method of contact - conditionally revealing a related question](https://5yu46a.axshare.com/#id=n0dosa)
 
 **Remember:** Only collect contact details if the service **needs them** and **can't be provided without them**, make sure that the service understands that not everyone has or can use a phone or email. Give users the choice for how they can be contacted by the service.
