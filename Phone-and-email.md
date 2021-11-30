@@ -13,7 +13,7 @@
 
 
 ## User needs
-Use this pattern when the service requires a phone number or email address.
+Use this pattern when the service requires a **phone number** or an **email address**.
 
 <br>
 
