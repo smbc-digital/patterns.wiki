@@ -18,7 +18,7 @@ Use this pattern when users need to enter a group of information per person for 
 
 ## How it works
 
-The add another pattern allows for the same components to displayed per person; this is so the user can see, review, edit and remove all of the added information as needed. 
+The add another pattern allows for the same components to be displayed per person; this is so the user can see, review, edit and remove all of the added information as needed. 
 
 The add another pattern can either be used to collect a **small group of information per person** (method 1) or a **large group of information per person** (method 2).
 
