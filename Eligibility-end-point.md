@@ -13,7 +13,7 @@
 
 ## User needs
 
-Use this pattern when a user has answered a question or a series of questions that **don’t meet eligibility requirements** to proceed with the form.  
+Use this pattern when a user has answered a question that **doesn’t meet eligibility requirements** to proceed with the form.  
 
 <br>
 
