@@ -26,7 +26,7 @@ The content is either generic or could change depending on the logic of the 
 * H1 stating the success of the action
 * 'What happens next' - with contact information, if it exists and helps meet a user need
 * ‘Go to the homepage’ as either a primary button or a link depending on the context
-* **NO breadcrumbs** - see [Success page Axure mock-up](https://bs0mih.axshare.com/#id=jz4u4x&p=success_page__mobile_) for the the reason behind this decision. The use of **links** and **buttons** (primary and/or secondary) can be used to navigate/signpost users to other relevant content after they've completed their transaction.
+* **NO breadcrumbs** - see [Success page Axure mock-up](https://bs0mih.axshare.com/#id=jz4u4x&p=success_page__mobile_) for the reason behind this decision. The use of **links** and **buttons** (primary and/or secondary) can be used to navigate/signpost users to other relevant content after they've completed their transaction.
 * A-Z search cannot appear on Success pages as Formbuilder doesn’t have this functionality
 
 **Success pages could include:** 
