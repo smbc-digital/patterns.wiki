@@ -13,7 +13,7 @@
 
 
 ## User needs
-Use this pattern when you are giving the user the option of how they would prefer to be contacted by the service.
+Use this pattern when you are giving the user the option of **how** they would **prefer** to be contacted by the service.
 <br>
 ## How it works
 
