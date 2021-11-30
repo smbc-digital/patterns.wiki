@@ -126,7 +126,7 @@ For styling follow [GOV.UK Design System - Error message](https://design-system.
 
 | Label              | Error state                | Validation messages                         |
 | ------------------ | -------------------------- | ------------------------------------------- |
-| How would you like to be contacted?| If the text field is blank | Select if you'd like to be contacted by phone or email |
+| How would you like to be contacted?| If the radio option is blank | Select if you'd like to be contacted by phone or email |
 |                    |                            |                                             |
 | Phone number       | If the text field is blank | Enter [a/your/their] phone number           |
 |                    |                            |                                             |
