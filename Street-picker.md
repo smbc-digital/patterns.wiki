@@ -4,6 +4,7 @@
 [– How it works](#how-it-works)<br>
 [– Status](#status)<br>
 [– Error messages](#error-messages)<br>
+[– Styling decisions](#styling-decisions)<br>
 [– Accessibility statement](#accessibility-statement)<br>
 [– Examples](#examples)<br>
 [– Discuss this pattern](#discuss-this-pattern)<br>
@@ -51,6 +52,13 @@ For styling follow [GOV.UK](https://design-system.service.gov.uk/components/erro
 | ------------------ | -------------------------- | ------------------------------------------- |
 | Street lookup      | If the text field is blank | Enter the street name                       |
 | Select the street below | If the user hasn't selected a street | Select the street from the list|
+
+<br>
+
+## Styling decisions
+
+### SMBC Design System
+The 'Change' link on the Select the street page will always be considered by browsers as a visited link as it will take the user back to the previous page to change their input. It is therefore accepted that this link will always be the 'visited' link colour as per the Design System.
 
 <br>
 
