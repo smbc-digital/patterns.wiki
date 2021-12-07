@@ -4,6 +4,7 @@
 [– How it works](#how-it-works)<br>
 [– Status](#status)<br>
 [– Error messages](#error-messages)<br>
+[- Styling decisions](#styling-decisions)<br>
 [– Accessibility statement](#accessibility-statement)<br>
 [– Examples](#examples)<br>
 [– Research into this pattern](#research-into-this-pattern)<br>
@@ -92,6 +93,13 @@ For styling follow [GOV.UK Design System - Error message](https://design-system.
 | Select the address below | If the user hasn't selected an address | Select [your/their] address from the list|
 | Address line 1     | If the text field is blank | Enter [your/their] address                  |
 | Town or city       | If the text field is blank | Enter the town or city                      |
+
+<br>
+
+## Styling decisions
+
+### SMBC Design System
+The 'Change' link on the Select the address page will always be considered by browsers as a visited link as it will take the user back to the previous page to change their input. It is therefore accepted that this link will always be the 'visited' link colour as per the Design System.
 
 <br>
 
