@@ -47,6 +47,19 @@ Use this page when there is an unexpected problem with the service or a technica
 
 <br>
 
+## Out of form error page (document upload)
+
+You can use this type of error page when you email a link to another form or document upload for example Stage 2 Stockport Local Fund application.
+This page would be shown to the user when the PIN is not recognised.
+The user will need to be directed to contact the service using another method such as a phone number.
+You need a H! and body text as below:
+
+H1: We're sorry, but you cannot use this form/upload your files (choose appropriate wording)
+
+Body text: Please email/phone.... (choose appropriate wording to describe the process the user must now take as agreed with the service).
+
+<br>
+
 ## Status
 
 Working progress
