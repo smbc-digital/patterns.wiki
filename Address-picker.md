@@ -82,11 +82,11 @@ Working progress
 
 ## Error messages
 
-Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
+Use an error message to identify when the user has not provided the information in the format you are expecting. To help the user, you should show an error message that allows them to fix the problem.
  
 For styling follow [GOV.UK Design System - Error message](https://design-system.service.gov.uk/components/error-message/)<br>
 
-| Label              | Error state                | Validation messages                         |
+| Label              | Error state                | Error messages                         |
 | ------------------ | -------------------------- | ------------------------------------------- |
 | Postcode lookup    | If the text field is blank | Enter the postcode                          |
 | Postcode lookup    | If the postcode is in the incorrect format | Enter the postcode in the correct format|
