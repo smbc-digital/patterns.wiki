@@ -22,6 +22,8 @@
 <br>
 [Emails](https://github.com/smbc-digital/patterns/wiki/Emails)
 <br>
+[Error messages](https://github.com/smbc-digital/patterns/wiki/Error-messages)
+<br>
 [Error pages](https://github.com/smbc-digital/Patterns/wiki/Error-pages)
 <br>
 [Name](https://github.com/smbc-digital/Patterns/wiki/Name)
