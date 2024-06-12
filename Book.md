@@ -147,7 +147,7 @@ When the user has selected a date but not a time and presses ‘continue’ the 
 [Axure mock-up - Error messages - select a time](https://l3h8xr.axshare.com/#id=thw7es)
 
 
-Use a validation message to identify when the user has failed to provide the information in the format you are expecting. To help the user, you should show the user an error message that allows them to fix the problem.
+Use an error message to identify when the user has not provided the information in the format you are expecting. To help the user, you should show an error message that allows them to fix the problem.
 
 For error message styling follow [GOV.UK Design System - Error message](https://design-system.service.gov.uk/components/error-message/)
 
