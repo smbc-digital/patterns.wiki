@@ -3,6 +3,7 @@
 [– User needs](#user-needs)<br>
 [– How it works](#how-it-works)<br>
 [– Status](#status)<br>
+[– Error messages](#error-messages)<br>
 [– Accessibility statement](#accessibility-statement)<br>
 [– Examples](#examples)<br>
 [– Research](#research)<br>
@@ -53,7 +54,7 @@ To read about the **known accessibility issues**, scroll halfway down the page t
 
 ## Error messages
 
-Use a validation message to identify when the user has not provided the information in the format you are expecting. To help the user, you should show an error message that allows them to fix the problem.
+Use an error message to identify when the user has not provided the information in the format you are expecting. To help the user, you should show an error message that allows them to fix the problem.
  
 Use the error message examples in the [GOV.UK Design System - Checkboxes](https://design-system.service.gov.uk/components/checkboxes/) and [GOV.UK Design System - Radios](https://design-system.service.gov.uk/components/radios/). You'll have to scroll down the page to the example error messages. You can also find further guidance on writing error messages in the [GOV.UK Design System - Error message](https://design-system.service.gov.uk/components/error-message/).
 
