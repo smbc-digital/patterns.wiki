@@ -120,11 +120,11 @@ However, use the current guidance on the **radio** and **checkbox** components p
 
 ## Error messages
 
-Use a validation message to identify when the user has not provided the information in the format you are expecting. To help the user, you should show an error message that allows them to fix the problem.
+Use an error message to identify when the user has not provided the information in the format you are expecting. To help the user, you should show an error message that allows them to fix the problem.
  
 For styling follow [GOV.UK Design System - Error message](https://design-system.service.gov.uk/components/error-message/)<br>
 
-| Label              | Error state                | Validation messages                         |
+| Label              | Error state                | Error messages                         |
 | ------------------ | -------------------------- | ------------------------------------------- |
 | How would you like to be contacted?| If the radio option is blank | Select if you'd like to be contacted by phone or email |
 |                    |                            |                                             |
