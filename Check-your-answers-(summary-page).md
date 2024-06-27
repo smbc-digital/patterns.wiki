@@ -27,13 +27,13 @@ See the [Check your answers (summary page) Miro board](https://miro.com/app/boar
 
 See the [GOV.UK Design System - Help users to Check answers pattern](https://design-system.service.gov.uk/patterns/check-answers/)
 
-See [Axure - Check your answers mock-up's](https://app.axure.cloud/app/project/7oo4ob/preview/53f4ig)
+See [Axure - Check your answers mock-up's](https://7oo4ob.axshare.com/?id=53f4ig)
 
 <br>
 
 ## Content rules
 
-See [Axure - Check your answers mock-up's](https://app.axure.cloud/app/project/7oo4ob/preview/53f4ig)
+See [Axure - Check your answers mock-up's](https://7oo4ob.axshare.com/?id=53f4ig)
 <br>
 See [Miro board - Check your answers (summary page)](https://miro.com/app/board/o9J_lt-2vQs=/)
 
@@ -62,7 +62,7 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure - Check your answers mock-up's](https://7oo4ob.axshare.com/#id=53f4ig)
+[Axure - Check your answers mock-up's](https://7oo4ob.axshare.com/?id=53f4ig)
 <br>
 [Miro board - Check your answers (summary page)](https://miro.com/app/board/o9J_lt-2vQs=/)
 
