@@ -26,7 +26,7 @@ For further information and guidance for using the add another pattern and which
 
 [Axure mockup - Add another: Method 1 - small group of information](https://5yu46a.axshare.com/?id=5vmuto)
 <br>
-[Axure mockup - Add another: Method 2 - large group of information](https://5yu46a.axshare.com/?id=g0oy35)
+[Axure mockup - Add another: Method 2 - large group of information](https://5yu46a.axshare.com/?id=g0oy35&sc=0&g=1)
 
 <br>
 
