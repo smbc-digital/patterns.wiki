@@ -32,7 +32,7 @@ The pattern provides users with relevant information, allowing them to review an
 
 ## Content rules
 
-See [Axure mock-up's](https://gqmozo.axshare.com)
+See [Axure mock-up's](https://gqmozo.axshare.com/?id=h3xdwh)
 
 <br>
 
@@ -60,9 +60,9 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Check your order desktop view](https://gqmozo.axshare.com/#id=h3xdwh)
+[Axure mockup - Check your order desktop view](https://gqmozo.axshare.com/?id=gkqa2w)
 
-[Axure mockup - Check your order mobile view](https://gqmozo.axshare.com/#id=gkqa2w)
+[Axure mockup - Check your order mobile view](https://gqmozo.axshare.com/?id=h3xdwh)
 
 <br>
 
