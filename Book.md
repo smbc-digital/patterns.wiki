@@ -26,7 +26,7 @@ If the service requires the user to select a date and time, the time picker comp
 
 The selected date and time will be pulled through onto the ‘check your booking’ page. 
 
-[Axure mock-up - Book](https://app.axure.cloud/app/project/l3h8xr/preview/nubagn)
+[Axure mock-up - Book](https://l3h8xr.axshare.com/?id=nubagn)
 
 <br>
 
@@ -44,7 +44,7 @@ When using the calendar component, you should:
 
 * use chevrons to allow the user to navigate between different months
 
-* if there are no available appointments, direct the user to a ['no available appointments' end-point](https://app.axure.cloud/app/project/l3h8xr/preview/a8pr4d)
+* if there are no available appointments, direct the user to a ['no available appointments' end-point](https://l3h8xr.axshare.com/?id=a8pr4d)
 
 * when there’s a month with no available appointments the month will still be shown.
 
@@ -63,7 +63,7 @@ When using the time selection component, you should:
 
 * use Warning text when there are no Afternoon times available. Warning text: “There are no available afternoon #### on this date, please select a morning time slot or a different date”
 
-[Axure mock-up - Time availability - warning text](https://app.axure.cloud/app/project/l3h8xr/preview/4b1o5t)
+[Axure mock-up - Time availability - warning text](https://l3h8xr.axshare.com/?id=4b1o5t)
 
 <br>
 
@@ -78,7 +78,7 @@ When JavaScript is turned off, you should:
 * include date heading above each range of times, for example ’Thursday 21 January 2021’
 
 
-[Axure mock-up - Time selection - JavaScript disabled](https://app.axure.cloud/app/project/l3h8xr/preview/04qyz3)
+[Axure mock-up - Time selection - JavaScript disabled](https://l3h8xr.axshare.com/?id=04qyz3)
 
 [JavaScript not enabled in a browser](https://github.com/smbc-digital/stockportgov-design-system/wiki/Accessibility#javascript-not-enabled-in-a-browser)
 
@@ -94,13 +94,13 @@ When a user has selected both a date and time, they will press continue which wi
 
 Below the date on the following line of the table shows the time selected by the user. In the format of: ‘time am/pm to time am/pm’ for example: ‘1pm to 4pm’. or simply 1pm.
 
-[Axure mock-up - Check your booking - date and time](https://app.axure.cloud/app/project/l3h8xr/preview/76juki)
+[Axure mock-up - Check your booking - date and time](https://l3h8xr.axshare.com/?id=76juki)
 
 When the user is only given the option to book a date and not a time, the ‘check your booking’ page will display the chosen date and an estimated time scale of when the appointment will be. 
 
 Services such as Pest Control don’t allow the user to select a time, instead it gives the user a rough time scale of when the appointment will take place. In these scenarios the date will be displayed in the same table format with the time displayed as: “Time: between ## am/pm and ## am/pm”. ‘Between’ is needed as there is not a specific time that the service can give the user, instead of 10am to 8pm which would cause the user to assume the appointment will last for that specific time period.
 
-[Axure mock-up - Check your booking - date only](https://app.axure.cloud/app/project/l3h8xr/preview/vtp3n0)
+[Axure mock-up - Check your booking - date only](https://l3h8xr.axshare.com/?id=vtp3n0)
 
 <br>
 
@@ -124,7 +124,7 @@ and/or
 
 * selected a time
 
-[Axure mock-up - Error messages - JavaScript enabled](https://app.axure.cloud/app/project/l3h8xr/preview/a4bo8z)
+[Axure mock-up - Error messages - JavaScript enabled](https://l3h8xr.axshare.com/?id=a4bo8z)
 
 <br>
 
@@ -136,15 +136,15 @@ When the user has JavaScript disabled error messages are needed as the disabled 
 
 Though unlikely, it is possible for a user to see the error message ‘You must select a date and time’. Users should not be able to deselect a date; therefore, a date should always be selected. However, if the user finds a way around this an error message is needed if the user tries to continue without selecting a date or time.
 
-[Axure mock-up - Error messages - select a date and time](https://app.axure.cloud/app/project/l3h8xr/preview/d3q4y2)
+[Axure mock-up - Error messages - select a date and time](https://l3h8xr.axshare.com/?id=d3q4y2)
 
-[Axure mock-up - Error messages - select a date](https://app.axure.cloud/app/project/l3h8xr/preview/t2wx3s)
+[Axure mock-up - Error messages - select a date](https://l3h8xr.axshare.com/?id=t2wx3s)
 
 **Select a time**
 
 When the user has selected a date but not a time and presses ‘continue’ the error message ‘You must select a time’ appears.
 
-[Axure mock-up - Error messages - select a time](https://app.axure.cloud/app/project/l3h8xr/preview/thw7es)
+[Axure mock-up - Error messages - select a time](https://l3h8xr.axshare.com/?id=thw7es)
 
 
 Use an error message to identify when the user has not provided the information in the format you are expecting. To help the user, you should show an error message that allows them to fix the problem.
