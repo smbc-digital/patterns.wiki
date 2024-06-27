@@ -120,11 +120,11 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Stockport resident address picker](https://5yu46a.axshare.com/#id=t0uq3w)
+[Axure mockup - Stockport resident address picker](https://app.axure.cloud/app/project/5yu46a/preview/t0uq3w)
 
-[Axure mockup - Non Stockport resident address picker](https://5yu46a.axshare.com/#id=guc3nv)
+[Axure mockup - Non Stockport resident address picker](https://app.axure.cloud/app/project/5yu46a/preview/guc3nv)
 
-[Axure mockup - No manual input](https://5yu46a.axshare.com/#id=frcjnm)
+[Axure mockup - No manual input](https://app.axure.cloud/app/project/5yu46a/preview/frcjnm)
 
 <br>
 
