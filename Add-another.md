@@ -24,7 +24,7 @@ The add another pattern can either be used to collect a **small group of informa
 
 For further information and guidance for using the add another pattern and which method to use, visit the following links:
 
-[Axure mockup - Add another: Method 1 - small group of information](https://5yu46a.axshare.com/?id=5vmuto)
+[Axure mockup - Add another: Method 1 - small group of information](https://5yu46a.axshare.com/?id=5vmuto&sc=0&g=1)
 <br>
 [Axure mockup - Add another: Method 2 - large group of information](https://5yu46a.axshare.com/?id=g0oy35&sc=0&g=1)
 
@@ -51,9 +51,9 @@ To make it AAA, we need to:
 
 ## Examples
 
-[Axure mockup - Add another: Method 1 - small group of information](https://5yu46a.axshare.com/?id=5vmuto)
+[Axure mockup - Add another: Method 1 - small group of information](https://5yu46a.axshare.com/?id=5vmuto&sc=0&g=1)
 <br>
-[Axure mockup - Add another: Method 2 - large group of information](https://5yu46a.axshare.com/?id=g0oy35)
+[Axure mockup - Add another: Method 2 - large group of information](https://5yu46a.axshare.com/?id=g0oy35&sc=0&g=1)
 
 <br>
 
