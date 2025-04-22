@@ -2,6 +2,13 @@
 
 Use an **error message** to identify when the user has not provided the information in the format you are expecting. To help the user, you should show an error message that allows them to fix the problem.
 
+### Error messages should:
+
+* directly include language from the question or fieldset label
+* describe what has happened and tell the user how to fix it
+* 
+
+
 ### Examples
 
 **Enter**
