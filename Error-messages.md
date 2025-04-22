@@ -13,9 +13,24 @@ Use an **error message** to identify when the user has not provided the informat
 
 **Enter**
 
-Starting a error message with "Enter" tends to work for most text fields and text areas. Developers can choose whether to use a custom validation message when building the form, if they don't provide a custom validation message then a default error message starting with the word "Enter" and using the default fieldset label. 
+Starting an error message with 'Enter...' tends to work for most text fields and text areas. Developers can choose whether to use a custom validation message when building the form, if they don't provide a custom validation message then a default error message starting with the word 'Enter' and using the default fieldset label. 
 
 ![image](https://github.com/user-attachments/assets/4fbafa7d-44d5-43cb-b04e-5ce3fce85b43)
+
+**Select**
+
+If the question has a yes or no answer then we can use 'Select yes if...' 
+
+![image](https://github.com/user-attachments/assets/2e1251dc-2dc7-4af4-ab16-f2d0fbfb533e)
+
+If there are multiple options to choose from and the question is specific then we can use 
+
+![image](https://github.com/user-attachments/assets/03b8ddae-efc2-4f65-82b9-5f05041eb434)
+
+
+
+
+
 
 
 
