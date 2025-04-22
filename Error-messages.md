@@ -18,21 +18,20 @@ Starting an error message with 'Enter' tends to work for most text fields and te
 
 ![image](https://github.com/user-attachments/assets/9ff74497-2719-4035-9c6b-aafc14bb4118)
 
-![image](https://github.com/user-attachments/assets/71796476-d315-42d2-9895-84cccd4c6491)
-
+![image](https://github.com/user-attachments/assets/2d979e06-fb12-45b7-a0eb-16db33b972ab)
 
 
 **Select**
 
-If the question has a yes or no answer then we can use 'Select yes if...' 
+If the question has a yes or no answer then we can use 'Select yes...' 
 
-
+![image](https://github.com/user-attachments/assets/7a357304-a1b5-4623-bf2d-c6bb9a58ea55)
 
 
 If there are multiple options to choose from and the question is specific then we can use what is in the question to form the error message.
 
+![image](https://github.com/user-attachments/assets/1660b88e-ad5d-48b8-8f25-ad538a393cc0)
 
-![image](https://github.com/user-attachments/assets/03b8ddae-efc2-4f65-82b9-5f05041eb434)
 
 If the question isn't specific enough to group the answers such as 'Select a country' then a list of countries. Only then would we make an exception to allow 'Select an option'. This is not best practice and should only be used if necessary.
 
