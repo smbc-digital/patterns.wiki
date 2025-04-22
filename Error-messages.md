@@ -13,9 +13,14 @@ Use an **error message** to identify when the user has not provided the informat
 
 **Enter**
 
-Starting an error message with 'Enter...' tends to work for most text fields and text areas. Developers can choose whether to use a custom error message when building the form, if they don't provide a custom error message then a default error message starting with the word 'Enter' and using the default fieldset label will automatically be applied.
+Starting an error message with 'Enter' tends to work for most text fields and text areas. People can choose whether to use a custom error message when designing/building the form, if they don't provide a custom error message then a default error message starting with the word 'Enter' and using the default fieldset label will automatically be applied.
 
-![image](https://github.com/user-attachments/assets/4fbafa7d-44d5-43cb-b04e-5ce3fce85b43)
+
+![image](https://github.com/user-attachments/assets/9ff74497-2719-4035-9c6b-aafc14bb4118)
+
+![image](https://github.com/user-attachments/assets/71796476-d315-42d2-9895-84cccd4c6491)
+
+
 
 **Select**
 
