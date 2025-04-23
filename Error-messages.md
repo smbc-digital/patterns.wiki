@@ -14,7 +14,7 @@ Use an **error message** to identify when the user has not provided the informat
 
 ### **Enter**
 
-Starting an error message with 'Enter' tends to work for most text fields and text areas. People can choose whether to use a custom error message when designing/building the form, if they don't provide a custom error message then a default error message starting with the word 'Enter' and using the default fieldset label will automatically be applied.
+Starting an error message with 'Enter' tends to work for most text fields and textareas. People can choose whether to use a custom error message when designing/building the form, if they don't provide a custom error message then a default error message starting with the word 'Enter' and using the default fieldset label will automatically be applied.
 
 **Examples:**
 
@@ -22,7 +22,13 @@ Enter your first name
 <br>
 Enter your last name 
 <br>
-
+Enter your email address
+<br>
+Enter your phone number
+<br>
+Enter your date of birth
+<br>
+Enter further location details
 
 
 ***
@@ -31,8 +37,20 @@ Enter your last name
 
 If the question has a yes or no answer then we can use 'Select yes...' 
 
+**Examples:**
+
+Select yes if this is your home address
+<br>
+Select yes if you receive benefits
+<br>
+Select yes if the child has any known siblings of school age
+<br>
+Select yes if you would like to pre-order gift bag
+
 
 If there are multiple options to choose from and the question is specific then we can use what is in the question to form the error message.
+
+**Examples:**
 
 
 If the question isn't specific enough to group the answers such as 'Select a country' then a list of countries. Only then would we make an exception to allow 'Select an option'. This is not best practice and should only be used if necessary.
