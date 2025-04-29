@@ -52,13 +52,37 @@ If there are multiple options to choose from and the question is specific then w
 
 **Examples:**
 
+Question: What type of pest are you requesting treatment for?
+<br>
+Error message: Select the type of pest you're requesting treatment for
+<br>
+<br>
+Question: What benefit do you receive?
+<br>
+Error message: Select the benefit that you receive
+<br>
+<br>
+Question: Which problem are you reporting?
+<br>
+Error message: Select the problem you're reporting
+<br>
+<br>
+Question: Which type of licence do you currently hold for the vehicle?
+<br>
+Error message: Select which type of licence you currently hold for the vehicle
+<br>
+<br>
 
 If the question isn't specific enough to group the answers such as 'Select a country' then a list of countries. Only then would we make an exception to allow 'Select an option'. This is not best practice and should only be used if necessary.
 
+***
+**Note:** We don't always use questions, in these scenarios it can be tricky to write an error message that fits using 'Enter'. In these scenarios you can do the following:
+
+Example: Tell us where the pest is located in the property 
+<br>
+Error message: Tell us where the pest is located in the property
 
 ***
-
-**Note:** There might be some edge cases where 'Enter' or 'Select' might not work for the error message. If you come across this, contact someone in content or UX for guidance.
 
 For more examples of error messages visit [GOV.UK Design System - Error message](https://design-system.service.gov.uk/components/error-message/). Scroll down to the bottom of the page to find the list of error message templates.
  
